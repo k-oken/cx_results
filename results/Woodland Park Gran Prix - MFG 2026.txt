@@ -1,0 +1,1319 @@
+﻿		1-2nd Grade Female																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2									Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2781	Hazel Butchart	Booger	1-2nd Grade Female	7	Female	14:39.4	3:18.2	11:21.2									-	-	100%	29.12%	29.56%	2	40
+2	2525	Mila Hare		1-2nd Grade Female	7	Female	16:57.4	3:23.3	13:34.1									+2:18.0	+15.69%	86.44%	17.99%	18.51%	2	-
+3	2811	Finley Loveless		1-2nd Grade Female	7	Female	16:58.0	3:19.4	13:38.6									+2:18.6	+15.76%	86.39%	17.94%	18.46%	2	-
+4	2550	Rosie Olsen	HODALA!!!	1-2nd Grade Female	8	Female	18:42.2	3:25.0	15:17.2									+4:02.8	+27.61%	78.36%	9.55%	10.12%	2	30
+5	2823	Wren Plourde	Booger	1-2nd Grade Female	5	Female	19:28.6	3:26.0	16:02.6									+4:49.2	+32.89%	75.25%	5.81%	6.40%	2	-
+6	2809	Amélie Theopold	Recycled Cycles Racing	1-2nd Grade Female	6	Female	20:27.1	3:27.0	17:00.1									+5:47.7	+39.54%	71.66%	1.09%	1.71%	2	25
+7	2779	Holden Ruane	2nd Cycle Racing	1-2nd Grade Female	6	Female	20:44.9	3:20.0	17:24.9									+6:05.5	+41.56%	70.64%	-0.34%	0.29%	2	23
+8	2548	Ellie Stenovec		1-2nd Grade Female	7	Female	20:52.1	3:24.0	17:28.1									+6:12.7	+42.38%	70.23%	-0.92%	-0.29%	2	-
+9	9996	Geddy Stegeman	NWCX Project	1-2nd Grade Female	6	Female	21:10.8	3:20.0	17:50.8									+6:31.4	+44.51%	69.20%	-2.43%	-1.79%	2	19
+10	2523	Avery Azoff		1-2nd Grade Female	7	Female	21:37.1	3:23.6	18:13.5									+6:57.7	+47.50%	67.80%	-4.55%	-3.89%	2	-
+11	2549	Maddie Stenovec		1-2nd Grade Female	7	Female	21:42.5	3:22.1	18:20.4									+7:03.1	+48.11%	67.52%	-4.99%	-4.33%	2	-
+12	2552	Blake Merkling	Hagens Berman	1-2nd Grade Female	4	Female	23:46.4	3:39.7	20:06.7									+9:07.0	+62.20%	61.65%	-14.97%	-14.25%	2	14
+13	2516	Cora Tinker		1-2nd Grade Female	6	Female	24:29.7	3:28.0	21:01.7									+9:50.3	+67.13%	59.84%	-18.46%	-17.72%	2	-
+14	2512	Cameron Mallory Sotelo		1-2nd Grade Female	6	Female	27:52.6	3:31.2	24:21.4									+13:13.2	+90.20%	52.58%	-34.82%	-33.97%	2	-
+																								
+		1-2nd Grade Male																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2									Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2824	Asa Plourde	Booger	1-2nd Grade Male	8	Male	14:03.6	2:50.9	11:12.7									-	-	100%	23.29%	17.84%	2	40
+2	2522	Rowan Campbell	Booger	1-2nd Grade Male	8	Male	14:57.4	2:50.5	12:06.9									+0:53.8	+6.38%	94.00%	18.40%	12.60%	2	-
+3	2806	Grant Hart		1-2nd Grade Male	8	Male	14:58.8	2:53.3	12:05.5									+0:55.2	+6.54%	93.86%	18.27%	12.46%	2	-
+4	2520	Levi Law		1-2nd Grade Male	8	Male	14:58.9	2:55.3	12:03.6									+0:55.3	+6.56%	93.85%	18.26%	12.45%	2	-
+5	2754	Niko Schliekelman	Booger	1-2nd Grade Male	8	Male	15:08.5	2:51.8	12:16.7									+1:04.9	+7.69%	92.86%	17.39%	11.52%	2	-
+6	2513	Wolfgang Larsen		1-2nd Grade Male	8	Male	15:52.7	2:54.6	12:58.1									+1:49.1	+12.93%	88.55%	13.37%	7.21%	2	-
+7	2551	Wilder Olsen	The Little Units	1-2nd Grade Male	7	Male	16:06.2	2:56.4	13:09.8									+2:02.6	+14.53%	87.31%	12.14%	5.90%	2	-
+8	2812	Lincoln Maka		1-2nd Grade Male	7	Male	16:10.0	2:53.4	13:16.6									+2:06.4	+14.98%	86.97%	11.80%	5.53%	2	-
+9	2760	Henry Cameron		1-2nd Grade Male	7	Male	16:29.9	2:53.2	13:36.7									+2:26.3	+17.34%	85.22%	9.99%	3.59%	2	-
+10	2515	Sawyer Thomas		1-2nd Grade Male	8	Male	16:31.7	2:56.5	13:35.2									+2:28.1	+17.56%	85.07%	9.82%	3.41%	2	-
+11	2789	Bryson Hunzingery		1-2nd Grade Male	7	Male	16:36.4	3:01.6	13:34.8									+2:32.8	+18.11%	84.66%	9.40%	2.96%	2	-
+12	2821	Wendell Struthers		1-2nd Grade Male	7	Male	16:48.7	2:53.7	13:55.0									+2:45.1	+19.57%	83.63%	8.28%	1.76%	2	-
+13	9997	Theodore Heinz		1-2nd Grade Male	7	Male	17:01.7	2:54.3	14:07.4									+2:58.1	+21.11%	82.57%	7.09%	0.49%	2	-
+14	9998	Henry Reininger		1-2nd Grade Male	7	Male	17:11.8	2:53.7	14:18.1									+3:08.2	+22.31%	81.76%	6.18%	-0.49%	2	-
+15	2521	Ryan Chuang		1-2nd Grade Male	7	Male	17:34.2	2:59.4	14:34.8									+3:30.6	+24.96%	80.02%	4.14%	-2.67%	2	-
+16	2455	Langston Campanelli-Rahsaan		1-2nd Grade Male	6	Male	18:21.0	3:00.0	15:21.0									+4:17.4	+30.51%	76.62%	-0.12%	-7.23%	2	-
+17	2557	Wesley Jarrett		1-2nd Grade Male	6	Male	18:30.5	2:55.8	15:34.7									+4:26.9	+31.64%	75.97%	-0.98%	-8.16%	2	-
+18	2820	Finn Hunter		1-2nd Grade Male	6	Male	18:47.6	2:57.4	15:50.2									+4:44.0	+33.67%	74.81%	-2.53%	-9.82%	2	-
+19	2761	Kai Barvin		1-2nd Grade Male	6	Male	19:43.6	3:01.9	16:41.7									+5:40.0	+40.30%	71.27%	-7.63%	-15.28%	2	-
+20	2517	Elliot Burgess	Bikes On Tuesday	1-2nd Grade Male	6	Male	20:09.4	2:59.9	17:09.5									+6:05.8	+43.36%	69.75%	-9.97%	-17.79%	2	6
+21	2524	Levi Hare		1-2nd Grade Male	5	Male	20:33.1	3:07.5	17:25.6									+6:29.5	+46.17%	68.41%	-12.13%	-20.10%	2	-
+22	2558	Aubrey Dawson		1-2nd Grade Male	6	Male	21:10.8	2:59.3	18:11.5									+7:07.2	+50.64%	66.38%	-15.56%	-23.77%	2	-
+23	2518	Lochlan Love	Bikes On Tuesdays	1-2nd Grade Male	5	Male	21:12.3	2:59.7	18:12.6									+7:08.7	+50.82%	66.31%	-15.69%	-23.92%	2	-
+24	2797	Magnus Bulfin	Party Time	1-2nd Grade Male	6	Male	23:38.4	3:01.1	20:37.3									+9:34.8	+68.14%	59.48%	-28.98%	-38.14%	2	-
+25	2773	Ellend Adrian	Grit City Health	1-2nd Grade Male	6	Male	24:16.3	3:00.5	21:15.8									+10:12.7	+72.63%	57.93%	-32.42%	-41.84%	2	-
+26	2787	Montgomery Dann	A Cycling Team	1-2nd Grade Male	7	Male	29:39.3	2:52.5	26:46.8									+15:35.7	+110.92%	47.41%	-61.80%	-73.29%	2	-
+27	2519	Luca Postiglioe		1-2nd Grade Male	6	Male	-1 lap	2:56.8	-									-	-	-	-	-	1	-
+-	2528	Paul Mejean-Kuhn	Coalition Cycling	1-2nd Grade Male	8	Male	DNF	-	-									-	-	-	-	-	0	-
+-	2561	Cooper Jata	Slay Baddies	1-2nd Grade Male	6	Male	DNF	-	-									-	-	-	-	-	0	-
+-	2810	Aras Juodisius	Taco Time Northwest Cycling Team	1-2nd Grade Male	8	Male	DNF	-	-									-	-	-	-	-	0	-
+-	-	Jude Jarvis		1-2nd Grade Male	5	Male	DNS											-	-	-	-	-	0	-
+-	-	Tyler Pendleton	Slay Baddies	1-2nd Grade Male	7	Male	DNS											-	-	-	-	-	0	-
+-	-	Augustus White	Chicken Banana	1-2nd Grade Male	7	Male	DNS											-	-	-	-	-	0	-
+-	2511	Marco Campanelli-Rahsaan		1-2nd Grade Male	8	Male	DNS											-	-	-	-	-	0	-
+-	2514	Marlo Chevalier		1-2nd Grade Male	6	Male	DNS											-	-	-	-	-	0	-
+																								
+		3-5th Grade Female																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3								Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	931	Hannah Kaliszewska-Delli Paoli	Booger	3-5th Grade Female	10	Female	22:08.1	2:24.5	9:37.8	10:05.8								-	-	100%	21.22%	23.78%	3	40
+2	889	Addy Stenovec	Booger	3-5th Grade Female	10	Female	22:21.6	2:23.7	9:55.2	10:02.7								+0:13.5	+1.02%	98.99%	20.42%	23.01%	3	-
+3	959	Eleanor Tse		3-5th Grade Female	10	Female	22:28.8	2:26.1	10:04.7	9:58.0								+0:20.7	+1.56%	98.47%	19.99%	22.59%	3	-
+4	518	Lily Campbell	Booger	3-5th Grade Female	10	Female	24:21.8	2:24.0	11:00.6	10:57.2								+2:13.7	+10.07%	90.85%	13.29%	16.11%	3	-
+5	932	Edith Li	Spokeswomen Racing	3-5th Grade Female	9	Female	25:45.9	2:24.8	11:30.5	11:50.6								+3:37.8	+16.40%	85.91%	8.30%	11.28%	3	27
+6	1038	Sami Duross		3-5th Grade Female	9	Female	26:54.0	2:26.7	12:13.7	12:13.6								+4:45.9	+21.53%	82.29%	4.26%	7.37%	3	-
+7	909	Stella Brueggeman	Booger	3-5th Grade Female	10	Female	27:15.5	2:25.5	12:11.8	12:38.2								+5:07.4	+23.15%	81.20%	2.98%	6.14%	3	-
+8	517	Natasha Sinton		3-5th Grade Female	10	Female	29:02.5	2:29.3	13:00.7	13:32.5								+6:54.4	+31.20%	76.22%	-3.36%	0.00%	3	-
+9	925	Maddie Jarrett	Booger	3-5th Grade Female	9	Female	29:21.9	2:25.3	12:48.9	14:07.7								+7:13.8	+32.66%	75.38%	-4.51%	-1.11%	3	-
+10	923	Etta Heugel	Booger	3-5th Grade Female	9	Female	29:32.5	1:58.9	13:37.5	13:56.1								+7:24.4	+33.46%	74.93%	-5.14%	-1.72%	3	-
+11	508	Eleanor Young		3-5th Grade Female	10	Female	30:37.1	2:32.1	14:19.6	13:45.4								+8:29.0	+38.33%	72.29%	-8.97%	-5.43%	3	-
+12	506	Heidi King	Shots & Sprockets/Hampsten Cycles	3-5th Grade Female	9	Female	31:33.5	2:31.2	14:22.4	14:39.9								+9:25.4	+42.57%	70.14%	-12.32%	-8.67%	3	14
+13	511	Izzy Roberts	Valkyr	3-5th Grade Female	10	Female	32:43.6	2:29.3	14:37.7	15:36.6								+10:35.5	+47.85%	67.64%	-16.48%	-12.69%	3	-
+14	504	Penelope Drake		3-5th Grade Female	11	Female	33:25.7	2:32.6	15:26.8	15:26.3								+11:17.6	+51.02%	66.22%	-18.98%	-15.10%	3	-
+15	510	Sasha Baron		3-5th Grade Female	10	Female	33:54.6	2:33.6	16:18.2	15:02.8								+11:46.5	+53.20%	65.28%	-20.69%	-16.76%	3	-
+16	874	Noelani Fleming		3-5th Grade Female	8	Female	-1 lap	2:32.0	20:09.0	-								-	-	-	-	-	2	-
+17	507	Sidney Belmont		3-5th Grade Female	8	Female	-1 lap	2:31.6	20:10.0	-								-	-	-	-	-	2	-
+																								
+		3-5th Grade Male																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3								Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	927	Finn Butchart	Booger	3-5th Grade Male	10	Male	19:45.9	1:48.5	8:55.8	9:01.6								-	-	100%	26.12%	24.42%	3	40
+2	935	Tristan Jaten-Thompson	Cranky Bikings	3-5th Grade Male	10	Male	19:56.0	1:48.9	8:55.4	9:11.7								+0:10.1	+0.85%	99.16%	25.49%	23.77%	3	36
+3	926	Oscar Tse		3-5th Grade Male	9	Male	21:11.4	1:50.3	9:36.7	9:44.4								+1:25.5	+7.21%	93.28%	20.79%	18.97%	3	-
+4	1039	Oscar Turner		3-5th Grade Male	11	Male	21:38.2	1:49.0	9:44.7	10:04.5								+1:52.3	+9.47%	91.35%	19.12%	17.26%	3	-
+5	974	Paul Plourde	Booger	3-5th Grade Male	10	Male	22:03.3	1:48.3	9:45.3	10:29.7								+2:17.4	+11.59%	89.62%	17.56%	15.66%	3	-
+6	951	Nick Olsen	HODALA!!!	3-5th Grade Male	11	Male	22:09.4	1:48.5	9:52.0	10:28.9								+2:23.5	+12.10%	89.21%	17.18%	15.27%	3	25
+7	941	Reed Whitaker		3-5th Grade Male	9	Male	24:11.2	1:51.4	11:09.9	11:09.9								+4:25.3	+22.37%	81.72%	9.59%	7.51%	3	-
+8	876	Ben Gestaut	Slay Baddies	3-5th Grade Male	9	Male	24:17.9	1:53.4	10:51.5	11:33.0								+4:32.0	+22.94%	81.34%	9.17%	7.08%	3	21
+8	1036	Ira Pan		3-5th Grade Male	9	Male	24:17.9	1:55.1	10:44.0	11:38.8								+4:32.0	+22.94%	81.34%	9.17%	7.08%	3	-
+10	967	Malcolm Sirois	Black Sheep Velo	3-5th Grade Male	9	Male	24:26.5	1:50.2	10:52.6	11:43.7								+4:40.6	+23.66%	80.87%	8.64%	6.53%	3	-
+11	960	Finnegan Turner	Metier Racing and Coffee	3-5th Grade Male	9	Male	25:20.3	1:56.0	11:57.4	11:26.9								+5:34.4	+28.20%	78.00%	5.29%	3.10%	3	15
+12	938	Wyatt Ruane	2nd Cycle Racing	3-5th Grade Male	8	Male	25:53.1	1:51.5	11:41.4	12:20.2								+6:07.2	+30.96%	76.36%	3.24%	1.01%	3	14
+13	888	Sebastian Minelga		3-5th Grade Male	9	Male	26:09.0	1:52.9	12:02.8	12:13.3								+6:23.1	+32.30%	75.58%	2.25%	0.00%	3	-
+14	516	Chase Baccellieri		3-5th Grade Male	10	Male	26:24.4	2:03.5	12:04.5	12:16.4								+6:38.5	+33.60%	74.85%	1.29%	-0.98%	3	-
+15	865	Milo Bakker		3-5th Grade Male	11	Male	26:25.9	2:03.7	12:04.5	12:17.7								+6:40.0	+33.73%	74.78%	1.20%	-1.08%	3	-
+16	509	Forest Sheppard		3-5th Grade Male	10	Male	27:04.2	1:55.0	12:11.4	12:57.8								+7:18.3	+36.96%	73.01%	-1.19%	-3.52%	3	-
+17	1035	Wyatt Duross		3-5th Grade Male	9	Male	29:17.6	1:57.3	13:32.2	13:48.1								+9:31.7	+48.21%	67.47%	-9.50%	-12.02%	3	-
+18	513	Felix Sinton		3-5th Grade Male	8	Male	29:17.7	1:54.8	13:48.3	13:34.6								+9:31.8	+48.22%	67.47%	-9.51%	-12.03%	3	-
+19	973	Orion Skinner		3-5th Grade Male	10	Male	30:27.1	1:54.1	13:52.9	14:40.1								+10:41.2	+54.07%	64.91%	-13.83%	-16.45%	3	-
+20	942	Luca Mongillo		3-5th Grade Male	10	Male	31:11.5	1:57.8	15:10.8	14:02.9								+11:25.6	+57.81%	63.37%	-16.59%	-19.28%	3	-
+21	505	Avi Baron		3-5th Grade Male	8	Male	32:07.0	2:06.0	15:19.0	14:42.0								+12:21.1	+62.49%	61.54%	-20.05%	-22.82%	3	-
+22	514	Thorben Hogan		3-5th Grade Male	10	Male	32:48.8	2:07.1	15:55.8	14:45.9								+13:02.9	+66.02%	60.23%	-22.66%	-25.48%	3	-
+23	878	Arne Stednick		3-5th Grade Male	10	Nonbinary	33:31.9	1:57.1	16:10.3	15:24.5								+13:46.0	+69.65%	58.94%	-25.34%	-28.23%	3	-
+24	515	Henry Evans		3-5th Grade Male	11	Male	33:39.4	2:01.1	15:44.9	15:53.4								+13:53.5	+70.28%	58.73%	-25.81%	-28.71%	3	-
+25	864	Isaiah Skopin		3-5th Grade Male	8	Male	35:12.7	2:05.4	15:43.9	17:23.4								+15:26.8	+78.15%	56.13%	-31.62%	-34.65%	3	-
+26	503	Hudson Jata	Slay Baddies	3-5th Grade Male	9	Male	-1 lap	1:51.2	12:46.3	-								-	-	-	-	-	2	-
+27	512	William Rennebohm		3-5th Grade Male	8	Male	-1 lap	2:06.6	14:44.2	-								-	-	-	-	-	2	-
+28	502	Sam Peterson	Booger	3-5th Grade Male	9	Male	-1 lap	1:55.4	18:28.3	-								-	-	-	-	-	2	-
+29	501	Louie Taverniti		3-5th Grade Male	10	Male	-2 laps	2:03.0	-	-								-	-	-	-	-	1	-
+-	940	Leo Ray	Booger	3-5th Grade Male	9	Male	DNF	-	-	-								-	-	-	-	-	0	-
+-	944	Bridger Templeton	Adequate Cycling	3-5th Grade Male	11	Male	DNF	-	-	-								-	-	-	-	-	0	-
+-	-	Luke Pendleton	Slay Baddies	3-5th Grade Male	10	Male	DNS											-	-	-	-	-	0	-
+-	969	Patrick Grinsell	Dyna Racing	3-5th Grade Male	9	Male	DNS											-	-	-	-	-	0	-
+																								
+		Beginner Female																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5						Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1941	Rebecca Patterson		Beginner Female	26	Female	45:21.1	6:23.0	9:52.2	9:44.2	9:47.9	9:33.8						-	-	100%	8.72%	9.08%	5	-
+2	1422	Mackenzie Palmer		Beginner Female	31	Female	45:27.4	6:31.1	10:17.3	9:31.3	9:38.7	9:29.0						+0:06.3	+0.23%	99.77%	8.50%	8.87%	5	-
+3	1896	Morgan McGonagle		Beginner Female	30	Nonbinary	45:28.7	6:30.1	10:48.0	9:44.6	9:24.1	9:01.9						+0:07.6	+0.28%	99.72%	8.46%	8.83%	5	-
+4	1441	Julia Ver Voort		Beginner Female	28	Female	45:29.5	6:22.5	9:57.3	9:43.0	9:50.1	9:36.6						+0:08.4	+0.31%	99.69%	8.43%	8.80%	5	-
+5	1923	Melinda Thorson		Beginner Female	34	Female	45:31.0	6:16.9	9:42.0	9:38.5	10:06.2	9:47.4						+0:09.9	+0.36%	99.64%	8.38%	8.75%	5	-
+6	1419	Madeline Stranzl		Beginner Female	28	Female	46:06.0	8:00.0	8:35.9	9:24.1	10:22.6	9:43.4						+0:44.9	+1.65%	98.38%	7.21%	7.58%	5	-
+7	1431	Fiona Drum		Beginner Female	26	Female	46:30.6	6:20.0	10:50.2	9:41.4	9:53.6	9:45.4						+1:09.5	+2.55%	97.51%	6.38%	6.76%	5	-
+8	1428	Elaine McClure		Beginner Female	29	Female	46:33.2	6:29.2	11:02.5	9:30.7	9:55.9	9:34.9						+1:12.1	+2.65%	97.42%	6.30%	6.68%	5	-
+9	1989	Eleanor Weinstein		Beginner Female	18	Female	46:40.3	6:17.2	9:37.3	10:10.7	10:21.6	10:13.5						+1:19.2	+2.91%	97.17%	6.06%	6.44%	5	-
+10	1420	Eliza Perkins	Breakfast Racing Team	Beginner Female	29	Female	46:48.0	6:25.7	10:38.3	9:57.7	10:04.6	9:41.7						+1:26.9	+3.19%	96.91%	5.80%	6.18%	5	-
+11	1855	Ginger Harrington		Beginner Female	24	Female	46:59.0	6:33.3	10:24.7	9:53.7	10:11.4	9:55.9						+1:37.9	+3.60%	96.53%	5.43%	5.81%	5	-
+12	1955	Mary Prieve		Beginner Female	58	Female	47:02.8	6:25.8	10:29.8	10:03.2	9:55.9	10:08.1						+1:41.7	+3.74%	96.40%	5.30%	5.69%	5	-
+13	1887	Rylee Lewis		Beginner Female	32	Female	47:04.0	6:21.8	9:51.7	10:12.1	10:18.4	10:20.0						+1:42.9	+3.78%	96.36%	5.26%	5.65%	5	-
+14	1440	Abigail Loiselle		Beginner Female	26	Female	47:04.9	6:26.2	10:58.0	10:00.8	9:47.2	9:52.7						+1:43.8	+3.81%	96.33%	5.23%	5.62%	5	-
+15	1890	Devon Nemire-Pepe		Beginner Female	42	Female	47:10.9	6:27.5	10:49.0	9:53.1	10:12.6	9:48.7						+1:49.8	+4.04%	96.12%	5.03%	5.42%	5	-
+16	1444	Beatrice Bagley		Beginner Female	21	Female	47:16.8	6:22.5	9:51.3	10:31.0	10:24.5	10:07.5						+1:55.7	+4.25%	95.92%	4.84%	5.22%	5	-
+17	1443	Ellie Bucknell		Beginner Female	30	Female	47:18.7	6:17.6	10:04.2	10:17.2	10:28.8	10:10.9						+1:57.6	+4.32%	95.86%	4.77%	5.16%	5	-
+18	1954	Devon McFadden	Apex Racing	Beginner Female	31	Female	47:30.8	6:33.5	11:55.3	10:31.8	9:25.1	9:05.1						+2:09.7	+4.77%	95.45%	4.37%	4.75%	5	8
+19	1425	Alexandra Morgan	Husky Cycling	Beginner Female	21	Female	47:44.5	6:32.1	11:29.5	10:11.2	9:54.9	9:36.8						+2:23.4	+5.27%	94.99%	3.91%	4.29%	5	7
+20	1889	Abby Palmgren		Beginner Female	27	Female	47:53.2	6:26.1	11:06.4	10:01.8	10:30.3	9:48.6						+2:32.1	+5.59%	94.71%	3.61%	4.00%	5	-
+21	1429	Madison Maddox		Beginner Female	29	Female	48:01.4	6:29.6	11:09.7	10:16.6	10:02.7	10:02.8						+2:40.3	+5.89%	94.44%	3.34%	3.73%	5	-
+22	1970	Kale'a Pawlak-Kjolhaug	Breakfast Racing Team	Beginner Female	28	Female	48:25.0	6:27.2	11:08.2	10:29.6	10:30.3	9:49.7						+3:03.9	+6.76%	93.67%	2.55%	2.94%	5	-
+23	1929	Stacey Keppol		Beginner Female	38	Female	48:39.6	6:20.0	10:24.6	10:19.0	10:55.2	10:40.8						+3:18.5	+7.29%	93.20%	2.06%	2.45%	5	-
+24	1951	Jessica Klara	Spokeswomen Racing	Beginner Female	26	Female	48:39.9	6:26.7	10:58.0	10:01.2	10:42.5	10:31.5						+3:18.8	+7.31%	93.19%	2.05%	2.44%	5	-
+25	1957	Sara Whitney Balkus		Beginner Female	43	Female	48:40.2	6:19.7	10:55.4	10:17.1	10:30.8	10:37.2						+3:19.1	+7.32%	93.18%	2.04%	2.43%	5	-
+26	1885	Naomi Rubin		Beginner Female	32	Female	48:51.0	6:33.3	11:16.5	10:30.5	10:16.1	10:14.6						+3:29.9	+7.71%	92.84%	1.67%	2.07%	5	-
+27	1884	Audrey Gatta		Beginner Female	25	Female	48:58.4	6:29.1	11:18.2	10:05.3	10:44.3	10:21.5						+3:37.3	+7.99%	92.60%	1.43%	1.82%	5	-
+28	1950	Danielle Seymour	Breakfast Racing Team	Beginner Female	34	Female	49:12.6	6:25.9	11:05.5	10:45.4	10:33.8	10:22.0						+3:51.5	+8.51%	92.16%	0.95%	1.35%	5	-
+29	1856	Linsey Gardner	Wallingmont Kids	Beginner Female	32	Female	49:15.3	6:35.5	10:55.3	10:25.5	10:38.2	10:40.8						+3:54.2	+8.61%	92.08%	0.86%	1.26%	5	-
+30	1892	Emmy Trivette		Beginner Female	24	Female	49:38.1	6:29.6	11:29.8	10:37.9	10:45.3	10:15.5						+4:17.0	+9.44%	91.37%	0.09%	0.50%	5	-
+31	1857	Lily Leaverton		Beginner Female	23	Female	49:53.0	6:26.9	11:11.7	10:14.5	11:35.5	10:24.4						+4:31.9	+9.99%	90.92%	-0.40%	0.00%	5	-
+32	1432	Ciara Drum	Me,Myself,I	Beginner Female	23	Female	49:56.8	6:38.2	11:22.7	10:41.8	10:49.8	10:24.3						+4:35.7	+10.13%	90.80%	-0.53%	-0.13%	5	-
+33	1860	Sage Mailhiot		Beginner Female	22	Female	50:00.3	6:38.9	11:40.3	10:39.3	10:33.4	10:28.4						+4:39.2	+10.26%	90.69%	-0.65%	-0.24%	5	-
+34	1899	Rebeca Bernard	Sunset Tavern Racing	Beginner Female	33	Female	50:29.7	6:24.6	11:51.3	10:54.2	10:40.6	10:39.0						+5:08.6	+11.34%	89.81%	-1.64%	-1.23%	5	-
+35	1952	Molly Stenovec		Beginner Female	43	Female	50:34.5	6:28.4	11:46.0	10:56.1	10:54.8	10:29.2						+5:13.4	+11.52%	89.67%	-1.80%	-1.39%	5	-
+36	1424	Danielle Zhang		Beginner Female	29	Female	50:37.0	6:24.0	11:39.2	10:48.0	10:49.9	10:55.9						+5:15.9	+11.61%	89.60%	-1.88%	-1.47%	5	-
+37	1426	Hannah Gould	Wallingmont Kids	Beginner Female	31	Female	50:39.3	6:37.0	11:44.9	10:49.3	10:48.9	10:39.2						+5:18.2	+11.69%	89.53%	-1.96%	-1.55%	5	-
+38	1905	Bronwyn Sprague	Spokeswomen Racing	Beginner Female	34	Female	50:48.6	6:32.9	11:36.6	10:52.8	11:11.9	10:34.4						+5:27.5	+12.04%	89.26%	-2.27%	-1.86%	5	-
+39	1883	Noah Wheeler		Beginner Female	24	Nonbinary	50:50.6	6:17.0	10:44.6	11:14.4	11:22.6	11:12.0						+5:29.5	+12.11%	89.20%	-2.34%	-1.92%	5	-
+40	1897	Megan Sandwith	Meg	Beginner Female	28	Female	50:52.1	6:25.8	11:07.3	10:51.5	11:16.0	11:11.5						+5:31.0	+12.16%	89.16%	-2.39%	-1.97%	5	-
+41	1898	Jessica Cavalli		Beginner Female	30	Female	51:07.8	6:32.1	11:50.9	10:59.6	10:57.3	10:47.9						+5:46.7	+12.74%	88.70%	-2.91%	-2.50%	5	-
+42	2302	BZ Mcbee	Sunset Tavern Racing	Beginner Female	35	Female	51:35.9	6:22.3	11:25.5	11:12.6	11:05.2	11:30.3						+6:14.8	+13.77%	87.89%	-3.86%	-3.44%	5	-
+43	1886	Joy Makdisi	Del Boca Vista	Beginner Female	40	Female	51:36.1	6:37.8	12:09.9	10:53.8	11:00.6	10:54.0						+6:15.0	+13.78%	87.89%	-3.86%	-3.44%	5	-
+44	1991	Maggie Whittier		Beginner Female	23	Female	51:51.1	6:20.6	10:54.8	11:21.4	11:48.0	11:26.3						+6:30.0	+14.33%	87.46%	-4.37%	-3.95%	5	-
+45	1437	Lauren Frueh		Beginner Female	24	Female	51:56.6	6:20.0	10:52.2	11:35.8	11:34.5	11:34.1						+6:35.5	+14.53%	87.31%	-4.55%	-4.13%	5	-
+46	1948	Meital Smith		Beginner Female	29	Female	51:57.0	6:28.2	12:11.8	11:05.6	11:16.9	10:54.5						+6:35.9	+14.55%	87.30%	-4.56%	-4.14%	5	-
+47	1433	Ash Patterson	Tainter Tots	Beginner Female	33	Female	52:02.8	6:36.8	11:55.2	11:01.1	11:12.3	11:17.4						+6:41.7	+14.76%	87.14%	-4.76%	-4.34%	5	-
+48	1423	Catherine Klem		Beginner Female	39	Female	52:07.0	6:18.1	11:20.6	11:38.6	11:29.9	11:19.8						+6:45.9	+14.92%	87.02%	-4.90%	-4.48%	5	-
+49	1888	Kellie MacPhee	Glute Factory Racing	Beginner Female	33	Female	52:12.9	6:31.2	11:44.8	10:49.5	12:09.9	10:57.5						+6:51.8	+15.13%	86.86%	-5.10%	-4.67%	5	-
+50	1961	Allie Brown		Beginner Female	34	Female	52:16.0	6:21.9	11:13.1	11:29.8	11:45.0	11:26.2						+6:54.9	+15.25%	86.77%	-5.20%	-4.78%	5	-
+51	1977	Amy Amend	Booger	Beginner Female	56	Female	52:22.3	6:21.0	11:09.7	11:09.8	11:08.6	12:33.2						+7:01.2	+15.48%	86.60%	-5.41%	-4.99%	5	-
+52	1949	Paulyna Lara	Hagens Berman	Beginner Female	36	Female	52:29.0	6:21.6	11:01.6	11:30.3	12:05.9	11:29.6						+7:07.9	+15.73%	86.41%	-5.64%	-5.21%	5	-
+53	1958	Allie Berry		Beginner Female	26	Female	52:32.4	6:31.9	11:50.4	11:15.1	11:29.3	11:25.7						+7:11.3	+15.85%	86.32%	-5.75%	-5.33%	5	-
+54	1414	Gabby Harness		Beginner Female	26	Female	52:33.7	6:27.6	11:53.7	11:15.4	11:36.2	11:20.8						+7:12.6	+15.90%	86.28%	-5.80%	-5.37%	5	-
+55	1418	Jacqueline Ortiz		Beginner Female	31	Female	52:37.3	6:28.3	11:31.7	11:32.2	12:09.5	10:55.6						+7:16.2	+16.03%	86.18%	-5.92%	-5.49%	5	-
+56	1438	Emily Seiller		Beginner Female	31	Female	52:53.7	6:33.5	11:56.3	11:06.8	11:39.9	11:37.2						+7:32.6	+16.63%	85.74%	-6.47%	-6.04%	5	-
+57	1926	Morgan Forman		Beginner Female	38	Female	53:11.9	6:33.0	12:24.7	11:12.3	11:27.9	11:34.0						+7:50.8	+17.30%	85.25%	-7.08%	-6.65%	5	-
+58	1894	Rachel O'Grady		Beginner Female	29	Female	53:14.1	6:28.7	11:44.9	11:22.1	11:32.7	12:05.7						+7:53.0	+17.38%	85.19%	-7.15%	-6.72%	5	-
+59	1960	Erin Anderson		Beginner Female	34	Female	54:20.3	6:36.1	12:52.5	11:31.6	11:26.2	11:53.9						+8:59.2	+19.82%	83.46%	-9.37%	-8.93%	5	-
+60	1959	Christy Teague		Beginner Female	35	Female	54:28.4	6:35.4	13:11.3	11:37.4	11:41.5	11:22.8						+9:07.3	+20.11%	83.25%	-9.64%	-9.20%	5	-
+61	1891	Nicole Cramer	Breakfast Racing Team	Beginner Female	32	Female	55:05.5	6:29.4	12:32.9	11:45.5	12:10.4	12:07.3						+9:44.4	+21.48%	82.32%	-10.89%	-10.44%	5	-
+62	1430	Bridget Fayden	Save A Horse Ride A Tandem	Beginner Female	32	Female	-1 lap	6:30.0	12:04.0	11:09.0	11:35.0	-						-	-	-	-	-	4	-
+63	1435	Jenna Moog		Beginner Female	43	Female	-1 lap	6:39.8	12:48.5	12:00.0	11:58.1	-						-	-	-	-	-	4	-
+64	1983	Caity Morray		Beginner Female	44	Female	-1 lap	6:58.6	11:36.0	12:23.7	12:29.0	-						-	-	-	-	-	4	-
+65	1953	Becci Danford		Beginner Female	32	Female	-1 lap	6:19.3	11:59.5	12:25.0	12:58.3	-						-	-	-	-	-	4	-
+66	1893	Sol Almeida		Beginner Female	25	Nonbinary	-1 lap	6:17.9	11:32.8	14:11.3	11:52.1	-						-	-	-	-	-	4	-
+67	1956	Jen Whitney Balkus		Beginner Female	48	Female	-1 lap	6:29.5	12:42.4	12:17.4	12:42.1	-						-	-	-	-	-	4	-
+68	726	Emiko Atherton	Breakfast Racing Team	Beginner Female	47	Female	-1 lap	6:35.7	13:03.0	12:14.3	12:25.4	-						-	-	-	-	-	4	-
+69	1439	Kenna Reed		Beginner Female	24	Female	-1 lap	6:28.0	13:13.1	12:22.9	12:40.7	-						-	-	-	-	-	4	-
+70	1880	Noja Lajauskaite	Alaska Airlines	Beginner Female	25	Female	-1 lap	6:39.8	13:06.8	12:50.9	12:44.9	-						-	-	-	-	-	4	-
+71	1442	Rachel Barron		Beginner Female	31	Female	-1 lap	6:38.6	13:06.7	13:30.1	13:10.0	-						-	-	-	-	-	4	-
+72	1415	Rebecca Wertheimer		Beginner Female	30	Female	-1 lap	6:39.5	13:06.2	13:29.3	13:10.9	-						-	-	-	-	-	4	-
+73	1417	Chelsey Funis		Beginner Female	39	Female	-1 lap	6:23.4	13:05.8	13:42.1	13:38.1	-						-	-	-	-	-	4	-
+74	1434	Hannah Leblanc	Alaska Airlines	Beginner Female	32	Female	-1 lap	1:00.0	9:00.0	10:00.0	27:17.0	-						-	-	-	-	-	4	-
+75	1859	Jaylynn Mclean	Riding Solo	Beginner Female	22	Female	-1 lap	6:21.5	12:51.0	14:35.1	14:56.3	-						-	-	-	-	-	4	-
+76	1895	Gina Auriemma		Beginner Female	39	Female	-1 lap	6:38.6	14:24.8	14:24.0	14:00.8	-						-	-	-	-	-	4	-
+77	1967	Shannon Nardi	Grit City Health	Beginner Female	32	Female	-1 lap	6:36.6	14:58.2	15:43.5	14:20.3	-						-	-	-	-	-	4	-
+78	1881	Mollie Smith		Beginner Female	17	Female	-3 laps	6:20.2	16:06.2	-	-	-						-	-	-	-	-	2	-
+79	1413	Khedija Aman		Beginner Female	19	Female	-4 laps	6:25.4	-	-	-	-						-	-	-	-	-	1	-
+80	2321	Sally Huston		Beginner Female	25	Female	-4 laps	29:05.9	-	-	-	-						-	-	-	-	-	1	-
+-	1416	Emory Strawn	Bad Ideas, Inc.	Beginner Female	31	Female	DNF	-	-	-	-	-						-	-	-	-	-	0	-
+-	1427	Lucie Reizian		Beginner Female	23	Female	DNF	-	-	-	-	-						-	-	-	-	-	0	-
+-	1901	Caroline Brunson		Beginner Female	32	Female	DNF	-	-	-	-	-						-	-	-	-	-	0	-
+-	1907	Laurissa Everett-Bulfin	Party Time	Beginner Female	42	Female	DNF	-	-	-	-	-						-	-	-	-	-	0	-
+-	2326	Brandee Gregory	Grit City Health	Beginner Female	41	Female	DNF	-	-	-	-	-						-	-	-	-	-	0	-
+-	-	Amy Hopkins		Beginner Female	39	Female	DNS											-	-	-	-	-	0	-
+-	-	Jovanna Talarico		Beginner Female	24	Female	DNS											-	-	-	-	-	0	-
+-	1421	Elisse Laroche		Beginner Female	42	Female	DNS											-	-	-	-	-	0	-
+-	1436	Margaret Capetz	Coalition Cycling	Beginner Female	23	Female	DNS											-	-	-	-	-	0	-
+-	1882	Christine Orzechowski	Breakfast Racing Team	Beginner Female	30	Female	DNS											-	-	-	-	-	0	-
+-	1966	Maddy Carlson		Beginner Female	22	Female	DNS											-	-	-	-	-	0	-
+																								
+		Beginner Male																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	3058	Nicholas Gjording		Beginner Male	25	Male	43:27.5	2:13.1	8:22.4	8:10.2	8:07.0	8:15.6	8:19.2					-	-	100%	9.00%	9.53%	6	-
+2	2363	Jack Meyers		Beginner Male	32	Male	44:32.6	2:18.2	8:42.3	8:27.3	8:13.7	8:22.0	8:29.1					+1:05.1	+2.50%	97.56%	6.72%	7.27%	6	-
+3	2958	Davis Love	Bikes On Tuesdays	Beginner Male	36	Male	44:32.9	2:08.4	8:22.1	8:32.9	8:26.5	8:38.0	8:25.0					+1:05.4	+2.51%	97.55%	6.71%	7.26%	6	33
+4	2648	Adam Weld	Wet Taint	Beginner Male	31	Male	44:48.2	2:10.8	8:39.2	8:28.9	8:28.0	8:41.1	8:20.2					+1:20.7	+3.09%	97.00%	6.18%	6.73%	6	-
+5	2709	Jake Reny		Beginner Male	30	Male	44:48.4	2:26.1	9:26.3	8:16.7	8:07.5	8:31.0	8:00.8					+1:20.9	+3.10%	96.99%	6.17%	6.72%	6	-
+6	2670	Matt Schilling	Riding Solo	Beginner Male	32	Male	44:54.5	2:10.2	8:30.1	8:34.9	8:11.8	8:58.4	8:29.1					+1:27.0	+3.34%	96.77%	5.96%	6.51%	6	25
+7	2684	Aleks Kharchuk	Liquid Velo	Beginner Male	31	Male	45:11.0	2:06.9	8:21.0	8:32.3	8:36.8	9:06.0	8:28.0					+1:43.5	+3.97%	96.18%	5.38%	5.94%	6	23
+8	2618	Matt Bertolini		Beginner Male	36	Male	45:35.3	2:08.5	8:54.2	8:33.5	8:40.3	8:43.7	8:35.1					+2:07.8	+4.90%	95.33%	4.54%	5.09%	6	-
+9	2564	Alexander Hale		Beginner Male	29	Male	45:57.5	2:24.7	9:51.8	8:23.6	8:20.2	8:34.6	8:22.6					+2:30.0	+5.75%	94.56%	3.76%	4.32%	6	-
+10	2658	Nate Pohl		Beginner Male	25	Male	46:12.6	2:08.5	8:57.3	8:41.2	8:49.3	8:49.2	8:47.1					+2:45.1	+6.33%	94.05%	3.23%	3.80%	6	-
+11	2582	Emmett Keeling	Husky Cycling	Beginner Male	18	Male	46:13.1	2:16.1	9:04.6	8:39.4	8:36.9	8:41.2	8:54.9					+2:45.6	+6.35%	94.03%	3.22%	3.78%	6	15
+12	2375	Jeff Nichols	Coalition Cycling	Beginner Male	33	Male	46:25.3	2:27.7	9:55.5	8:32.4	8:41.6	8:25.6	8:22.5					+2:57.8	+6.82%	93.62%	2.79%	3.36%	6	-
+13	2369	Stefan Heule		Beginner Male	37	Male	46:32.2	2:24.2	9:13.6	8:38.5	8:37.4	8:54.2	8:44.3					+3:04.7	+7.08%	93.39%	2.55%	3.12%	6	-
+14	2688	Derek Mickelson	Taterdog	Beginner Male	35	Male	46:37.3	2:09.0	8:38.7	8:41.8	9:07.4	9:13.1	8:47.3					+3:09.8	+7.28%	93.21%	2.37%	2.94%	6	-
+15	2963	Matthew Bourne		Beginner Male	25	Male	46:42.9	2:21.0	9:28.1	8:45.1	8:39.8	9:03.4	8:25.5					+3:15.4	+7.49%	93.03%	2.18%	2.75%	6	-
+16	92580	Nate Clark2	Apex Racing	Beginner Male	39	Male	46:44.7	2:11.8	9:15.5	8:40.9	8:49.1	9:02.7	8:44.7					+3:17.2	+7.56%	92.97%	2.11%	2.68%	6	10
+17	2635	Alexander Netzley		Beginner Male	25	Male	46:54.6	2:32.0	10:16.7	8:37.2	8:18.5	8:42.9	8:27.3					+3:27.1	+7.94%	92.64%	1.77%	2.34%	6	-
+18	2481	Sean Hill		Beginner Male	34	Male	47:03.0	2:12.6	8:53.0	8:58.2	8:55.7	9:02.5	9:01.0					+3:35.5	+8.26%	92.37%	1.48%	2.05%	6	-
+19	2626	Max Moore		Beginner Male	37	Male	47:03.9	2:24.4	9:36.0	8:38.4	8:53.1	9:02.5	8:29.5					+3:36.4	+8.30%	92.34%	1.44%	2.02%	6	-
+20	2951	John Claypoole		Beginner Male	30	Male	47:08.9	2:14.0	8:52.2	8:57.0	8:53.9	9:16.2	8:55.6					+3:41.4	+8.49%	92.17%	1.27%	1.84%	6	-
+21	2696	Aidan Wallace		Beginner Male	29	Male	47:10.1	2:28.9	10:01.1	8:47.3	8:32.3	8:37.3	8:43.2					+3:42.6	+8.54%	92.13%	1.23%	1.80%	6	-
+22	2652	Declan Mechem	Husky Cycling	Beginner Male	21	Male	47:14.0	2:32.2	10:17.3	8:39.0	8:28.4	8:30.4	8:46.7					+3:46.5	+8.69%	92.01%	1.09%	1.67%	6	-
+23	2602	Jarrod Luty	Taco Time Northwest Cycling Team	Beginner Male	38	Male	47:23.5	2:15.7	8:59.8	8:56.4	8:59.6	9:01.4	9:10.6					+3:56.0	+9.05%	91.70%	0.76%	1.34%	6	-
+24	2634	Vincent Mougon		Beginner Male	29	Male	47:25.6	2:11.5	8:41.9	9:01.7	8:53.2	9:22.1	9:15.2					+3:58.1	+9.13%	91.63%	0.69%	1.26%	6	-
+25	2644	Abraham Vanselow		Beginner Male	27	Male	47:28.1	2:25.1	10:27.8	8:44.6	8:44.6	8:34.0	8:32.0					+4:00.6	+9.23%	91.55%	0.60%	1.18%	6	-
+26	2964	Victor Dumas	Taco Time Northwest Cycling Team	Beginner Male	51	Male	47:41.4	2:25.2	9:19.7	8:49.2	8:57.9	9:03.2	9:06.2					+4:13.9	+9.74%	91.13%	0.14%	0.72%	6	-
+27	2545	Matan Michelson		Beginner Male	19	Male	47:46.9	2:24.3	9:35.3	8:43.5	8:59.6	9:01.3	9:02.9					+4:19.4	+9.95%	90.95%	-0.06%	0.53%	6	-
+28	2368	Clayton Ellington	MEGALODON HEGEMONY ATHLETICS	Beginner Male	29	Male	47:47.0	2:20.0	6:40.0	9:45.0	9:33.0	9:38.0	9:51.0					+4:19.5	+9.95%	90.95%	-0.06%	0.52%	6	-
+29	2638	Dave Cullingworth		Beginner Male	49	Male	47:55.4	2:09.9	8:46.1	9:03.7	9:17.0	9:18.6	9:20.1					+4:27.9	+10.27%	90.68%	-0.35%	0.23%	6	-
+30	2540	Henry Amend		Beginner Male	22	Male	47:56.2	2:13.3	9:10.5	9:11.6	9:15.6	9:13.1	8:52.1					+4:28.7	+10.30%	90.66%	-0.38%	0.20%	6	-
+31	2356	Michael Bruno	Pizza Pals	Beginner Male	37	Male	48:07.9	2:28.9	10:04.2	8:51.1	8:52.4	8:57.2	8:54.1					+4:40.4	+10.75%	90.29%	-0.79%	-0.20%	6	-
+32	3056	Lucas Romero	Soundbreak	Beginner Male	21	Male	48:16.9	2:22.0	9:38.2	9:04.8	9:06.4	9:11.7	8:53.8					+4:49.4	+11.10%	90.01%	-1.10%	-0.52%	6	-
+33	2674	Samuel Allen		Beginner Male	26	Male	48:20.4	2:23.7	9:58.4	9:10.1	9:05.9	8:54.1	8:48.2					+4:52.9	+11.23%	89.90%	-1.23%	-0.64%	6	-
+34	2962	Thomas Astier	Husky Cycling	Beginner Male	18	Male	48:22.4	2:17.2	9:30.4	8:55.9	9:26.2	9:26.8	8:45.9					+4:54.9	+11.31%	89.84%	-1.30%	-0.71%	6	-
+35	2569	Brennon Costello		Beginner Male	36	Male	48:26.0	2:25.1	10:03.0	9:06.1	9:06.4	8:56.1	8:49.3					+4:58.5	+11.45%	89.73%	-1.42%	-0.83%	6	-
+36	2653	Robert Forys		Beginner Male	51	Male	48:30.1	2:21.7	9:42.4	9:07.0	8:56.1	9:11.6	9:11.3					+5:02.6	+11.60%	89.60%	-1.56%	-0.97%	6	-
+37	2590	Javi Medrano		Beginner Male	25	Nonbinary	48:34.5	2:12.2	9:41.7	9:07.2	9:08.8	9:24.8	8:59.8					+5:07.0	+11.77%	89.47%	-1.72%	-1.13%	6	-
+38	2592	Doug Sharp		Beginner Male	59	Male	48:34.9	2:16.2	9:34.4	9:05.4	9:05.5	9:15.7	9:17.7					+5:07.4	+11.79%	89.45%	-1.73%	-1.14%	6	-
+39	3055	Sam Rennebohm		Beginner Male	41	Male	48:35.8	2:39.5	10:42.5	8:54.5	8:33.4	9:01.6	8:44.3					+5:08.3	+11.82%	89.43%	-1.76%	-1.17%	6	-
+40	2955	Jake Leitz		Beginner Male	24	Male	48:36.0	2:27.8	10:09.2	8:58.7	9:04.1	8:58.4	8:57.8					+5:08.5	+11.83%	89.42%	-1.77%	-1.18%	6	-
+41	2378	Kevin Pfeil		Beginner Male	26	Male	48:37.3	2:14.1	9:52.0	9:13.3	9:05.3	9:12.4	9:00.2					+5:09.8	+11.88%	89.38%	-1.82%	-1.22%	6	-
+42	2728	Mark Varner		Beginner Male	31	Male	48:50.2	2:31.3	10:10.2	9:06.9	8:57.6	9:06.9	8:57.3					+5:22.7	+12.38%	88.99%	-2.27%	-1.67%	6	-
+43	2373	Alex Blanchard		Beginner Male	30	Male	48:50.4	2:26.2	9:48.5	9:10.1	8:58.6	9:19.6	9:07.4					+5:22.9	+12.38%	88.98%	-2.27%	-1.68%	6	-
+44	2676	Chester Bennett		Beginner Male	44	Male	48:53.6	2:29.8	10:52.7	8:46.9	8:34.2	8:39.3	9:30.7					+5:26.1	+12.51%	88.88%	-2.38%	-1.79%	6	-
+45	92543	Mark Johnson2		Beginner Male	32	Male	48:56.8	2:17.9	9:07.1	8:43.0	8:58.4	10:26.0	9:24.4					+5:29.3	+12.63%	88.79%	-2.50%	-1.90%	6	-
+46	2371	Alex Andersson		Beginner Male	23	Male	49:00.6	2:36.6	10:45.8	8:55.2	8:44.6	8:56.6	9:01.8					+5:33.1	+12.77%	88.67%	-2.63%	-2.03%	6	-
+47	2680	Brad Xanthopoulos		Beginner Male	53	Male	49:07.3	2:13.4	9:09.4	9:09.6	9:13.0	9:49.6	9:32.3					+5:39.8	+13.03%	88.47%	-2.86%	-2.26%	6	-
+48	2579	Aaron Davis	Coalition Cycling	Beginner Male	30	Male	49:11.0	2:22.7	9:57.8	9:04.0	9:15.5	9:38.9	8:52.1					+5:43.5	+13.17%	88.36%	-2.99%	-2.39%	6	-
+49	2502	Eric Sanchez		Beginner Male	38	Male	49:11.4	2:16.7	9:17.0	9:03.2	9:16.0	9:46.3	9:32.2					+5:43.9	+13.19%	88.35%	-3.01%	-2.41%	6	-
+50	2365	David McKinnon	Coalition Cycling	Beginner Male	33	Male	49:11.5	2:26.8	10:15.5	9:27.3	8:47.3	9:11.6	9:03.0					+5:44.0	+13.19%	88.34%	-3.01%	-2.41%	6	-
+51	2967	Kieran Devany		Beginner Male	29	Male	49:15.5	2:21.2	10:00.5	9:09.7	9:15.3	9:22.7	9:06.1					+5:48.0	+13.35%	88.23%	-3.15%	-2.55%	6	-
+52	2655	Andrej Vogel		Beginner Male	31	Male	49:17.0	2:20.0	8:40.0	11:06.0	9:11.0	8:43.0	9:17.0					+5:49.5	+13.40%	88.18%	-3.20%	-2.60%	6	-
+53	2657	Malcolm Leclair		Beginner Male	31	Male	49:18.7	2:36.0	10:19.8	9:18.1	9:01.0	9:11.7	8:52.1					+5:51.2	+13.47%	88.13%	-3.26%	-2.66%	6	-
+54	2957	Noah Burgess	Bikes On Tuesday	Beginner Male	36	Male	49:20.4	2:22.1	10:40.4	9:12.9	8:50.0	9:11.8	9:03.2					+5:52.9	+13.53%	88.08%	-3.32%	-2.72%	6	-
+55	2706	Cooper Hart		Beginner Male	36	Male	49:26.8	2:24.7	9:54.3	9:54.5	9:05.8	9:05.9	9:01.6					+5:59.3	+13.78%	87.89%	-3.54%	-2.94%	6	-
+56	2358	Aaron Ohnsorg		Beginner Male	33	Male	49:27.2	2:11.3	9:11.8	9:23.2	9:52.6	9:23.0	9:25.3					+5:59.7	+13.79%	87.88%	-3.56%	-2.95%	6	-
+57	2622	James Wilson	Recycled Cycles Racing	Beginner Male	43	Male	49:51.0	2:15.2	9:33.2	9:35.4	9:18.5	9:35.3	9:33.4					+6:23.5	+14.71%	87.18%	-4.39%	-3.78%	6	-
+58	2687	Alexander Merrill		Beginner Male	27	Male	50:18.3	2:18.2	9:36.9	9:36.1	9:30.1	9:34.6	9:42.4					+6:50.8	+15.75%	86.39%	-5.34%	-4.73%	6	-
+59	2538	John Prieve		Beginner Male	61	Male	50:19.7	2:11.6	9:42.1	9:36.7	9:26.5	9:28.9	9:53.9					+6:52.2	+15.81%	86.35%	-5.39%	-4.78%	6	-
+60	2671	Westy Ford		Beginner Male	36	Male	51:12.6	2:20.1	9:57.1	9:26.6	9:04.9	9:03.6	11:20.3					+7:45.1	+17.84%	84.86%	-7.24%	-6.61%	6	-
+61	2628	Peter Fedrizzi	Washington Alpine Club	Beginner Male	30	Male	-1 lap	2:13.5	9:55.6	9:40.1	9:34.3	9:36.5	-					-	-	-	-	-	5	-
+62	2669	Galen Weld	Tainter Tots	Beginner Male	31	Male	-1 lap	2:10.2	9:15.0	9:33.5	9:45.7	10:16.4	-					-	-	-	-	-	5	-
+63	2973	Sam McCrea	Wallingmont Kids	Beginner Male	31	Male	-1 lap	2:47.6	11:03.7	9:20.9	9:21.2	8:46.9	-					-	-	-	-	-	5	-
+64	2649	Jonathan Cook		Beginner Male	36	Male	-1 lap	2:29.6	10:23.0	9:25.5	9:38.5	9:28.0	-					-	-	-	-	-	5	-
+65	2532	Mesud Abdu		Beginner Male	21	Male	-1 lap	2:35.8	10:20.2	9:35.8	9:28.5	9:39.7	-					-	-	-	-	-	5	-
+66	2667	Michael Deneroff		Beginner Male	30	Male	-1 lap	2:19.3	10:38.2	9:42.8	9:37.1	9:31.0	-					-	-	-	-	-	5	-
+67	2367	Cooper Elsworth		Beginner Male	35	Male	-1 lap	2:34.0	11:00.5	9:39.9	9:26.8	9:13.8	-					-	-	-	-	-	5	-
+68	3053	Ben Yan		Beginner Male	27	Male	-1 lap	2:21.4	10:22.5	9:53.7	9:40.3	9:37.2	-					-	-	-	-	-	5	-
+69	9536	Rafael Ronquillo2	A Cycling Team	Beginner Male	35	Male	-1 lap	2:20.4	10:04.0	9:53.3	9:58.1	9:40.0	-					-	-	-	-	-	5	-
+70	2370	Nikola Teslovich		Beginner Male	34	Male	-1 lap	2:34.0	11:07.9	9:32.5	9:53.4	8:57.7	-					-	-	-	-	-	5	-
+71	2530	Jacob Struzik		Beginner Male	35	Male	-1 lap	2:15.2	10:08.9	9:50.7	10:03.4	9:50.7	-					-	-	-	-	-	5	-
+72	2729	Jerome Couture		Beginner Male	33	Male	-1 lap	2:25.1	10:31.2	9:52.6	9:41.7	9:42.3	-					-	-	-	-	-	5	-
+73	2748	Conner Vanskiver		Beginner Male	34	Male	-1 lap	2:13.1	10:21.6	10:01.4	10:00.9	10:09.5	-					-	-	-	-	-	5	-
+74	2357	Quinn Kelly		Beginner Male	35	Male	-1 lap	2:32.7	11:12.5	9:35.4	9:51.8	9:36.9	-					-	-	-	-	-	5	-
+75	2679	Dani Carroll		Beginner Male	21	Male	-1 lap	2:20.7	10:31.7	10:29.5	9:54.8	9:36.5	-					-	-	-	-	-	5	-
+76	2960	Jay High		Beginner Male	31	Male	-1 lap	2:20.0	11:39.8	9:54.2	9:29.2	9:31.7	-					-	-	-	-	-	5	-
+77	2641	Payne Donaldson		Beginner Male	25	Male	-1 lap	2:19.6	10:40.7	10:01.5	10:04.9	9:52.0	-					-	-	-	-	-	5	-
+78	2950	James Erving		Beginner Male	32	Male	-1 lap	2:12.7	9:47.5	10:16.3	10:18.5	10:24.7	-					-	-	-	-	-	5	-
+79	2651	Lincoln Mongillo		Beginner Male	49	Male	-1 lap	2:13.4	9:39.5	10:23.3	10:32.8	10:14.2	-					-	-	-	-	-	5	-
+80	2480	Brian Aher		Beginner Male	41	Male	-1 lap	2:37.2	11:09.6	9:49.6	9:50.3	9:40.2	-					-	-	-	-	-	5	-
+81	2747	Bryan Higgins		Beginner Male	50	Male	-1 lap	2:31.0	10:47.9	9:51.5	9:55.6	10:01.5	-					-	-	-	-	-	5	-
+82	2633	Carter Alldredge		Beginner Male	33	Female	-1 lap	2:43.3	11:20.7	10:03.1	9:37.4	9:25.2	-					-	-	-	-	-	5	-
+83	2359	Anders Chen		Beginner Male	47	Male	-1 lap	2:42.0	11:10.5	9:45.7	9:39.9	9:53.8	-					-	-	-	-	-	5	-
+84	2479	Garret Kern		Beginner Male	28	Male	-1 lap	2:42.5	11:10.7	9:54.6	9:50.9	9:34.9	-					-	-	-	-	-	5	-
+85	2693	James Ly		Beginner Male	30	Male	-1 lap	2:22.1	9:57.3	10:18.0	10:17.3	10:19.3	-					-	-	-	-	-	5	-
+86	2599	Silas Strickland		Beginner Male	39	Male	-1 lap	2:19.4	10:04.2	10:07.2	10:26.8	10:29.0	-					-	-	-	-	-	5	-
+87	2956	George White		Beginner Male	32	Male	-1 lap	2:30.2	11:49.5	9:50.4	9:35.6	9:43.4	-					-	-	-	-	-	5	-
+88	2975	Toby Semroc		Beginner Male	56	Male	-1 lap	2:41.1	11:34.3	10:03.9	9:40.2	9:35.5	-					-	-	-	-	-	5	-
+89	2352	Maxwell Olberding	JG Wentworth	Beginner Male	31	Male	-1 lap	2:20.7	10:45.2	10:02.9	10:24.4	10:11.2	-					-	-	-	-	-	5	-
+90	2646	Garren Miler		Beginner Male	27	Male	-1 lap	2:39.5	10:29.8	10:36.6	10:00.9	9:59.5	-					-	-	-	-	-	5	-
+91	2965	Cole Selby		Beginner Male	30	Male	-1 lap	2:09.6	9:48.7	10:44.8	10:38.8	10:29.8	-					-	-	-	-	-	5	-
+92	2645	Jack Unruh		Beginner Male	26	Male	-1 lap	2:31.5	10:39.3	10:03.1	10:18.4	10:21.6	-					-	-	-	-	-	5	-
+93	2376	Matthew Mason		Beginner Male	35	Male	-1 lap	2:22.7	10:45.7	10:30.8	10:19.5	10:03.0	-					-	-	-	-	-	5	-
+94	2640	Jason Warchol		Beginner Male	38	Male	-1 lap	2:16.4	10:48.1	10:23.7	10:23.9	10:11.0	-					-	-	-	-	-	5	-
+95	2966	Matthew Taylor		Beginner Male	38	Male	-1 lap	2:49.0	10:46.0	10:46.0	10:05.7	9:39.3	-					-	-	-	-	-	5	-
+96	2637	Stoyan Komitov		Beginner Male	29	Male	-1 lap	2:46.0	11:35.5	9:51.4	10:23.5	9:31.1	-					-	-	-	-	-	5	-
+97	2364	Finn Andersson		Beginner Male	21	Male	-1 lap	2:40.5	11:32.5	9:57.6	10:14.7	9:43.6	-					-	-	-	-	-	5	-
+98	2647	Doug Sovde		Beginner Male	54	Male	-1 lap	2:23.4	10:08.0	9:54.8	11:03.9	10:39.4	-					-	-	-	-	-	5	-
+99	2691	Jiacheng (J) Guo		Beginner Male	29	Male	-1 lap	2:18.7	10:37.4	10:14.2	10:37.9	10:23.5	-					-	-	-	-	-	5	-
+100	2968	Kyle Helfrich		Beginner Male	31	Male	-1 lap	2:12.7	10:04.8	10:44.7	10:50.7	10:25.6	-					-	-	-	-	-	5	-
+101	2659	David Lai		Beginner Male	39	Male	-1 lap	2:31.6	11:09.5	10:23.9	10:18.8	10:00.0	-					-	-	-	-	-	5	-
+102	2677	Oliver Lopez	Apex Racing	Beginner Male	28	Male	-1 lap	2:46.8	11:35.4	9:54.5	10:31.9	9:41.1	-					-	-	-	-	-	5	-
+103	2372	Isaac Baik		Beginner Male	25	Male	-1 lap	2:37.1	10:47.4	10:09.6	10:39.0	10:19.5	-					-	-	-	-	-	5	-
+104	2675	Edward Lautch		Beginner Male	24	Male	-1 lap	2:38.5	11:17.1	10:07.1	10:10.9	10:19.9	-					-	-	-	-	-	5	-
+105	2678	Darrin Cook		Beginner Male	45	Male	-1 lap	2:14.8	10:26.3	10:15.6	10:59.8	10:37.2	-					-	-	-	-	-	5	-
+106	2952	Isaac Bronfine		Beginner Male	23	Male	-1 lap	2:39.7	11:40.1	10:14.7	10:05.5	9:55.3	-					-	-	-	-	-	5	-
+107	2510	Abram Gir		Beginner Male	34	Male	-1 lap	2:14.1	9:51.4	10:44.6	10:54.5	10:52.1	-					-	-	-	-	-	5	-
+108	2723	Adam Levy		Beginner Male	29	Male	-1 lap	2:48.4	11:40.7	10:07.2	10:14.7	9:58.9	-					-	-	-	-	-	5	-
+109	2672	Zach Gardner		Beginner Male	36	Male	-1 lap	2:48.0	11:17.0	10:08.0	10:24.3	10:13.1	-					-	-	-	-	-	5	-
+110	2354	Jay Franco		Beginner Male	27	Male	-1 lap	2:45.3	11:56.2	10:21.5	10:01.0	9:47.2	-					-	-	-	-	-	5	-
+111	2953	Owen Downs	Apex Racing	Beginner Male	27	Male	-1 lap	2:23.7	11:30.3	10:04.0	10:43.1	10:10.5	-					-	-	-	-	-	5	-
+112	3057	Martin Budde		Beginner Male	31	Male	-1 lap	2:18.0	10:05.6	11:35.0	10:42.0	10:11.3	-					-	-	-	-	-	5	-
+113	2355	Zachary Ladwig		Beginner Male	34	Male	-1 lap	2:45.7	11:37.4	9:56.9	10:35.0	9:57.0	-					-	-	-	-	-	5	-
+114	2959	Nate Sachs		Beginner Male	25	Male	-1 lap	2:35.6	10:57.5	9:56.2	10:43.3	10:52.7	-					-	-	-	-	-	5	-
+115	2969	Zach Baron		Beginner Male	39	Male	-1 lap	2:43.1	11:28.1	10:28.0	10:26.9	10:05.6	-					-	-	-	-	-	5	-
+116	2673	Adam Bernberg	Wallingmont Kids	Beginner Male	31	Male	-1 lap	2:46.5	11:10.2	10:25.9	10:17.9	10:38.7	-					-	-	-	-	-	5	-
+117	2643	Ethan Stone		Beginner Male	24	Male	-1 lap	2:23.7	10:41.4	10:32.8	10:52.9	10:54.5	-					-	-	-	-	-	5	-
+118	2685	Ilan Gmach		Beginner Male	29	Male	-1 lap	2:20.0	9:40.0	12:45.0	9:15.0	11:27.0	-					-	-	-	-	-	5	-
+119	2632	Casey Brocato		Beginner Male	36	Male	-1 lap	2:19.2	10:13.0	10:44.3	11:33.6	10:38.8	-					-	-	-	-	-	5	-
+120	2362	Michael Nill	Taco Time Northwest Cycling Team	Beginner Male	37	Male	-1 lap	2:22.4	12:22.0	10:13.2	10:23.2	10:22.2	-					-	-	-	-	-	5	-
+121	2631	Mike Luedke		Beginner Male	52	Male	-1 lap	2:21.6	10:26.0	10:59.9	11:15.6	10:47.4	-					-	-	-	-	-	5	-
+122	2630	Stephen Birkhold		Beginner Male	66	Male	-1 lap	2:37.6	11:46.7	10:47.0	10:20.2	10:21.9	-					-	-	-	-	-	5	-
+123	2353	Reagan Foxley		Beginner Male	30	Male	-1 lap	2:47.9	11:47.9	10:43.7	10:34.7	10:07.1	-					-	-	-	-	-	5	-
+124	3059	Ian Anders		Beginner Male	29	Male	-1 lap	2:42.1	11:49.3	10:51.9	10:39.7	10:35.3	-					-	-	-	-	-	5	-
+125	2478	Matthew Ramina		Beginner Male	28	Male	-1 lap	2:13.9	11:30.6	11:04.0	11:17.9	10:55.5	-					-	-	-	-	-	5	-
+126	2533	Ignacio De La Higuera		Beginner Male	43	Male	-1 lap	2:35.7	11:11.9	10:48.0	11:00.7	11:33.2	-					-	-	-	-	-	5	-
+127	2694	Confucius Kinney	2nd Cycle Racing	Beginner Male	20	Male	-1 lap	2:34.2	11:16.1	10:50.7	11:07.5	11:23.8	-					-	-	-	-	-	5	-
+128	2947	Henry Fouillade		Beginner Male	21	Male	-1 lap	2:27.9	10:35.1	10:37.1	11:46.6	11:49.7	-					-	-	-	-	-	5	-
+129	2948	Gus Burt		Beginner Male	25	Male	-1 lap	2:37.6	11:53.5	10:53.6	10:54.2	10:58.2	-					-	-	-	-	-	5	-
+130	2361	Mike Phillips		Beginner Male	45	Male	-1 lap	2:19.7	10:58.2	11:37.4	11:18.4	11:21.1	-					-	-	-	-	-	5	-
+131	2946	David Matyjasik	Time Bomb Racing	Beginner Male	45	Male	-1 lap	2:18.5	12:31.5	11:01.9	10:55.3	11:02.7	-					-	-	-	-	-	5	-
+132	2949	Harshal Savla		Beginner Male	30	Male	-1 lap	2:37.0	11:45.5	10:53.9	11:34.9	11:29.9	-					-	-	-	-	-	5	-
+133	2692	Aaron Chamberlin	Riding Solo	Beginner Male	44	Male	-1 lap	2:34.5	11:58.9	11:09.4	11:07.4	11:36.0	-					-	-	-	-	-	5	-
+134	2374	Andrew Sperling-Sandona		Beginner Male	44	Male	-1 lap	2:31.6	11:42.3	11:28.2	11:41.5	11:27.2	-					-	-	-	-	-	5	-
+135	2695	Troy Elvins	2nd Cycle Racing	Beginner Male	29	Male	-1 lap	2:34.4	11:52.6	11:26.7	11:32.7	11:27.2	-					-	-	-	-	-	5	-
+136	2360	Jonny Tam		Beginner Male	42	Male	-1 lap	2:20.0	12:08.0	11:26.0	11:41.0	11:20.8	-					-	-	-	-	-	5	-
+136	2636	Matthew Connolly	Mine	Beginner Male	31	Male	-1 lap	2:30.2	11:53.6	11:33.6	11:29.1	11:29.3	-					-	-	-	-	-	5	-
+138	1266	Andrew Rudy		Beginner Male	28	Male	-1 lap	2:16.1	11:28.3	11:38.3	12:32.3	12:21.6	-					-	-	-	-	-	5	-
+139	2690	Donald Meyer	Recycled Cycles Racing	Beginner Male	74	Male	-1 lap	2:20.4	12:38.9	11:54.4	11:55.4	12:03.0	-					-	-	-	-	-	5	-
+140	2366	Ryan Merrick		Beginner Male	52	Male	-1 lap	2:27.3	11:37.2	11:17.0	14:33.8	11:01.3	-					-	-	-	-	-	5	-
+141	2971	Briskans Shibale		Beginner Male	27	Male	-1 lap	2:17.5	11:53.2	12:20.3	12:09.7	12:18.0	-					-	-	-	-	-	5	-
+142	2654	Jonah Galvin	Me Myself And I	Beginner Male	32	Male	-1 lap	2:43.7	12:05.1	11:54.7	12:36.2	11:59.8	-					-	-	-	-	-	5	-
+143	2650	Patrick Taylor	LFP B.O.O.K Club	Beginner Male	59	Male	-1 lap	2:18.4	11:29.0	12:20.8	12:27.0	13:59.1	-					-	-	-	-	-	5	-
+144	2656	Anthony Devita		Beginner Male	59	Male	-2 laps	2:21.6	10:30.4	9:50.6	9:58.2	-	-					-	-	-	-	-	4	-
+145	2639	Ben Allen		Beginner Male	31	Male	-2 laps	2:35.4	10:45.2	10:25.3	11:28.4	-	-					-	-	-	-	-	4	-
+146	2539	Jonathan Nardi	Grit City Health	Beginner Male	36	Male	-2 laps	2:32.8	11:34.4	10:34.8	11:19.4	-	-					-	-	-	-	-	4	-
+147	2534	Phil Caple		Beginner Male	62	Male	-2 laps	2:34.3	12:28.7	12:19.9	13:16.6	-	-					-	-	-	-	-	4	-
+148	2970	Duncan Wolfe	Cascade Bicycle Studio	Beginner Male	37	Male	-3 laps	2:10.2	9:37.4	10:46.1	-	-	-					-	-	-	-	-	3	-
+149	2377	Elliot Lorenz		Beginner Male	26	Male	-3 laps	2:24.6	11:44.0	12:15.3	-	-	-					-	-	-	-	-	3	-
+150	2681	Adam Konig	Team It's Just Me, Adam	Beginner Male	29	Male	-3 laps	2:17.4	12:28.4	12:30.6	-	-	-					-	-	-	-	-	3	-
+151	2535	Jackson Hursh		Beginner Male	14	Male	-3 laps	2:41.4	12:41.6	12:06.4	-	-	-					-	-	-	-	-	3	-
+152	2529	Khalifala Dukuly	MTP	Beginner Male	19	Male	-3 laps	2:34.8	22:39.7	11:38.8	-	-	-					-	-	-	-	-	3	-
+153	92415	Stephen Carter2	Planet PDX	Beginner Male	47	Male	-3 laps	2:39.0	11:04.4	32:38.9	-	-	-					-	-	-	-	-	3	-
+154	2482	Toan Bui		Beginner Male	41	Male	-3 laps	2:28.4	21:07.5	27:05.9	-	-	-					-	-	-	-	-	3	-
+155	2642	Daniel Troost		Beginner Male	43	Male	-4 laps	2:20.8	10:12.0	-	-	-	-					-	-	-	-	-	2	-
+156	2682	Milez Pryor		Beginner Male	19	Male	-4 laps	2:38.3	11:35.7	-	-	-	-					-	-	-	-	-	2	-
+157	2537	Phillip Lord	Major Taylor Project	Beginner Male	48	Male	-4 laps	2:38.3	11:36.0	-	-	-	-					-	-	-	-	-	2	-
+158	2531	Khemin Sao		Beginner Male	15	Male	-4 laps	2:40.6	12:22.9	-	-	-	-					-	-	-	-	-	2	-
+159	2961	Jim Becker		Beginner Male	69	Male	-4 laps	2:20.0	13:26.0	-	-	-	-					-	-	-	-	-	2	-
+160	2668	Andy Scott		Beginner Male	38	Male	-4 laps	2:16.3	37:33.6	-	-	-	-					-	-	-	-	-	2	-
+161	2972	Dan Depew	Recycled Cycles Racing	Beginner Male	39	Male	-5 laps	2:16.1	-	-	-	-	-					-	-	-	-	-	1	-
+162	2382	Zachary Wolfe		Beginner Male	35	Male	-5 laps	2:18.1	-	-	-	-	-					-	-	-	-	-	1	-
+163	2683	Jakes Gitonga		Beginner Male	17	Male	-5 laps	2:42.8	-	-	-	-	-					-	-	-	-	-	1	-
+164	2689	Mark Bandy		Beginner Male	59	Male	-5 laps	15:11.9	-	-	-	-	-					-	-	-	-	-	1	-
+-	2713	Thomas Dobrot		Beginner Male	33	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	-	Chris Tanimoto		Beginner Male	40	Male	DNS											-	-	-	-	-	0	-
+-	-	Keith Harrison		Beginner Male	40	Male	DNS											-	-	-	-	-	0	-
+-	-	Patrick Penoyar		Beginner Male	40	Male	DNS											-	-	-	-	-	0	-
+-	-	Russ Reininger		Beginner Male	40	Male	DNS											-	-	-	-	-	0	-
+-	-	Will Jarvis		Beginner Male	37	Male	DNS											-	-	-	-	-	0	-
+-	-	Jose Anguiano	Del Boca Vista	Beginner Male	43	Male	DNS											-	-	-	-	-	0	-
+-	-	Noah Chapman	2020 Fuel	Beginner Male	27	Male	DNS											-	-	-	-	-	0	-
+-	2483	Ethan Rothenberg	Bish Bash Bosh	Beginner Male	26	Male	DNS											-	-	-	-	-	0	-
+-	2484	Max Strohm	A Cycling Team	Beginner Male	25	Male	DNS											-	-	-	-	-	0	-
+-	2686	Bobby Mead		Beginner Male	44	Male	DNS											-	-	-	-	-	0	-
+																								
+		Cat 1/2 Female																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7	Lap 8	Lap 9		Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1739	Mindy McCutcheon	The Lost Co	Cat 1/2 Female	42	Female	1:01:51.5	2:50.3	7:18.7	7:39.8	7:19.8	7:29.4	7:26.5	7:24.9	7:22.1	7:00.0		-	-	100%	5.13%	6.11%	9	40
+2	1793	Courtenay Mcfadden		Cat 1/2 Female	41	Female	1:01:57.1	2:49.9	7:17.1	7:39.0	7:22.0	7:29.9	7:26.7	7:29.5	7:23.0	7:00.0		+0:05.6	+0.15%	99.85%	4.98%	5.96%	9	-
+3	1784	Ryan Connolly	Booger	Cat 1/2 Female	21	Female	1:02:40.6	2:50.5	7:19.1	7:51.7	7:30.0	7:35.8	7:29.5	7:34.1	7:29.9	7:00.0		+0:49.1	+1.32%	98.69%	3.87%	4.86%	9	-
+4	1796	Becca Book2	A Cycling Team	Cat 1/2 Female	37	Female	1:03:27.4	2:50.4	7:18.1	7:46.6	7:31.3	7:39.7	7:45.7	7:48.3	7:47.3	7:00.0		+1:35.9	+2.58%	97.48%	2.68%	3.68%	9	30
+5	1789	Brenna Wrye-Simpson	Team S&M CX	Cat 1/2 Female	39	Female	1:05:03.0	2:51.0	7:17.4	7:19.8	7:49.2	7:53.7	7:54.5	7:59.6	7:57.8	8:00.0		+3:11.5	+5.16%	95.09%	0.23%	1.26%	9	27
+6	1787	Rachel Geiter	Team S&M CX	Cat 1/2 Female	36	Female	1:05:41.9	2:49.7	7:18.8	7:31.7	7:55.7	7:58.2	7:58.4	8:07.6	8:01.8	8:00.0		+3:50.4	+6.21%	94.16%	-0.76%	0.28%	9	25
+7	1702	Heidi Wood		Cat 1/2 Female	41	Female	1:06:03.8	2:51.0	7:31.2	7:47.7	7:57.3	7:59.0	8:06.2	7:53.3	7:58.1	8:00.0		+4:12.3	+6.80%	93.63%	-1.32%	-0.28%	9	-
+8	281	Paige Holden	NWCX Project	Cat 1/2 Female	14	Female	1:06:29.4	2:49.6	7:28.1	7:34.5	7:49.9	8:05.9	8:07.9	8:18.2	8:15.3	8:00.0		+4:37.9	+7.49%	93.03%	-1.98%	-0.92%	9	21
+9	1790	Kat Hampton	Team Oregon P/B Rodda Paint	Cat 1/2 Female	40	Female	1:06:51.0	2:51.8	8:02.6	7:56.3	7:49.4	8:03.6	8:02.1	8:00.0	7:59.2	8:06.0		+4:59.5	+8.07%	92.53%	-2.53%	-1.47%	9	-
+10	1792	Anne Usher		Cat 1/2 Female	47	Female	1:07:17.3	2:53.1	8:14.4	7:57.6	7:52.2	7:57.6	8:01.2	8:27.2	8:00.0	7:54.0		+5:25.8	+8.78%	91.93%	-3.20%	-2.14%	9	-
+11	1775	Jenna Lingwood	Team S&M CX	Cat 1/2 Female	45	Female	1:07:30.1	2:51.3	7:32.9	7:54.5	8:12.1	8:10.0	8:07.6	8:11.9	8:29.8	8:00.0		+5:38.6	+9.12%	91.64%	-3.53%	-2.46%	9	15
+12	1800	Julie Robertson Zivin	Booger	Cat 1/2 Female	57	Female	1:07:31.7	2:50.9	8:03.5	8:00.3	7:58.5	8:10.7	8:04.7	8:14.7	8:08.4	8:00.0		+5:40.2	+9.17%	91.60%	-3.57%	-2.50%	9	-
+13	1791	Frances Amend	Booger	Cat 1/2 Female	19	Female	-1 lap	2:52.1	7:44.7	8:11.7	8:02.3	8:04.1	8:33.9	8:34.0	8:00.0	-		-	-	-	-	-	8	-
+14	2325	Bry Osmonson		Cat 1/2 Female	35	Female	-1 lap	2:51.7	8:04.5	8:12.8	8:13.5	8:23.3	8:34.0	8:37.2	8:00.0	-		-	-	-	-	-	8	-
+15	1785	Hannah Thomas	A&B	Cat 1/2 Female	30	Female	-1 lap	2:52.4	8:06.2	8:27.8	8:27.9	8:34.2	8:30.1	8:24.0	8:00.0	-		-	-	-	-	-	8	11
+16	1795	Joanna Mensher	Keller Rohrbach	Cat 1/2 Female	48	Female	-1 lap	2:50.9	8:05.0	8:44.5	8:21.8	8:30.9	8:35.4	8:35.7	8:00.0	-		-	-	-	-	-	8	10
+17	1786	Ella Olson	Booger	Cat 1/2 Female	16	Female	-1 lap	2:51.3	8:04.0	8:02.8	8:55.6	9:10.1	8:59.2	9:45.7	9:00.0	-		-	-	-	-	-	8	-
+18	1738	Brittany Salley-Rains	Trusty Switchblade	Cat 1/2 Female	36	Female	-1 lap	2:52.6	8:03.7	8:43.4	8:49.9	8:57.2	10:14.1	9:33.3	8:00.3	-		-	-	-	-	-	8	8
+																								
+		Cat 1/2 Female 40+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1032	Kelly Welbourn		Cat 1/2 Female 40+	56	Female	44:57.4	4:34.2	8:02.9	8:05.8	8:02.4	8:13.3	7:58.8					-	-	100%	6.16%	4.84%	6	-
+2	1050	Jodi Duquette		Cat 1/2 Female 40+	55	Female	44:58.6	4:34.3	8:04.1	8:04.1	8:03.4	8:12.9	7:59.8					+0:01.2	+0.04%	99.96%	6.12%	4.80%	6	-
+3	1031	Colleen Murphy	Cascadia Rising	Cat 1/2 Female 40+	41	Female	46:36.4	4:34.7	8:18.5	8:14.1	8:27.2	8:25.4	8:36.5					+1:39.0	+3.67%	96.46%	2.72%	1.35%	6	33
+4	1049	Kenda Super	PNW Colavita Factor	Cat 1/2 Female 40+	50	Female	46:41.7	4:34.1	8:25.4	8:25.9	8:30.9	8:30.7	8:14.7					+1:44.3	+3.87%	96.28%	2.54%	1.16%	6	30
+5	1366	Jessica Murdin	Keller Rohrbach	Cat 1/2 Female 40+	52	Female	46:45.5	4:34.1	8:18.2	8:29.8	8:32.6	8:26.5	8:24.3					+1:48.1	+4.01%	96.15%	2.40%	1.03%	6	27
+6	1120	Heather Fourie	Spokeswomen Racing	Cat 1/2 Female 40+	45	Female	46:48.0	4:33.7	8:13.5	8:27.1	8:32.4	8:35.7	8:25.6					+1:50.6	+4.10%	96.06%	2.32%	0.94%	6	25
+7	1016	Jess Templeton	Adequate Cycling	Cat 1/2 Female 40+	46	Female	47:13.9	4:34.3	8:05.5	8:35.5	8:36.3	8:22.3	9:00.0					+2:16.5	+5.06%	95.18%	1.42%	0.02%	6	23
+8	1012	Sabrina Hirsch	QUICKPRO	Cat 1/2 Female 40+	44	Female	47:14.6	4:35.2	8:24.6	8:32.6	8:39.5	8:33.1	8:29.6					+2:17.2	+5.09%	95.16%	1.39%	0.00%	6	21
+9	1046	Sally Moore	A Cycling Team	Cat 1/2 Female 40+	47	Female	47:56.5	4:33.4	8:23.7	8:32.5	8:38.1	8:46.9	9:01.9					+2:59.1	+6.64%	93.77%	-0.07%	-1.48%	6	19
+10	1010	Megan Ramey		Cat 1/2 Female 40+	50	Female	48:22.9	8:11.1	8:48.1	8:49.8	8:46.3	8:47.6	5:00.0					+3:25.5	+7.62%	92.92%	-0.98%	-2.41%	6	-
+11	1015	Amy Betz	Black Sheep Velo	Cat 1/2 Female 40+	50	Female	48:43.4	4:33.6	8:36.4	8:53.3	9:00.4	8:55.5	8:44.2					+3:46.0	+8.38%	92.27%	-1.70%	-3.13%	6	-
+12	1029	Marie Smith	A&B	Cat 1/2 Female 40+	44	Female	48:48.3	4:33.8	8:34.1	8:39.6	9:02.0	8:58.8	9:00.0					+3:50.9	+8.56%	92.11%	-1.87%	-3.31%	6	14
+13	2328	Marika Yumang	Trusty Switchblade	Cat 1/2 Female 40+	41	Female	51:00.9	4:35.6	8:55.8	9:30.4	8:59.1	9:00.0	10:00.0					+6:03.5	+13.48%	88.12%	-6.48%	-7.98%	6	13
+14	1033	Dani Stiles	Team 10 Barrel	Cat 1/2 Female 40+	50	Female	51:11.1	4:35.7	9:05.8	9:24.7	9:28.7	9:28.0	9:08.2					+6:13.7	+13.85%	87.83%	-6.84%	-8.34%	6	12
+15	1011	Linda Nalis	Spokeswomen Racing	Cat 1/2 Female 40+	57	Female	51:19.8	4:34.3	8:53.3	9:22.9	9:15.7	9:57.1	9:16.5					+6:22.4	+14.18%	87.58%	-7.14%	-8.65%	6	-
+16	92351	Ella Dorband	Liquid Velo	Cat 1/2 Female 40+	41	Female	-2 laps	3:19.8	4:35.5	8:38.3	8:00.8	-	-					-	-	-	-	-	4	-
+-	-	Hannah McCabe	Grit City Health	Cat 1/2 Female 40+	42	Female	DNS											-	-	-	-	-	0	-
+																								
+		Cat 1/2 Male																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7	Lap 8	Lap 9	Lap 10	Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	25	Jake Johansen		Cat 1/2 Male	21	Male	59:28.8	0:31.6	6:28.7	6:29.3	6:29.6	6:35.5	6:30.0	6:44.8	6:34.5	6:34.1	6:30.7	-	-	100%	5.71%	5.52%	10	-
+2	24	Bennett Gassner	Booger	Cat 1/2 Male	17	Male	59:34.0	0:01.0	5:59.0	6:00.0	6:00.0	10:00.0	6:00.0	6:00.0	6:00.0	6:00.0	7:34.0	+0:05.2	+0.15%	99.85%	5.57%	5.38%	10	36
+3	26	Scott Funston		Cat 1/2 Male	26	Male	59:46.3	0:29.8	6:29.5	6:30.7	6:29.1	6:36.0	6:29.7	6:44.0	6:35.5	6:33.0	6:49.0	+0:17.5	+0.49%	99.51%	5.24%	5.06%	10	-
+4	62	Ronan Kroll	Booger	Cat 1/2 Male	16	Male	1:00:00.5	0:30.3	6:29.6	6:31.2	6:27.8	6:38.1	6:36.1	6:36.7	6:40.2	6:41.2	6:49.3	+0:31.7	+0.89%	99.12%	4.87%	4.68%	10	-
+5	23	Noah Sanders	MMRAAS	Cat 1/2 Male	22	Male	1:00:38.9	0:30.6	6:28.7	6:30.7	6:09.7	6:53.3	6:48.8	6:17.1	7:00.0	7:00.0	7:00.0	+1:10.1	+1.96%	98.07%	3.85%	3.67%	10	-
+6	200	Robin Cummings2	Team S&M	Cat 1/2 Male	32	Nonbinary	1:00:56.4	0:30.1	6:28.9	6:35.2	6:41.3	6:49.3	6:41.9	6:46.0	6:45.1	6:47.7	6:50.9	+1:27.6	+2.45%	97.60%	3.39%	3.20%	10	25
+7	19	Eric Olsen	FoolSpeed Collective	Cat 1/2 Male	27	Male	1:01:29.9	0:30.0	6:37.8	6:49.4	6:45.8	6:44.7	6:44.8	6:49.4	6:52.1	6:49.8	6:46.1	+2:01.1	+3.39%	96.72%	2.51%	2.32%	10	23
+8	1	Sam Owens		Cat 1/2 Male	39	Male	1:01:43.5	7:01.4	0:22.8	6:18.4	6:49.1	6:45.4	6:56.3	6:54.2	6:50.4	6:45.9	6:59.6	+2:14.7	+3.77%	96.36%	2.15%	1.96%	10	-
+9	29	Wells Tanner		Cat 1/2 Male	23	Male	1:02:12.0	6:53.7	0:02.0	6:50.3	7:00.0	7:00.0	7:00.0	7:00.0	7:00.0	7:00.0	6:26.0	+2:43.2	+4.57%	95.63%	1.39%	1.20%	10	-
+10	67	Jon Okenfuss	Hagens Berman	Cat 1/2 Male	33	Male	1:02:21.6	0:29.9	6:48.5	6:52.5	6:51.0	6:59.6	6:57.0	6:55.8	6:53.9	6:50.2	6:43.2	+2:52.8	+4.84%	95.38%	1.14%	0.95%	10	17
+11	21	Andrew Loaiza		Cat 1/2 Male	39	Male	1:02:53.6	0:30.5	6:34.5	6:23.1	6:55.4	6:56.3	7:00.5	7:00.6	7:32.7	7:00.0	7:00.0	+3:24.8	+5.74%	94.57%	0.29%	0.10%	10	-
+12	73	Taylor Peterson	Hagens Berman	Cat 1/2 Male	33	Male	1:03:01.2	0:30.4	6:48.2	6:52.8	6:52.7	6:58.5	6:56.0	6:55.6	7:00.7	7:03.0	7:03.3	+3:32.4	+5.95%	94.38%	0.09%	-0.10%	10	14
+13	74	Garrett Clark		Cat 1/2 Male	29	Male	1:03:24.2	0:30.1	6:40.4	6:43.0	6:46.8	7:11.1	6:57.7	7:07.4	7:12.4	7:15.3	7:00.0	+3:55.4	+6.60%	93.81%	-0.51%	-0.71%	10	-
+14	36	Boris Grant-Riess	Booger	Cat 1/2 Male	17	Male	1:03:28.3	0:29.4	6:40.0	6:49.9	7:01.7	7:00.6	7:01.0	7:00.3	7:11.3	7:15.7	6:58.4	+3:59.5	+6.71%	93.71%	-0.62%	-0.82%	10	-
+15	55	Walker Bohannan	Premier Racing	Cat 1/2 Male	34	Male	1:04:56.6	0:31.0	6:59.1	7:16.5	7:10.2	7:11.8	7:17.7	7:13.9	7:14.9	7:01.5	7:00.0	+5:27.8	+9.19%	91.59%	-2.96%	-3.16%	10	-
+16	6	Gavin Rear	A&B - Benchmark Vehicles	Cat 1/2 Male	29	Male	1:05:00.8	0:31.8	7:07.4	7:05.3	7:23.6	7:03.4	7:07.6	7:19.6	7:16.7	7:05.4	7:00.0	+5:32.0	+9.30%	91.49%	-3.07%	-3.27%	10	-
+17	59	Steve Fisher	The Lost Co	Cat 1/2 Male	36	Male	1:05:03.7	0:32.1	6:54.0	7:04.3	7:03.6	6:57.7	7:08.5	7:01.0	7:28.1	7:54.4	7:00.0	+5:34.9	+9.38%	91.42%	-3.14%	-3.34%	10	9
+18	35	Neal Joslyn	Hagens Berman	Cat 1/2 Male	36	Male	1:05:48.5	0:30.7	6:54.9	7:10.9	7:04.3	7:36.5	7:15.1	7:24.9	7:21.0	7:21.1	7:09.1	+6:19.7	+10.64%	90.38%	-4.33%	-4.53%	10	-
+19	30	Trevor Schauer	Hagens Berman	Cat 1/2 Male	31	Male	1:06:04.5	0:32.2	6:57.1	7:01.4	7:06.3	7:19.0	7:17.2	7:26.4	7:27.9	7:30.0	7:27.0	+6:35.7	+11.09%	90.02%	-4.75%	-4.95%	10	-
+20	69	Lucas Livermon	Sprocket Rocket Elite Racing	Cat 1/2 Male	43	Male	1:06:12.1	0:31.1	7:14.1	7:05.9	7:17.1	7:21.0	7:22.0	7:21.1	7:18.6	7:22.8	7:18.4	+6:43.3	+11.30%	89.85%	-4.95%	-5.15%	10	-
+21	68	Will Barnes	Hagens Berman	Cat 1/2 Male	36	Male	1:06:22.4	0:30.5	6:58.9	7:08.4	7:14.8	7:24.8	7:33.3	7:21.7	7:18.9	7:24.9	7:26.2	+6:53.6	+11.59%	89.61%	-5.22%	-5.43%	10	-
+22	58	Johnie Hogue	Booger	Cat 1/2 Male	15	Male	1:07:16.2	0:31.5	6:10.4	7:38.6	7:47.7	7:52.9	7:28.4	7:46.3	8:00.4	7:00.0	7:00.0	+7:47.4	+13.10%	88.42%	-6.64%	-6.85%	10	-
+23	38	Felipe Nystrom	Hagens Berman	Cat 1/2 Male	43	Male	-1 lap	0:30.6	6:33.5	6:46.7	6:39.8	6:42.9	6:47.0	7:05.2	6:51.0	7:41.3	-	-	-	-	-	-	9	-
+24	20	Austin Surber	Apex Racing	Cat 1/2 Male	28	Male	-1 lap	0:32.1	7:12.8	7:35.3	7:15.5	7:24.1	7:21.9	7:32.1	7:37.6	7:29.6	-	-	-	-	-	-	9	-
+25	28	Theo Mason-Todd	Booger	Cat 1/2 Male	19	Male	-6 laps	0:30.8	7:14.8	7:33.2	7:53.1	-	-	-	-	-	-	-	-	-	-	-	4	-
+26	474	Jack Jones	A Cycling Team	Cat 1/2 Male	29	Male	-9 laps	0:31.5	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	-
+																								
+		Cat 1/2 Male 40+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7	Lap 8	Lap 9	Lap 10	Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2293	Steve Westover	Booger	Cat 1/2 Male 40+	53	Male	1:03:21.3	1:24.4	6:37.8	6:43.2	6:56.2	6:57.8	6:55.4	6:47.5	7:07.8	6:59.7	6:51.5	-	-	100%	2.71%	3.48%	10	40
+2	1283	Keith Robinson	Hagens Berman	Cat 1/2 Male 40+	41	Male	1:03:31.6	1:23.5	6:34.4	6:46.7	6:48.8	6:57.6	6:52.1	6:58.9	7:07.7	6:59.6	7:02.3	+0:10.3	+0.27%	99.73%	2.44%	3.22%	10	36
+3	3038	James Birkenbuel		Cat 1/2 Male 40+	52	Male	1:05:33.2	1:24.7	7:02.7	7:13.3	7:03.5	7:07.5	7:06.9	7:06.0	7:04.8	7:18.4	7:05.4	+2:11.9	+3.47%	96.65%	-0.67%	0.13%	10	-
+4	2299	Rainier Schaefer	Metier Racing and Coffee	Cat 1/2 Male 40+	40	Male	1:05:43.3	1:24.1	6:44.9	7:11.6	7:08.6	7:13.9	7:11.3	7:08.9	7:06.0	7:19.0	7:15.0	+2:22.0	+3.74%	96.40%	-0.93%	-0.13%	10	30
+5	2258	Jacob Rodgers		Cat 1/2 Male 40+	48	Male	1:06:11.1	1:24.1	6:59.1	7:19.1	7:06.8	7:07.7	7:13.1	7:32.2	7:15.9	7:13.1	7:00.0	+2:49.8	+4.47%	95.72%	-1.64%	-0.83%	10	-
+6	2257	Alden Kroll	Booger	Cat 1/2 Male 40+	44	Male	1:06:22.0	1:23.7	7:02.5	7:12.7	7:10.2	7:07.7	7:14.7	7:15.9	7:19.7	7:17.8	7:17.1	+3:00.7	+4.75%	95.46%	-1.92%	-1.11%	10	-
+7	2298	Kyle Carrick	Taco Time NW Cycling Team	Cat 1/2 Male 40+	45	Male	-1 lap	1:24.7	6:58.9	7:18.9	7:07.3	7:20.3	7:37.8	7:24.5	7:29.4	7:16.9	-	-	-	-	-	-	9	23
+8	2300	Clinton Seal	Hagens Berman Racing Seattle	Cat 1/2 Male 40+	45	Male	-1 lap	1:24.3	7:37.5	7:53.2	7:31.5	7:31.9	7:28.6	7:29.1	7:19.3	7:00.0	-	-	-	-	-	-	9	-
+9	2255	Ryan Weaver		Cat 1/2 Male 40+	49	Male	-1 lap	1:25.4	7:10.3	7:30.1	7:33.5	7:34.1	7:37.3	7:25.1	7:42.7	7:39.2	-	-	-	-	-	-	9	-
+10	2262	Bryan Torian		Cat 1/2 Male 40+	49	Male	-1 lap	1:25.0	7:29.3	7:26.8	8:16.0	7:33.5	7:39.4	7:47.4	7:50.0	8:00.0	-	-	-	-	-	-	9	-
+11	2292	Nolan Restivo	A&B	Cat 1/2 Male 40+	48	Male	-2 laps	1:25.4	8:04.0	8:37.6	8:20.2	8:28.7	8:00.0	8:30.1	8:48.0	-	-	-	-	-	-	-	8	15
+12	2295	Pete Groblewski	Keller Rohrbach	Cat 1/2 Male 40+	47	Male	-4 laps	1:24.1	6:53.7	7:03.5	7:15.4	7:10.9	8:00.0	-	-	-	-	-	-	-	-	-	6	14
+																								
+		Cat 1/2 Male 50+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7	Lap 8	Lap 9		Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	3068	Justin Captis	Metier Racing and Coffee	Cat 1/2 Male 50+	50	Male	1:00:19.7	1:55.6	7:06.3	7:38.2	7:09.0	7:27.8	7:13.2	7:49.6	7:00.0	7:00.0		-	-	100%	3.16%	2.64%	9	40
+2	3036	Barney Gill	Alki Velo Club	Cat 1/2 Male 50+	52	Male	1:00:43.6	1:55.4	7:13.6	7:31.9	7:19.1	7:25.4	7:24.7	7:26.3	7:27.2	7:00.0		+0:23.9	+0.66%	99.34%	2.52%	2.00%	9	36
+3	3039	Jonathan Castrodale	Hedonspeed	Cat 1/2 Male 50+	58	Male	1:00:56.2	1:55.5	7:06.2	7:41.0	7:29.5	7:29.4	7:25.5	7:25.2	7:23.9	7:00.0		+0:36.5	+1.01%	99.00%	2.18%	1.66%	9	-
+4	3041	Stephen Glazer	Booger	Cat 1/2 Male 50+	55	Male	1:01:07.0	1:57.1	7:20.3	7:48.1	7:32.7	7:19.1	7:20.4	7:27.3	7:00.0	7:22.0		+0:47.3	+1.31%	98.71%	1.89%	1.37%	9	-
+5	3052	Michael Gallagher	Fast Fun Nice P/B Steeplejack	Cat 1/2 Male 50+	53	Male	1:01:09.2	1:56.8	7:16.2	7:30.7	7:45.1	7:22.4	7:27.4	7:26.7	7:23.9	7:00.0		+0:49.5	+1.37%	98.65%	1.84%	1.31%	9	-
+6	3037	Justin Heinen	Taco Time Northwest Cycling Team	Cat 1/2 Male 50+	51	Male	1:01:45.0	1:56.0	7:23.4	7:44.2	7:28.4	7:33.6	7:43.6	7:33.3	7:22.5	7:00.0		+1:25.3	+2.36%	97.70%	0.88%	0.35%	9	25
+7	3001	Chris Rodde	Black Sheep Velo	Cat 1/2 Male 50+	57	Male	1:02:11.0	1:58.0	7:56.1	7:47.2	7:27.5	7:29.4	7:26.8	7:29.6	7:36.4	7:00.0		+1:51.3	+3.07%	97.02%	0.18%	-0.35%	9	23
+8	3042	Danny Weikel	Team S&M	Cat 1/2 Male 50+	54	Male	1:02:20.1	1:56.4	7:14.5	7:59.3	7:33.8	7:32.9	7:45.9	7:46.5	7:30.8	7:00.0		+2:00.4	+3.33%	96.78%	-0.06%	-0.59%	9	21
+9	3075	Greg Kauper		Cat 1/2 Male 50+	58	Male	1:03:13.1	1:55.5	7:24.7	7:25.2	7:45.1	7:41.1	7:31.2	7:41.9	7:48.4	8:00.0		+2:53.4	+4.79%	95.43%	-1.48%	-2.02%	9	-
+10	3043	Jason Evans	Dialed Cycling	Cat 1/2 Male 50+	49	Male	1:04:19.1	1:56.2	7:22.8	7:26.3	7:45.3	7:55.7	7:39.3	8:11.9	8:01.6	8:00.0		+3:59.4	+6.61%	93.80%	-3.24%	-3.80%	9	-
+11	3072	Tim Lewis		Cat 1/2 Male 50+	57	Male	1:04:27.7	1:55.8	7:17.4	7:45.9	8:01.8	8:01.5	7:49.1	7:43.3	7:52.9	8:00.0		+4:08.0	+6.85%	93.59%	-3.47%	-4.03%	9	-
+12	3034	Steven Robinson	Zealous Racing	Cat 1/2 Male 50+	53	Male	1:05:02.2	1:56.7	7:42.3	7:42.8	7:54.5	8:24.7	7:39.8	7:49.0	7:52.4	8:00.0		+4:42.5	+7.80%	92.76%	-4.40%	-4.95%	9	-
+																								
+		Cat 1/2 Male 60+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7				Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	3096	Chris Adolf		Cat 1/2 Male 60+	64	Male	46:51.8	2:08.6	7:19.1	7:23.5	7:22.0	7:25.5	7:37.4	7:35.7				-	-	100%	4.14%	5.35%	7	-
+2	3089	Nikos Mills		Cat 1/2 Male 60+	60	Male	47:29.6	2:07.9	7:22.6	7:35.6	7:42.9	7:30.9	7:32.1	7:37.6				+0:37.8	+1.34%	98.67%	2.85%	4.08%	7	-
+3	3070	Craig Undem	R4C	Cat 1/2 Male 60+	63	Male	47:47.8	2:08.6	7:21.3	7:29.5	7:26.0	7:34.2	7:37.3	8:10.9				+0:56.0	+1.99%	98.05%	2.23%	3.46%	7	-
+4	3086	Ron Huebner		Cat 1/2 Male 60+	65	Male	49:30.7	2:09.6	7:38.6	7:53.3	7:54.8	7:55.4	7:59.0	8:00.0				+2:38.9	+5.65%	94.65%	-1.28%	0.00%	7	-
+5	3088	Rodney Brandon	Taco Time Northwest Cycling Team	Cat 1/2 Male 60+	64	Male	49:45.9	2:09.6	7:42.4	7:46.3	7:58.1	8:01.9	8:08.9	7:58.7				+2:54.1	+6.19%	94.17%	-1.80%	-0.51%	7	27
+6	3087	Vern Cole	Liquid Velo	Cat 1/2 Male 60+	63	Male	50:13.6	2:09.2	7:38.4	7:59.0	8:07.7	8:05.6	8:04.6	8:09.1				+3:21.8	+7.18%	93.30%	-2.74%	-1.44%	7	25
+7	1690	Andy Leritz	Booger	Cat 1/2 Male 60+	59	Male	50:32.6	2:09.2	7:46.7	8:06.5	8:03.8	8:14.4	8:06.3	8:05.7				+3:40.8	+7.85%	92.72%	-3.39%	-2.08%	7	-
+																								
+		Cat 3 Female																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1861	Anna Shults		Cat 3 Female	25	Female	45:12.4	3:00.4	8:14.6	8:19.7	8:40.3	8:33.1	8:24.3					-	-	100%	6.11%	5.36%	6	-
+2	785	Willa Tucker	Black Sheep Velo	Cat 3 Female	13	Female	45:38.5	3:00.2	8:14.2	8:17.4	9:02.5	8:44.5	8:19.7					+0:26.1	+0.96%	99.05%	5.20%	4.45%	6	36
+3	1828	Claire Richardson		Cat 3 Female	37	Female	45:45.3	3:02.5	8:32.3	8:16.3	8:48.8	8:38.2	8:27.2					+0:32.9	+1.21%	98.80%	4.97%	4.21%	6	-
+4	1868	Julia Davis	Coalition Cycling	Cat 3 Female	29	Female	46:14.0	3:00.1	8:13.4	8:22.0	8:55.4	8:50.3	8:52.8					+1:01.6	+2.27%	97.78%	3.97%	3.21%	6	30
+5	1829	Maddie Strasser		Cat 3 Female	27	Female	47:00.9	3:00.9	8:31.6	8:42.8	8:53.9	8:56.0	8:55.7					+1:48.5	+4.00%	96.15%	2.35%	1.57%	6	-
+6	1833	Kelsey Cohan		Cat 3 Female	35	Female	47:04.0	2:59.4	8:27.0	8:42.7	9:00.0	8:58.9	8:56.0					+1:51.6	+4.11%	96.05%	2.24%	1.47%	6	-
+7	836	Jamie Rogers	Breakfast Racing Team	Cat 3 Female	25	Female	47:46.0	3:00.0	9:02.0	8:43.0	9:02.0	9:07.0	8:52.0					+2:33.6	+5.66%	94.64%	0.79%	0.00%	6	23
+8	1866	Kristen Chalmers	Breakfast Racing Team	Cat 3 Female	31	Female	48:42.9	3:00.0	8:48.6	8:53.4	9:12.4	9:26.8	9:21.7					+3:30.5	+7.76%	92.80%	-1.18%	-1.99%	6	21
+9	1862	Kaitlin Littleford	The Pony Express	Cat 3 Female	34	Female	49:26.0	3:02.1	8:57.1	9:01.7	9:18.5	9:36.8	9:29.8					+4:13.6	+9.35%	91.45%	-2.67%	-3.49%	6	19
+10	1874	Emily Bartlett	Breakfast Racing Team	Cat 3 Female	31	Female	49:41.6	3:02.4	9:01.6	9:20.3	9:30.7	9:32.8	9:13.8					+4:29.2	+9.92%	90.97%	-3.21%	-4.03%	6	-
+11	1873	Cydney Kronlund	Grit City Health	Cat 3 Female	41	Female	50:06.5	3:00.0	9:10.2	9:31.1	9:39.8	9:23.3	9:22.1					+4:54.1	+10.84%	90.22%	-4.07%	-4.90%	6	15
+12	1863	Alice Lopez-Hall	Fast Fun Nice Racing P/B Steeplejack	Cat 3 Female	36	Female	51:32.0	3:01.8	9:18.4	9:37.7	9:51.4	10:00.2	9:42.5					+6:19.6	+13.99%	87.72%	-7.03%	-7.89%	6	14
+13	2322	Kassidy McNees		Cat 3 Female	18	Female	51:44.5	3:00.6	9:06.9	9:36.0	9:57.7	10:07.8	9:55.5					+6:32.1	+14.46%	87.37%	-7.47%	-8.32%	6	-
+14	2349	Amanda Mcnabb	PNW Colavita Factor	Cat 3 Female	51	Female	-1 lap	3:01.4	9:56.8	10:11.8	10:15.2	10:24.9	-					-	-	-	-	-	5	12
+15	1837	Rebecca Mellema		Cat 3 Female	32	Female	-4 laps	3:02.2	10:01.0	-	-	-	-					-	-	-	-	-	2	-
+-	1830	Maya Carroll	Breakfast Racing Team	Cat 3 Female	28	Female	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	1836	Henrietta Watts	Breakfast Racing Team	Cat 3 Female	28	Female	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+																								
+		Cat 3 Male																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7				Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	443	Aidan Kuhn	Husky Cycling	Cat 3 Male	23	Male	44:33.0	1:13.3	6:57.3	7:21.1	7:14.4	7:10.9	7:22.5	7:13.5				-	-	100%	7.83%	6.49%	7	40
+2	1252	Casey Griesemer	FoolSpeed Collective	Cat 3 Male	31	Male	44:48.8	1:17.4	7:06.2	7:07.8	7:14.4	7:24.5	7:21.2	7:17.3				+0:15.8	+0.59%	99.41%	7.28%	5.94%	7	36
+3	435	James Hurt	Apex Racing	Cat 3 Male	34	Male	44:51.8	1:14.6	7:03.6	7:05.8	7:34.5	7:18.8	7:16.3	7:18.2				+0:18.8	+0.70%	99.30%	7.18%	5.83%	7	33
+4	346	Benjamin Chaddock		Cat 3 Male	41	Male	44:53.1	1:18.3	7:23.4	7:27.0	7:20.6	7:16.4	7:07.4	7:00.0				+0:20.1	+0.75%	99.25%	7.13%	5.78%	7	-
+5	357	Anthony Noakes		Cat 3 Male	35	Male	44:57.8	1:14.3	6:58.5	7:13.8	7:20.4	7:30.2	7:24.0	7:16.6				+0:24.8	+0.93%	99.08%	6.97%	5.62%	7	-
+6	336	Chris Edmonds		Cat 3 Male	34	Male	45:07.6	1:16.7	7:22.7	7:15.4	7:16.9	7:22.2	7:16.1	7:17.6				+0:34.6	+1.29%	98.72%	6.63%	5.28%	7	-
+7	475	Dylan Katz	Liquid Velo	Cat 3 Male	28	Male	45:18.8	1:13.6	6:56.1	7:46.7	7:28.6	7:39.8	7:14.0	7:00.0				+0:45.8	+1.71%	98.32%	6.25%	4.89%	7	23
+8	437	Riley Regalado	Soundbreak Cc	Cat 3 Male	26	Male	45:20.5	1:17.8	7:20.2	7:17.7	7:19.6	7:21.0	7:25.2	7:19.0				+0:47.5	+1.78%	98.25%	6.19%	4.83%	7	21
+9	428	Daniel Kornmann	Booger	Cat 3 Male	19	Male	45:29.9	1:14.4	7:21.2	7:17.2	7:18.1	7:33.9	7:30.8	7:14.3				+0:56.9	+2.13%	97.92%	5.87%	4.50%	7	-
+10	393	Levi Hamilton	2nd Cycle Racing	Cat 3 Male	25	Male	45:34.7	1:13.8	7:08.3	7:28.1	7:22.5	7:21.2	7:35.5	7:25.3				+1:01.7	+2.31%	97.74%	5.70%	4.33%	7	17
+11	349	Mark Van Den Bos		Cat 3 Male	34	Male	45:39.7	1:14.6	6:59.6	7:17.8	7:22.3	7:49.2	7:33.5	7:22.7				+1:06.7	+2.50%	97.57%	5.53%	4.15%	7	-
+12	372	Ryan Dennison	Rain City Racing	Cat 3 Male	35	Male	45:55.7	1:18.0	7:47.0	7:19.6	7:23.2	7:18.7	7:29.4	7:19.8				+1:22.7	+3.09%	97.00%	4.98%	3.59%	7	14
+13	391	Brendan Lang	A Cycling Team	Cat 3 Male	36	Male	46:02.4	1:13.9	7:05.5	7:32.1	7:26.9	7:24.3	7:44.0	7:35.7				+1:29.4	+3.34%	96.76%	4.75%	3.36%	7	13
+13	439	Kael Olson	Booger	Cat 3 Male	18	Male	46:02.4	1:14.3	7:05.4	7:24.8	7:28.6	7:37.6	7:44.3	7:27.4				+1:29.4	+3.34%	96.76%	4.75%	3.36%	7	-
+15	335	Colton Bryant	Purdue Cycling Club	Cat 3 Male	22	Male	46:33.4	1:15.1	7:33.2	7:29.5	7:29.4	7:34.8	7:36.9	7:34.5				+2:00.4	+4.50%	95.69%	3.68%	2.28%	7	-
+16	386	Connor Shimamoto		Cat 3 Male	32	Male	46:33.9	1:13.9	7:21.6	7:34.0	7:36.2	7:38.9	7:42.5	7:26.8				+2:00.9	+4.52%	95.67%	3.66%	2.26%	7	-
+17	307	Caleb Giesbrecht		Cat 3 Male	28	Male	46:34.8	1:19.2	7:43.0	7:22.0	7:37.3	7:33.4	7:33.4	7:26.5				+2:01.8	+4.56%	95.64%	3.63%	2.23%	7	-
+18	344	BK Stancil		Cat 3 Male	29	Male	46:36.5	1:18.9	7:41.6	7:25.6	7:31.4	7:37.7	7:36.3	7:25.0				+2:03.5	+4.62%	95.58%	3.57%	2.17%	7	-
+19	343	Julius Stroock		Cat 3 Male	25	Male	46:38.4	1:16.9	7:33.4	7:24.2	7:37.9	7:41.1	7:33.3	7:31.6				+2:05.4	+4.69%	95.52%	3.50%	2.10%	7	-
+20	337	Andrew Austin	Hagens Berman	Cat 3 Male	38	Male	46:41.4	1:18.8	7:42.7	7:46.1	7:25.6	7:25.8	7:34.6	7:27.8				+2:08.4	+4.80%	95.42%	3.40%	2.00%	7	-
+21	432	Jase Henderson	Biciclista US	Cat 3 Male	15	Male	46:56.0	1:16.0	7:39.9	7:31.3	7:31.4	7:38.7	7:43.8	7:34.9				+2:23.0	+5.35%	94.92%	2.90%	1.49%	7	-
+22	368	Tyler Hartley	Coalition Cycling	Cat 3 Male	39	Male	46:57.2	1:14.0	7:20.7	7:35.6	7:41.1	7:41.1	7:41.0	7:43.7				+2:24.2	+5.39%	94.88%	2.86%	1.44%	7	-
+23	1130	Calder Hartigan		Cat 3 Male	26	Male	47:07.7	1:17.3	7:27.8	7:33.0	7:38.3	7:36.9	7:55.0	7:39.4				+2:34.7	+5.79%	94.53%	2.49%	1.08%	7	-
+24	450	Soren Schwendeman	Taco Time Northwest Cycling Team	Cat 3 Male	28	Male	47:14.4	1:14.1	7:13.3	7:41.5	7:57.4	7:37.5	7:52.1	7:38.5				+2:41.4	+6.04%	94.31%	2.26%	0.84%	7	-
+25	462	Tim Nachtigal	Booger	Cat 3 Male	16	Male	47:14.6	1:15.1	7:18.0	7:35.9	7:40.5	7:54.3	7:30.8	8:00.0				+2:41.6	+6.05%	94.30%	2.26%	0.83%	7	-
+26	389	Max Briggs	Liquid Velo	Cat 3 Male	27	Male	47:15.1	1:14.5	7:43.1	7:31.6	7:37.8	7:35.1	7:50.3	7:42.7				+2:42.1	+6.06%	94.28%	2.24%	0.82%	7	-
+27	365	Rocco Alexander	Booger	Cat 3 Male	15	Male	47:28.0	1:15.7	7:23.3	7:30.5	7:40.4	7:53.9	7:54.2	7:50.0				+2:55.0	+6.55%	93.86%	1.79%	0.37%	7	-
+28	350	Andrew Graham	None	Cat 3 Male	39	Male	47:29.5	1:16.5	7:42.6	7:36.2	7:38.5	7:46.2	7:49.4	7:40.1				+2:56.5	+6.60%	93.81%	1.74%	0.31%	7	-
+29	1054	Elias Harkins	A Cycling Team	Cat 3 Male	30	Male	47:33.7	1:17.3	7:57.1	7:38.1	7:36.3	7:47.0	7:42.1	7:35.8				+3:00.7	+6.76%	93.67%	1.60%	0.17%	7	-
+30	438	Roper Steere	Booger	Cat 3 Male	17	Male	47:43.2	1:19.6	7:48.3	7:44.6	7:40.0	7:48.9	7:41.9	7:39.9				+3:10.2	+7.12%	93.36%	1.27%	-0.17%	7	-
+31	358	Joe Sedy	So Far So Good Racing	Cat 3 Male	36	Male	47:54.2	1:19.0	7:51.7	7:45.7	7:45.4	7:45.5	7:45.9	7:41.0				+3:21.2	+7.53%	93.00%	0.89%	-0.55%	7	-
+32	342	Eli Gold		Cat 3 Male	27	Male	47:55.6	1:17.4	7:32.5	7:24.0	7:38.2	7:42.5	8:57.4	7:23.6				+3:22.6	+7.58%	92.95%	0.84%	-0.60%	7	-
+33	375	Marlon Sevilla	The Unprofessionals	Cat 3 Male	29	Male	48:03.8	1:14.0	7:22.7	7:38.2	7:43.9	7:59.8	8:04.6	8:00.6				+3:30.8	+7.89%	92.69%	0.56%	-0.89%	7	-
+34	333	Ryan Mackintosh		Cat 3 Male	31	Male	48:20.3	1:17.0	8:09.0	7:37.9	7:48.7	7:34.6	7:47.5	8:05.6				+3:47.3	+8.50%	92.16%	-0.01%	-1.46%	7	-
+35	384	Jacob Read	Rain City Racing	Cat 3 Male	34	Male	48:33.5	1:15.9	7:29.7	7:42.5	8:01.3	8:04.6	8:11.3	7:48.2				+4:00.5	+9.00%	91.75%	-0.47%	-1.93%	7	-
+36	1285	Davis Stevenson	Grit City Health	Cat 3 Male	36	Male	48:54.0	1:18.0	8:10.0	7:42.7	7:59.6	7:55.5	7:53.3	7:54.9				+4:21.0	+9.76%	91.10%	-1.17%	-2.64%	7	-
+37	330	Colin Ridgley	Coalition Cycling	Cat 3 Male	33	Male	48:56.5	1:16.8	7:58.0	7:52.1	7:57.3	7:51.6	8:07.5	7:53.2				+4:23.5	+9.86%	91.03%	-1.26%	-2.73%	7	-
+38	347	Noah Turoski2	Hagens Berman	Cat 3 Male	25	Male	48:56.9	1:20.4	7:58.3	7:46.6	8:00.6	7:51.0	8:08.0	7:52.0				+4:23.9	+9.87%	91.01%	-1.27%	-2.74%	7	-
+39	302	Bryen Graver	As The Crow Flies	Cat 3 Male	36	Male	48:59.2	1:13.2	7:00.0	7:17.8	7:24.7	7:58.2	8:06.3	9:59.0				+4:26.2	+9.96%	90.94%	-1.35%	-2.82%	7	-
+40	455	Brandon Chan	Shots & Sprockets/Hampsten Cycles	Cat 3 Male	34	Male	49:09.5	1:18.8	8:05.5	7:45.0	8:00.7	8:01.2	8:06.1	7:52.2				+4:36.5	+10.34%	90.63%	-1.71%	-3.19%	7	-
+41	2166	Eric Vermander		Cat 3 Male	50	Male	49:47.6	1:17.4	7:46.5	8:31.5	7:48.0	8:22.9	8:01.3	8:00.0				+5:14.6	+11.77%	89.47%	-3.02%	-4.52%	7	-
+42	451	Evan Gray		Cat 3 Male	22	Male	49:49.4	1:14.8	7:39.7	7:57.1	8:15.2	8:16.1	8:24.4	8:02.1				+5:16.4	+11.84%	89.42%	-3.08%	-4.58%	7	-
+43	341	Hugo Flanagan	Booger	Cat 3 Male	15	Male	49:50.3	1:13.8	6:59.1	12:01.2	7:22.4	7:23.7	7:31.3	7:18.8				+5:17.3	+11.87%	89.39%	-3.11%	-4.61%	7	-
+44	366	Miles Boucher	Sound Break Bike House CC	Cat 3 Male	34	Male	50:51.8	1:17.3	7:51.5	7:53.9	8:20.2	8:40.3	8:21.3	8:27.3				+6:18.8	+14.17%	87.59%	-5.23%	-6.76%	7	-
+45	448	Aric Prieve		Cat 3 Male	25	Male	51:15.0	1:20.8	8:07.5	7:56.6	8:26.9	8:18.2	8:36.8	8:28.2				+6:42.0	+15.04%	86.93%	-6.03%	-7.58%	7	-
+46	353	Philip Raschke	A Cycling Team	Cat 3 Male	30	Male	51:15.4	1:24.3	8:16.4	8:19.8	8:21.3	8:19.0	8:22.3	8:12.3				+6:42.4	+15.05%	86.92%	-6.05%	-7.59%	7	-
+47	458	Gavin Gamble3	Grit City Health	Cat 3 Male	27	Male	51:16.2	1:22.3	9:03.4	8:16.5	8:20.3	8:13.7	8:00.0	8:00.0				+6:43.2	+15.08%	86.89%	-6.08%	-7.62%	7	-
+48	329	Stephen Parish	Coalition Cycling	Cat 3 Male	36	Male	51:28.3	1:16.9	8:35.9	8:10.2	8:08.3	8:13.1	8:34.4	8:29.5				+6:55.3	+15.54%	86.55%	-6.49%	-8.04%	7	-
+49	459	Alexander Villagran	Apex Racing	Cat 3 Male	32	Male	51:43.0	1:15.6	8:21.7	8:19.6	8:26.6	8:19.5	9:00.0	8:00.0				+7:10.0	+16.09%	86.14%	-7.00%	-8.56%	7	-
+50	304	Jesse Bayard	United Velo	Cat 3 Male	23	Male	51:54.0	1:14.7	8:35.3	8:25.9	8:10.1	8:39.0	8:15.0	8:34.0				+7:21.0	+16.50%	85.84%	-7.38%	-8.94%	7	-
+51	306	Daniel Barvin		Cat 3 Male	38	Male	52:00.5	1:18.9	8:17.6	8:26.4	8:24.8	8:29.0	8:28.2	8:35.6				+7:27.5	+16.74%	85.66%	-7.60%	-9.17%	7	-
+52	345	Luke Fredrickson		Cat 3 Male	26	Male	52:03.1	1:19.1	8:13.4	8:16.6	8:30.4	8:24.0	8:50.3	8:29.3				+7:30.1	+16.84%	85.59%	-7.69%	-9.26%	7	-
+53	561	Levi Bailey	Vandal Racing	Cat 3 Male	25	Male	52:34.5	1:15.6	8:06.0	8:19.8	8:56.8	8:46.2	8:39.3	8:30.8				+8:01.5	+18.01%	84.74%	-8.78%	-10.36%	7	-
+54	434	Osvaldo Tejeda	Quick Pro	Cat 3 Male	35	Male	52:36.8	1:19.1	8:28.0	8:31.5	8:35.1	8:39.1	8:40.6	8:23.4				+8:03.8	+18.10%	84.67%	-8.85%	-10.44%	7	-
+55	433	Max Haggard	Anti-Miles Miles Club	Cat 3 Male	30	Male	52:39.0	1:18.2	8:09.5	8:32.5	8:28.4	9:06.5	8:31.4	8:32.5				+8:06.0	+18.18%	84.62%	-8.93%	-10.51%	7	-
+56	331	Gregg Willcox	5D3G	Cat 3 Male	30	Male	52:43.0	1:15.2	7:49.3	8:31.5	8:44.5	9:22.6	8:35.5	8:24.4				+8:10.0	+18.33%	84.51%	-9.07%	-10.65%	7	-
+57	339	Zac Strode		Cat 3 Male	40	Male	52:52.8	1:15.8	8:36.4	8:44.6	8:32.0	8:37.8	8:44.4	8:21.8				+8:19.8	+18.70%	84.25%	-9.41%	-11.00%	7	-
+58	361	Randy Yao		Cat 3 Male	38	Male	53:42.2	1:15.8	7:52.1	7:45.9	8:26.1	8:21.6	8:37.9	11:22.8				+9:09.2	+20.55%	82.96%	-11.11%	-12.73%	7	-
+59	334	Dominik Haja	Team Road Holes Racing Team	Cat 3 Male	34	Male	-1 lap	1:19.5	8:31.0	4:31.4	10:08.8	10:16.4	10:13.1	-				-	-	-	-	-	6	-
+60	441	Lucca Giannechini		Cat 3 Male	36	Male	-1 lap	1:18.2	8:15.6	8:46.7	8:39.3	8:57.3	9:04.5	-				-	-	-	-	-	6	-
+61	440	Brian Gaines		Cat 3 Male	30	Male	-1 lap	1:17.3	8:44.0	8:45.5	8:56.3	9:01.1	9:14.1	-				-	-	-	-	-	6	-
+62	332	Bryan Sullivan		Cat 3 Male	33	Male	-1 lap	1:18.6	8:44.5	9:44.0	9:20.6	9:16.4	9:22.2	-				-	-	-	-	-	6	-
+63	305	Artym Hayda		Cat 3 Male	29	Male	-3 laps	1:16.1	7:52.7	7:43.5	8:43.0	-	-	-				-	-	-	-	-	4	-
+64	429	Eric Golike	Revenge Of The Plum Smugglers	Cat 3 Male	39	Male	-3 laps	1:23.2	8:15.8	8:00.4	8:09.7	-	-	-				-	-	-	-	-	4	-
+65	452	Camden Malone2	Road Holes Racing	Cat 3 Male	24	Male	-3 laps	1:17.3	7:38.0	7:12.9	11:55.0	-	-	-				-	-	-	-	-	4	-
+66	351	Josh Keating	Coalition Cycling	Cat 3 Male	29	Male	-4 laps	1:15.2	7:25.7	8:08.6	-	-	-	-				-	-	-	-	-	3	-
+67	338	Luke Bayard	United Velo	Cat 3 Male	18	Male	-4 laps	33:32.4	7:25.6	7:27.0	-	-	-	-				-	-	-	-	-	3	-
+68	303	Langdon Junge		Cat 3 Male	29	Male	-5 laps	1:17.5	7:43.0	-	-	-	-	-				-	-	-	-	-	2	-
+69	376	Dashawn Hutchinson	2nd Cycle Racing	Cat 3 Male	26	Male	-5 laps	1:18.4	7:47.2	-	-	-	-	-				-	-	-	-	-	2	-
+70	2991	Elijah Ruggiero		Cat 3 Male	30	Male	-5 laps	1:14.6	7:56.4	-	-	-	-	-				-	-	-	-	-	2	-
+71	340	Tyler Vore		Cat 3 Male	30	Male	-5 laps	1:20.0	8:00.4	-	-	-	-	-				-	-	-	-	-	2	-
+-	382	Kevin Merkling	Hagens Berman	Cat 3 Male	40	Male	DNF	-	-	-	-	-	-	-				-	-	-	-	-	0	-
+																								
+		Cat 3 Male 40+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7				Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2884	Paul Young	Ridge Cyclesport	Cat 3 Male 40+	41	Male	47:09.9	2:43.9	7:14.2	7:24.5	7:35.7	7:22.3	7:21.9	7:27.4				-	-	100%	6.07%	5.36%	7	40
+2	1137	Scott Grinsell	Dyna Racing	Cat 3 Male 40+	43	Male	47:12.1	2:43.9	7:12.6	7:27.3	7:36.5	7:23.8	7:26.3	7:21.7				+0:02.2	+0.08%	99.92%	6.00%	5.29%	7	36
+3	2987	Justin Merle	Adequate Cycling	Cat 3 Male 40+	48	Male	47:41.4	2:42.5	7:19.8	7:31.8	7:33.8	7:33.1	7:33.3	7:27.1				+0:31.5	+1.11%	98.90%	5.02%	4.31%	7	33
+4	2985	Clark Smithson	Tenspeed Hero	Cat 3 Male 40+	41	Male	48:18.8	2:43.8	7:26.2	7:40.1	7:39.8	7:36.6	7:44.4	7:27.9				+1:08.9	+2.43%	97.62%	3.78%	3.06%	7	-
+5	2998	Joe Smith	Liquid Velo	Cat 3 Male 40+	46	Male	48:38.1	2:43.9	7:25.7	7:38.3	7:41.4	7:36.9	7:43.6	7:48.3				+1:28.2	+3.12%	96.98%	3.14%	2.41%	7	27
+6	2920	Adam Templeton	Adequate Cycling	Cat 3 Male 40+	47	Male	49:29.5	2:43.2	7:44.7	7:57.0	7:52.8	7:46.6	7:43.2	7:42.0				+2:19.6	+4.93%	95.30%	1.44%	0.70%	7	25
+7	2930	Mathew Seguin		Cat 3 Male 40+	47	Male	49:47.5	2:43.3	7:33.5	7:51.1	8:06.6	7:55.0	7:53.0	7:45.0				+2:37.6	+5.57%	94.72%	0.84%	0.09%	7	-
+8	2164	Casey Lafran	Metier Racing and Coffee	Cat 3 Male 40+	50	Male	49:48.1	2:46.5	7:49.7	7:49.9	7:49.2	7:44.9	7:51.1	7:56.8				+2:38.2	+5.59%	94.71%	0.82%	0.07%	7	21
+9	2918	Walker Duval	Grit City Health	Cat 3 Male 40+	40	Male	49:48.2	2:43.4	7:52.9	7:53.8	7:43.8	7:53.0	7:51.8	7:49.5				+2:38.3	+5.59%	94.70%	0.81%	0.07%	7	19
+10	92981	Patrick Adrian2	Grit City Health	Cat 3 Male 40+	40	Male	49:50.3	2:43.8	7:39.5	7:48.2	7:56.1	7:57.2	7:51.4	7:54.1				+2:40.4	+5.67%	94.64%	0.75%	0.00%	7	17
+11	2997	Erik Peterson		Cat 3 Male 40+	44	Male	50:16.3	2:18.5	7:49.1	7:55.3	7:57.1	8:07.0	8:09.3	8:00.0				+3:06.4	+6.59%	93.82%	-0.12%	-0.87%	7	-
+12	2927	Keith Jarrett		Cat 3 Male 40+	44	Male	50:51.5	2:42.4	7:39.5	7:56.3	7:55.3	8:33.4	8:00.4	8:04.2				+3:41.6	+7.83%	92.74%	-1.29%	-2.05%	7	-
+13	2996	Andrew Gray	Liquid Velo	Cat 3 Male 40+	44	Male	51:34.4	2:43.1	7:41.1	8:14.7	8:15.7	8:14.0	8:15.6	8:10.2				+4:24.5	+9.35%	91.45%	-2.71%	-3.48%	7	-
+14	2916	Dan Shaw		Cat 3 Male 40+	40	Male	51:54.8	2:45.4	7:49.8	8:17.9	8:27.6	8:18.8	8:15.3	8:00.0				+4:44.9	+10.07%	90.85%	-3.39%	-4.16%	7	-
+15	2989	Ben Di Qual	Taco Time Northwest Cycling Team	Cat 3 Male 40+	47	Male	51:56.3	2:43.5	7:44.2	8:04.3	8:16.8	8:21.4	8:23.7	8:22.4				+4:46.4	+10.12%	90.81%	-3.44%	-4.21%	7	-
+16	134	Shaun Stiles	Team 10 Barrel	Cat 3 Male 40+	48	Male	52:09.9	2:44.9	8:05.2	8:25.7	8:15.9	8:17.3	8:14.1	8:06.8				+5:00.0	+10.60%	90.42%	-3.89%	-4.67%	7	10
+17	2983	Jeff Rasor		Cat 3 Male 40+	42	Male	52:19.8	2:44.8	8:05.3	8:09.6	8:16.4	8:22.1	8:24.4	8:17.2				+5:09.9	+10.95%	90.13%	-4.22%	-5.00%	7	-
+18	2976	Nigel Stuke	Taco Time Northwest Cycling Team	Cat 3 Male 40+	43	Male	52:24.8	2:46.2	7:49.0	8:14.1	8:27.7	8:21.6	8:27.3	8:18.9				+5:14.9	+11.13%	89.99%	-4.38%	-5.17%	7	-
+19	2977	James (Kris) Sherwood	Adequate Cycling	Cat 3 Male 40+	48	Male	52:50.6	2:43.9	8:15.5	8:19.0	8:20.3	8:28.5	8:15.6	8:27.8				+5:40.7	+12.04%	89.25%	-5.24%	-6.03%	7	7
+20	2928	Paul Josephson		Cat 3 Male 40+	44	Male	-1 lap	2:43.6	8:08.1	8:14.2	8:24.4	8:31.5	8:34.1	-				-	-	-	-	-	6	-
+21	2914	Marco Desimone		Cat 3 Male 40+	49	Male	-1 lap	2:46.2	8:07.2	8:07.6	8:27.2	8:45.4	8:25.4	-				-	-	-	-	-	6	-
+22	2915	Tyler Miller	Toby Forever	Cat 3 Male 40+	46	Male	-1 lap	2:45.4	8:19.3	8:37.8	8:23.8	8:47.3	8:15.5	-				-	-	-	-	-	6	-
+23	2995	PJ Bauser	Ten Speed Hero	Cat 3 Male 40+	46	Male	-1 lap	2:44.4	8:52.5	8:32.8	8:31.5	8:49.3	8:30.5	-				-	-	-	-	-	6	-
+24	2924	Cody Young		Cat 3 Male 40+	36	Male	-1 lap	2:44.8	8:17.8	8:55.3	9:07.7	9:27.6	9:12.5	-				-	-	-	-	-	6	-
+25	92412	Paulius Juodisius2	Taco Time NW	Cat 3 Male 40+	40	Male	-1 lap	2:46.9	8:49.6	9:16.2	9:32.8	9:52.5	9:37.7	-				-	-	-	-	-	6	-
+26	2931	Sean Cameron		Cat 3 Male 40+	44	Male	-1 lap	2:45.9	8:49.1	9:09.2	9:46.7	9:35.9	10:00.0	-				-	-	-	-	-	6	-
+27	2990	Andrew Smith	Hagens Berman	Cat 3 Male 40+	40	Male	-1 lap	2:45.4	8:54.0	9:37.5	9:54.2	10:03.8	10:07.2	-				-	-	-	-	-	6	-
+28	2945	Blair Benjamin	Black Bear Racing	Cat 3 Male 40+	44	Male	-3 laps	2:46.0	7:55.4	8:02.1	8:18.3	-	-	-				-	-	-	-	-	4	-
+29	2923	Robert Hart		Cat 3 Male 40+	44	Male	-4 laps	2:44.1	7:54.7	7:57.7	-	-	-	-				-	-	-	-	-	3	-
+30	2992	Erik Scott	Adequate Cycling	Cat 3 Male 40+	46	Male	-5 laps	2:42.4	7:28.9	-	-	-	-	-				-	-	-	-	-	2	-
+-	2917	Peter Kuhn	Coalition Cycling	Cat 3 Male 40+	43	Male	DNF	-	-	-	-	-	-	-				-	-	-	-	-	0	-
+																								
+		Cat 3 Male 50+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7				Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	3073	Jarred Swalwell	Five Ply Design | Ridgecrest Racing	Cat 3 Male 50+	52	Male	47:56.3	3:19.7	7:17.8	7:26.1	7:24.5	7:22.0	7:36.2	7:30.0				-	-	100%	4.99%	4.40%	7	40
+2	2187	Brendan Mcmahan	Black Sheep Velo	Cat 3 Male 50+	49	Male	48:28.9	3:19.2	7:25.0	7:36.7	7:29.7	7:37.0	7:40.7	7:20.6				+0:32.6	+1.13%	98.88%	3.92%	3.31%	7	36
+3	2154	Mike Rolcik	Taco Time Northwest Cycling Team	Cat 3 Male 50+	57	Male	48:40.4	3:18.9	7:27.3	7:33.7	7:39.5	7:28.5	7:39.5	7:33.0				+0:44.1	+1.53%	98.49%	3.54%	2.93%	7	33
+4	2152	John Stambaugh	Alki Rubicon	Cat 3 Male 50+	52	Male	49:02.4	3:18.7	7:27.5	7:39.0	7:35.1	7:36.5	7:46.1	7:39.5				+1:06.1	+2.30%	97.75%	2.81%	2.20%	7	30
+5	2176	Kevin Rusch	Recycled Cycles Racing	Cat 3 Male 50+	51	Male	49:38.6	3:19.4	7:31.4	7:37.4	7:51.3	7:48.8	7:30.3	8:00.0				+1:42.3	+3.56%	96.57%	1.61%	1.00%	7	27
+6	2169	Colin Ferguson	Team XV	Cat 3 Male 50+	49	Male	49:48.1	3:20.7	7:57.2	7:41.9	7:45.6	7:40.0	7:45.2	7:37.5				+1:51.8	+3.89%	96.26%	1.30%	0.68%	7	-
+7	2180	Nathan Webster	Black Sheep Velo	Cat 3 Male 50+	59	Male	49:50.3	3:19.8	7:28.1	7:44.3	7:45.1	7:44.0	7:49.0	8:00.0				+1:54.0	+3.96%	96.19%	1.23%	0.61%	7	-
+8	2216	Roger Burton	Recycled Cycles	Cat 3 Male 50+	55	Male	49:54.3	3:19.5	7:43.5	7:39.2	7:48.4	7:45.0	7:52.7	7:46.0				+1:58.0	+4.10%	96.06%	1.10%	0.48%	7	-
+9	2208	Ewan Alexander	A Cycling Team	Cat 3 Male 50+	54	Male	50:04.3	3:20.1	7:36.6	7:46.5	7:41.0	7:52.1	7:53.8	7:54.2				+2:08.0	+4.45%	95.74%	0.77%	0.14%	7	19
+10	1092	Peter Eby		Cat 3 Male 50+	56	Male	50:12.9	3:22.7	7:51.9	7:48.6	7:47.6	7:42.2	7:39.9	8:00.0				+2:16.6	+4.75%	95.47%	0.48%	-0.14%	7	-
+11	2190	Alex Shapleigh		Cat 3 Male 50+	57	Male	50:14.4	3:20.5	7:57.7	7:47.2	7:45.5	7:47.6	7:55.7	7:40.2				+2:18.1	+4.80%	95.42%	0.43%	-0.19%	7	-
+12	2188	Brian Wise		Cat 3 Male 50+	55	Male	51:03.9	3:21.0	7:42.2	8:00.0	7:57.7	8:00.5	8:08.6	7:53.9				+3:07.6	+6.52%	93.88%	-1.20%	-1.84%	7	-
+13	2175	Leroi Smith	Racer X Cycling / Colorado Bike Law	Cat 3 Male 50+	57	Male	51:19.6	3:20.6	8:03.0	8:07.2	7:55.4	8:02.8	8:01.9	7:48.7				+3:23.3	+7.07%	93.40%	-1.72%	-2.36%	7	-
+14	2153	Scott McNees	Taco Time Northwest Cycling Team	Cat 3 Male 50+	55	Male	51:48.7	3:19.0	7:42.0	7:58.8	8:08.1	8:09.7	8:07.3	8:23.8				+3:52.4	+8.08%	92.52%	-2.68%	-3.33%	7	12
+15	2179	Eric Stobin	Saltstick	Cat 3 Male 50+	56	Male	52:17.2	3:19.3	8:09.1	8:07.0	8:10.3	8:13.7	8:15.5	8:02.3				+4:20.9	+9.07%	91.68%	-3.62%	-4.27%	7	-
+16	2215	Bryan Zagers	Apex Racing	Cat 3 Male 50+	54	Male	52:25.5	3:19.6	7:46.2	8:06.7	8:15.9	8:20.4	8:24.6	8:12.1				+4:29.2	+9.36%	91.44%	-3.90%	-4.55%	7	10
+17	2155	Adam Blexrud		Cat 3 Male 50+	53	Male	52:39.5	3:19.3	8:09.7	8:16.1	8:07.6	8:20.0	8:18.5	8:08.3				+4:43.2	+9.85%	91.04%	-4.36%	-5.02%	7	-
+18	2206	John Duquette	Alki Rubicon	Cat 3 Male 50+	49	Male	52:49.2	3:21.6	8:03.6	8:08.3	8:08.3	8:19.3	8:22.9	8:25.2				+4:52.9	+10.18%	90.76%	-4.68%	-5.34%	7	8
+19	2168	Mike Zuber	Metier Racing and Coffee	Cat 3 Male 50+	57	Male	-1 lap	3:33.2	8:00.0	8:00.0	8:00.0	8:00.0	7:53.8	-				-	-	-	-	-	6	-
+20	2191	Andrew Lamb	Dyna Racing	Cat 3 Male 50+	52	Male	-1 lap	3:21.8	8:03.4	8:19.3	8:10.1	8:26.3	8:32.6	-				-	-	-	-	-	6	6
+21	1287	Wayne Wakeman	Taco Time Northwest Cycling Team	Cat 3 Male 50+	54	Male	-1 lap	3:19.8	8:01.0	8:22.5	8:18.5	8:29.2	8:23.0	-				-	-	-	-	-	6	-
+22	2163	Rob Mcgarty		Cat 3 Male 50+	51	Male	-1 lap	3:20.3	7:49.0	8:15.4	8:36.1	8:51.2	8:25.5	-				-	-	-	-	-	6	-
+23	2205	Sven Koehler		Cat 3 Male 50+	55	Male	-1 lap	3:20.9	8:10.0	8:16.7	8:19.3	8:34.3	8:38.6	-				-	-	-	-	-	6	-
+24	1261	Kraig Erickson	Team 10Barrel	Cat 3 Male 50+	55	Male	-1 lap	3:21.7	8:02.6	8:28.2	8:30.5	8:27.2	8:34.0	-				-	-	-	-	-	6	-
+25	2214	Raymond Tse	PCP Racing	Cat 3 Male 50+	52	Male	-1 lap	3:21.1	8:10.4	9:03.1	8:39.7	8:45.1	8:30.6	-				-	-	-	-	-	6	-
+26	2189	Randy Salamon	HODALA!!!	Cat 3 Male 50+	53	Male	-1 lap	3:19.7	7:58.2	8:22.1	8:44.7	9:14.3	9:21.7	-				-	-	-	-	-	6	-
+27	2165	Daniel Tomko	Taco Time Northwest Cycling Team	Cat 3 Male 50+	50	Male	-1 lap	3:21.0	8:16.7	8:40.6	9:00.7	9:15.2	8:59.4	-				-	-	-	-	-	6	-
+28	2174	Kevin Tamura	Booger	Cat 3 Male 50+	52	Male	-1 lap	3:19.8	8:37.3	9:25.4	9:19.5	10:02.1	9:30.8	-				-	-	-	-	-	6	-
+29	2209	Brennan Marquez	Five Ply Design | Ridgecrest Racing	Cat 3 Male 50+	52	Male	-1 lap	3:20.6	9:11.6	9:59.8	10:41.0	10:25.9	10:13.8	-				-	-	-	-	-	6	-
+30	2185	Peter Benarcik	Five Ply Design / Ridgecrest Pub	Cat 3 Male 50+	56	Male	-3 laps	3:18.0	8:00.2	8:27.5	8:18.1	-	-	-				-	-	-	-	-	4	-
+-	2151	Francisco Zapata	Good Weather Racing	Cat 3 Male 50+	52	Male	DNF	-	-	-	-	-	-	-				-	-	-	-	-	0	-
+-	2222	Craig Goodmansen		Cat 3 Male 50+	56	Male	DNF	-	-	-	-	-	-	-				-	-	-	-	-	0	-
+																								
+		Cat 3 Male 60+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7				Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1671	James Barnett		Cat 3 Male 60+	62	Male	52:03.6	3:59.6	7:44.7	7:53.5	8:03.3	8:13.0	8:08.8	8:00.7				-	-	100%	0.55%	0.55%	7	-
+2	1670	John Duncan	Recycled Cycles Racing	Cat 3 Male 60+	60	Male	52:38.0	4:00.2	7:56.3	8:03.2	8:05.6	8:10.8	8:11.0	8:10.9				+0:34.4	+1.10%	98.91%	-0.55%	-0.55%	7	36
+3	1691	Dan Scott		Cat 3 Male 60+	62	Male	-1 lap	3:59.4	7:48.0	8:04.1	8:10.7	8:18.5	8:22.4	-				-	-	-	-	-	6	-
+4	1672	Frank O'Brien		Cat 3 Male 60+	62	Male	-1 lap	3:59.1	7:57.4	8:16.0	8:15.0	8:22.5	8:11.5	-				-	-	-	-	-	6	-
+5	1699	Bernard Georges	PCP Racing	Cat 3 Male 60+	61	Male	-1 lap	3:59.4	7:45.8	8:15.0	8:24.0	8:35.0	8:14.5	-				-	-	-	-	-	6	27
+6	1159	George Jackson		Cat 3 Male 60+	62	Male	-1 lap	3:59.7	8:15.0	8:32.8	8:33.3	8:29.7	8:13.6	-				-	-	-	-	-	6	-
+7	1685	Jim Peot	Woodinville Wombats	Cat 3 Male 60+	63	Male	-1 lap	4:01.4	8:16.2	8:29.1	8:34.6	8:29.3	8:25.0	-				-	-	-	-	-	6	-
+8	1700	Paul Claeys		Cat 3 Male 60+	62	Male	-1 lap	4:00.2	8:15.4	8:37.4	8:27.0	8:32.2	8:28.5	-				-	-	-	-	-	6	-
+9	1687	Bruce Schwab	Team Bikeman	Cat 3 Male 60+	66	Male	-1 lap	3:59.2	8:12.7	8:49.4	8:49.9	8:38.1	8:29.1	-				-	-	-	-	-	6	-
+10	1686	Kevin Schock	Alki Velo Club	Cat 3 Male 60+	65	Male	-1 lap	3:58.4	8:14.3	8:36.6	9:01.6	8:58.0	8:52.5	-				-	-	-	-	-	6	17
+11	1664	Bob Agopsowicz	Dyna Racing	Cat 3 Male 60+	69	Male	-1 lap	4:01.1	8:54.3	8:54.0	8:43.4	8:48.1	8:44.0	-				-	-	-	-	-	6	15
+12	1676	Lawrence Jobe	HODALA!!!	Cat 3 Male 60+	60	Male	-1 lap	4:01.6	8:47.5	8:55.5	9:00.3	9:05.1	9:02.0	-				-	-	-	-	-	6	14
+13	1689	David Luoma		Cat 3 Male 60+	69	Male	-1 lap	4:01.1	8:38.8	9:08.2	9:10.8	9:18.5	8:53.4	-				-	-	-	-	-	6	-
+14	1688	Joe Hamilton	Dialed Cycling Team	Cat 3 Male 60+	70	Male	-1 lap	3:59.2	8:20.2	8:57.4	9:19.3	9:22.4	9:13.3	-				-	-	-	-	-	6	-
+15	1668	David German		Cat 3 Male 60+	61	Male	-1 lap	4:00.9	8:56.0	9:13.4	9:29.6	10:11.5	10:20.0	-				-	-	-	-	-	6	-
+16	2036	Clifton Oleszko		Cat 3 Male 60+	69	Male	-5 laps	4:04.0	11:49.0	-	-	-	-	-				-	-	-	-	-	2	-
+17	1696	Michael Brazel	PCP Racing	Cat 3 Male 60+	62	Male	-6 laps	3:59.1	-	-	-	-	-	-				-	-	-	-	-	1	9
+-	1669	Kempton Baker	Cascade Bicycle Studio	Cat 3 Male 60+	61	Male	DNF	-	-	-	-	-	-	-				-	-	-	-	-	0	-
+																								
+		Cat 3/4 Female 40+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2462	Lara Sirois	Black Sheep Velo	Cat 3/4 Female 40+	51	Female	48:26.3	4:00.4	8:30.4	8:39.8	8:55.9	9:18.6	9:01.2					-	-	100%	5.48%	6.29%	6	40
+2	2458	Theresa Harding	HODALA!!!	Cat 3/4 Female 40+	48	Female	49:26.1	3:59.9	8:53.1	9:03.5	9:02.8	9:12.7	9:14.1					+0:59.8	+2.06%	97.98%	3.53%	4.36%	6	36
+3	2487	Risa Chaddock		Cat 3/4 Female 40+	43	Female	50:05.1	4:00.0	8:52.5	9:05.1	9:01.1	9:48.9	9:17.5					+1:38.8	+3.40%	96.71%	2.27%	3.10%	6	-
+4	2456	Kelly McCusker	T-WREX	Cat 3/4 Female 40+	49	Female	51:27.3	4:02.8	9:23.3	9:36.3	9:07.2	9:41.2	9:36.5					+3:01.0	+6.23%	94.14%	-0.41%	0.45%	6	-
+5	2485	Trish Rodgers		Cat 3/4 Female 40+	48	Female	51:29.8	4:02.8	9:32.0	9:24.8	9:19.7	9:20.0	9:50.5					+3:03.5	+6.31%	94.06%	-0.49%	0.37%	6	-
+6	2460	Tracy Chen	Spokeswomen Racing	Cat 3/4 Female 40+	43	Female	51:52.7	4:01.0	9:35.1	9:32.2	9:30.8	9:39.9	9:33.7					+3:26.4	+7.10%	93.37%	-1.23%	-0.37%	6	25
+7	2463	Marina Theopold	Recycled Cycles Racing	Cat 3/4 Female 40+	44	Female	52:06.6	4:00.1	9:20.2	9:39.5	9:40.7	9:41.6	9:44.5					+3:40.3	+7.58%	92.95%	-1.68%	-0.82%	6	23
+8	2486	Christina Polwarth	Spokeswomen Racing	Cat 3/4 Female 40+	44	Female	52:24.4	4:02.7	9:48.3	10:15.7	9:26.2	9:32.6	9:18.9					+3:58.1	+8.19%	92.43%	-2.26%	-1.39%	6	21
+9	1998	Carolyn Jones	Spokeswomen Racing	Cat 3/4 Female 40+	42	Female	52:33.2	4:02.1	9:33.1	9:40.3	9:37.4	9:47.0	9:53.3					+4:06.9	+8.50%	92.17%	-2.55%	-1.68%	6	19
+10	2454	Lucia Vojtech		Cat 3/4 Female 40+	48	Female	52:36.4	4:00.4	9:26.1	9:41.9	9:50.1	9:56.4	9:41.5					+4:10.1	+8.61%	92.08%	-2.65%	-1.78%	6	-
+11	2499	Olivia Brown	Taco Time Northwest Cycling Team	Cat 3/4 Female 40+	42	Female	-1 lap	3:59.5	9:19.2	10:07.0	10:24.6	9:58.9	-					-	-	-	-	-	5	15
+12	2467	Lanna Jin	Breakfast Racing Team	Cat 3/4 Female 40+	40	Female	-1 lap	4:01.2	9:59.3	10:10.6	10:33.1	10:27.8	-					-	-	-	-	-	5	-
+13	2468	Polly Bechtold	Breakfast Racing Team	Cat 3/4 Female 40+	42	Female	-1 lap	4:02.0	10:11.4	10:19.8	10:27.5	10:39.6	-					-	-	-	-	-	5	-
+14	2495	Sari Hargand	The Pony Express	Cat 3/4 Female 40+	44	Female	-1 lap	4:03.9	10:13.7	10:56.1	10:56.2	10:16.9	-					-	-	-	-	-	5	12
+15	2497	Lisa Timmerman	The Pony Express	Cat 3/4 Female 40+	43	Female	-1 lap	4:03.8	10:17.6	10:58.1	11:04.9	10:54.1	-					-	-	-	-	-	5	11
+16	2469	Teresa Campanelli		Cat 3/4 Female 40+	44	Female	-1 lap	4:05.6	11:43.7	12:20.4	12:37.1	12:11.4	-					-	-	-	-	-	5	-
+-	2465	Breanne Rainforth	Recycled Cycles Racing	Cat 3/4 Female 40+	41	Female	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+																								
+		Cat 3/4 Female 50+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1334	Kara E Bittner	The Pony Express	Cat 3/4 Female 50+	49	Female	49:42.0	4:30.8	8:58.0	9:02.0	9:03.5	9:05.6	9:02.1					-	-	100%	3.68%	4.37%	6	40
+2	1364	Geraldine Vander Haegen		Cat 3/4 Female 50+	59	Female	49:53.6	4:31.5	9:01.4	9:00.2	8:59.8	9:15.8	9:04.9					+0:11.6	+0.39%	99.61%	3.31%	4.00%	6	-
+3	1341	Robbie Phillips	PCP Racing	Cat 3/4 Female 50+	56	Female	51:33.8	4:33.0	9:31.1	9:10.6	9:21.5	9:31.2	9:26.4					+1:51.8	+3.75%	96.39%	0.07%	0.79%	6	33
+4	1339	Eva Wong	Black Sheep Velo	Cat 3/4 Female 50+	50	Female	51:49.9	4:30.3	9:09.6	9:25.4	9:24.8	9:39.2	9:40.6					+2:07.9	+4.29%	95.89%	-0.45%	0.27%	6	30
+5	1368	Deb Johnson	Del Boca Vista	Cat 3/4 Female 50+	52	Female	52:06.9	4:30.5	9:10.5	9:35.0	9:29.8	9:48.1	9:33.0					+2:24.9	+4.86%	95.37%	-1.00%	-0.27%	6	27
+6	1342	Stephanie Spiak	Hagens Berman	Cat 3/4 Female 50+	54	Female	52:18.3	4:32.6	9:35.0	9:54.1	9:14.6	9:34.5	9:27.5					+2:36.3	+5.24%	95.02%	-1.37%	-0.64%	6	25
+7	1336	Olga Magun		Cat 3/4 Female 50+	53	Female	52:22.6	4:29.9	9:33.3	9:29.1	9:41.2	9:31.5	9:37.6					+2:40.6	+5.39%	94.89%	-1.50%	-0.78%	6	-
+8	1338	Andrea Leuschke	Black Sheep Velo	Cat 3/4 Female 50+	55	Female	53:01.1	4:31.0	9:36.2	9:30.7	9:43.4	9:41.0	9:58.8					+3:19.1	+6.68%	93.74%	-2.75%	-2.01%	6	-
+9	1373	Jodie Ramey	PNW Colavita Factor	Cat 3/4 Female 50+	59	Female	-1 lap	4:31.0	9:34.0	9:34.9	9:37.0	10:10.2	-					-	-	-	-	-	5	19
+10	1335	Ellsa Kunz	Spokeswomen Racing	Cat 3/4 Female 50+	54	Female	-1 lap	4:33.3	9:39.1	9:40.0	9:45.1	9:59.3	-					-	-	-	-	-	5	-
+11	1917	Danielle Giroux		Cat 3/4 Female 50+	50	Female	-1 lap	4:34.2	9:39.9	9:49.7	10:04.2	10:20.5	-					-	-	-	-	-	5	-
+12	1367	Kimberlee Stafford	Grouptrail Cycling	Cat 3/4 Female 50+	54	Female	-1 lap	4:33.1	9:49.7	9:57.8	10:03.0	10:19.9	-					-	-	-	-	-	5	14
+13	1446	Kathleen Williams	Recycled Cycles Racing	Cat 3/4 Female 50+	59	Female	-1 lap	4:34.4	10:26.7	10:27.2	10:40.6	10:25.1	-					-	-	-	-	-	5	13
+14	1301	Elizabeth Nettles	PNW Colavita Factor	Cat 3/4 Female 50+	50	Female	-1 lap	4:32.4	9:50.3	10:01.1	12:25.1	10:26.1	-					-	-	-	-	-	5	12
+15	2348	Laura Martin	Recycled Cycles Racing	Cat 3/4 Female 50+	55	Female	-1 lap	4:32.6	10:24.5	11:17.6	11:03.2	10:38.7	-					-	-	-	-	-	5	11
+16	1374	Tanya Holland		Cat 3/4 Female 50+	56	Female	-1 lap	4:31.8	10:42.9	11:31.2	11:26.7	11:41.4	-					-	-	-	-	-	5	-
+17	1362	Jennifer Rychlik	Grouptrail Cycling	Cat 3/4 Female 50+	55	Female	-1 lap	4:34.3	11:03.0	11:25.5	11:37.2	11:52.9	-					-	-	-	-	-	5	9
+18	1337	Kristine Tucker	Black Sheep Velo	Cat 3/4 Female 50+	55	Female	-1 lap	4:30.8	10:41.5	11:29.8	12:09.1	12:24.3	-					-	-	-	-	-	5	-
+19	1363	Sara Rigel		Cat 3/4 Female 50+	50	Female	-1 lap	4:32.7	11:21.0	12:02.4	12:23.9	12:11.4	-					-	-	-	-	-	5	-
+20	1340	Mary Matthews-Brownell		Cat 3/4 Female 50+	59	Female	-3 laps	4:35.2	11:36.1	12:38.4	-	-	-					-	-	-	-	-	3	-
+-	1370	Manuela Mcgee		Cat 3/4 Female 50+	58	Female	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	-	Kelly Kingsbury		Cat 3/4 Female 50+	52	Male	DNS											-	-	-	-	-	0	-
+																								
+		Cat 3/4 Female 60+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	240	Jitka Cole	Liquid Velo	Cat 3/4 Female 60+	65	Female	51:12.0	5:02.2	9:10.1	9:05.1	9:01.9	9:22.5	9:30.2					-	-	100%	1.38%	1.04%	6	40
+2	234	Karen Steen		Cat 3/4 Female 60+	62	Female	51:44.3	5:00.9	9:06.9	9:12.6	9:20.8	9:27.8	9:35.3					+0:32.3	+1.05%	98.96%	0.34%	0.00%	6	-
+3	248	Carolyn Daubeny	Deschutes Brewery Cycling	Cat 3/4 Female 60+	62	Female	52:48.2	5:01.8	9:15.8	9:28.4	9:32.8	9:44.7	9:44.7					+1:36.2	+3.13%	96.96%	-1.71%	-2.06%	6	-
+4	247	Leslie Carlson	Grouptrail Cycling	Cat 3/4 Female 60+	61	Female	-1 lap	5:01.2	9:19.3	9:41.2	9:49.0	10:00.9	-					-	-	-	-	-	5	30
+5	241	Carol Johnson	Ridge Cyclesport	Cat 3/4 Female 60+	68	Female	-1 lap	5:01.6	9:28.0	9:48.8	9:56.5	9:53.2	-					-	-	-	-	-	5	27
+6	242	Robin Long	Spokeswomen Racing	Cat 3/4 Female 60+	64	Female	-1 lap	5:02.2	9:54.1	9:42.9	9:50.7	9:38.5	-					-	-	-	-	-	5	25
+7	236	Lori Brazel		Cat 3/4 Female 60+	64	Female	-1 lap	5:01.5	9:49.9	9:47.3	9:53.0	10:04.1	-					-	-	-	-	-	5	-
+8	239	Carrie Morris		Cat 3/4 Female 60+	62	Female	-1 lap	5:02.3	10:02.8	10:17.0	10:16.3	10:16.2	-					-	-	-	-	-	5	-
+9	238	Vicky Spring	None	Cat 3/4 Female 60+	73	Female	-1 lap	5:02.9	10:03.3	10:13.6	10:28.0	10:08.9	-					-	-	-	-	-	5	19
+10	237	Sheryl Johnson		Cat 3/4 Female 60+	71	Female	-1 lap	5:03.1	10:31.2	10:59.4	11:16.9	11:15.2	-					-	-	-	-	-	5	-
+11	249	Jean Fisher	Country Green Turf Farms	Cat 3/4 Female 60+	66	Female	-1 lap	5:03.5	11:53.4	12:11.5	12:09.3	12:19.7	-					-	-	-	-	-	5	15
+																								
+		Cat 4 Female																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	823	Emma Mitchell	Coalition Cycling	Cat 4 Female	25	Female	49:25.8	5:35.7	8:48.7	8:40.4	8:40.0	8:53.8	8:47.2					-	-	100%	3.55%	4.56%	6	40
+2	1987	Jessica Prior	Apex Racing	Cat 4 Female	31	Female	49:41.9	5:37.8	8:59.2	8:37.1	8:33.2	8:52.3	9:02.3					+0:16.1	+0.54%	99.46%	3.03%	4.04%	6	36
+3	730	Angelia Tran		Cat 4 Female	35	Female	50:05.1	5:35.3	8:45.0	8:47.9	8:43.4	9:03.6	9:09.9					+0:39.3	+1.33%	98.69%	2.28%	3.30%	6	-
+4	821	Sarah Haensly	Breakfast Racing Team	Cat 4 Female	32	Female	50:25.0	5:36.0	8:54.9	8:42.9	9:16.3	8:59.4	8:55.5					+0:59.2	+2.00%	98.04%	1.63%	2.66%	6	30
+5	826	Charlotte Blanc	Pizza Pals	Cat 4 Female	31	Female	51:28.3	5:37.1	9:11.7	9:08.5	9:10.7	9:09.4	9:10.9					+2:02.5	+4.13%	96.03%	-0.43%	0.62%	6	27
+6	820	Rebecca Vincent	Tainter Tots	Cat 4 Female	30	Female	51:47.6	5:37.6	8:57.6	9:07.7	9:11.8	9:19.7	9:33.2					+2:21.8	+4.78%	95.44%	-1.06%	0.00%	6	25
+7	791	Emma Morris		Cat 4 Female	30	Female	51:55.7	5:36.4	9:13.6	9:10.4	9:16.3	9:16.2	9:22.8					+2:29.9	+5.05%	95.19%	-1.32%	-0.26%	6	-
+8	757	Karinna Gensert	Coalition Cycling	Cat 4 Female	25	Female	51:56.2	5:38.5	9:27.5	9:05.1	9:14.9	9:23.6	9:06.6					+2:30.4	+5.07%	95.17%	-1.34%	-0.28%	6	21
+9	790	Fiona Sirois	Black Sheep Velo	Cat 4 Female	13	Female	52:09.1	5:35.1	9:05.4	9:24.6	9:25.4	9:22.8	9:15.8					+2:43.3	+5.51%	94.78%	-1.76%	-0.69%	6	-
+10	833	Lucy Joel	Coalition Cycling	Cat 4 Female	31	Female	52:18.7	5:36.6	9:19.5	9:13.9	9:17.2	9:32.3	9:19.2					+2:52.9	+5.83%	94.49%	-2.07%	-1.00%	6	17
+11	766	Alexa Jennings	Breakfast Racing Team	Cat 4 Female	29	Female	52:32.5	5:39.4	9:18.1	9:13.4	9:20.0	9:39.4	9:22.2					+3:06.7	+6.30%	94.08%	-2.52%	-1.44%	6	-
+12	729	Caitlin Peters	Breakfast Racing Team	Cat 4 Female	32	Female	-1 lap	5:37.0	9:21.8	9:18.0	9:28.4	9:43.0	-					-	-	-	-	-	5	-
+13	774	Kiva Oken	Spokeswomen Racing	Cat 4 Female	38	Female	-1 lap	5:39.2	9:44.2	9:39.1	9:19.9	9:14.5	-					-	-	-	-	-	5	-
+14	794	Caylen Beaty		Cat 4 Female	38	Female	-1 lap	5:38.0	9:21.3	9:22.8	9:37.8	9:42.0	-					-	-	-	-	-	5	-
+15	837	Natalie Delworth	Spokeswomen Racing	Cat 4 Female	29	Female	-1 lap	5:35.1	9:04.1	9:56.0	10:03.5	9:31.9	-					-	-	-	-	-	5	-
+16	772	Greta Leuschke	Black Sheep Velo	Cat 4 Female	13	Female	-1 lap	5:39.7	9:22.0	9:23.5	10:30.4	9:37.3	-					-	-	-	-	-	5	-
+17	822	Leah Rush	Breakfast Racing Team	Cat 4 Female	33	Female	-1 lap	5:37.9	10:02.8	9:33.8	9:33.2	9:47.7	-					-	-	-	-	-	5	-
+18	769	Sarah Udelhofen		Cat 4 Female	34	Female	-1 lap	5:37.0	9:53.8	9:38.6	9:49.2	9:41.4	-					-	-	-	-	-	5	-
+19	760	Sara Adams	Breakfast Racing Team	Cat 4 Female	34	Female	-1 lap	5:39.2	10:03.9	10:00.7	9:09.9	9:49.2	-					-	-	-	-	-	5	-
+20	771	Maya Wormwood	Northstar	Cat 4 Female	29	Female	-1 lap	5:40.5	10:51.6	9:34.0	9:23.2	9:14.0	-					-	-	-	-	-	5	-
+21	795	Maura Paxton	Biciclista US	Cat 4 Female	36	Female	-1 lap	5:38.8	10:01.2	9:49.1	9:43.5	9:37.3	-					-	-	-	-	-	5	-
+22	782	Gabija Revis	Spokeswomen Racing	Cat 4 Female	35	Female	-1 lap	5:42.0	10:08.3	9:40.5	9:51.3	9:33.4	-					-	-	-	-	-	5	-
+23	2318	Jennifer Stevenson	Grit City Health	Cat 4 Female	36	Female	-1 lap	5:36.4	9:38.7	10:00.0	9:55.6	9:55.1	-					-	-	-	-	-	5	-
+24	765	Taylor Duquette		Cat 4 Female	17	Female	-1 lap	5:36.3	9:35.0	10:08.5	10:12.9	9:49.2	-					-	-	-	-	-	5	-
+25	781	Ava Shuttie	Spokeswomen Racing	Cat 4 Female	30	Female	-1 lap	5:38.5	10:09.1	10:08.8	10:25.6	9:59.2	-					-	-	-	-	-	5	-
+26	762	Nicole Marvin	DFL	Cat 4 Female	32	Female	-1 lap	5:38.4	10:11.3	10:15.6	9:51.7	10:36.7	-					-	-	-	-	-	5	-
+27	838	Hazel Baker	NWCX Project	Cat 4 Female	14	Female	-1 lap	5:35.9	10:04.8	10:14.4	10:30.9	10:36.1	-					-	-	-	-	-	5	-
+28	759	Tess King	Spokeswomen Racing	Cat 4 Female	34	Female	-1 lap	5:37.8	9:56.2	9:53.7	10:22.8	11:30.9	-					-	-	-	-	-	5	-
+29	824	Brigid Bennett		Cat 4 Female	20	Female	-1 lap	5:40.8	10:23.4	10:21.8	10:29.0	10:29.6	-					-	-	-	-	-	5	-
+30	1946	Evelyn Matson	Breakfast Racing Team	Cat 4 Female	28	Female	-1 lap	5:38.0	10:03.2	10:30.0	10:53.4	10:30.4	-					-	-	-	-	-	5	-
+31	796	Desiree Lai		Cat 4 Female	37	Female	-1 lap	5:39.7	10:18.8	10:45.7	10:35.8	10:17.2	-					-	-	-	-	-	5	-
+32	825	Caitlin Pellerbruch	Breakfast Racing Team	Cat 4 Female	30	Female	-1 lap	5:35.9	10:15.1	10:38.8	10:43.4	10:46.0	-					-	-	-	-	-	5	-
+33	775	Sarah Lynch	NWCX Project	Cat 4 Female	16	Female	-1 lap	5:40.1	10:11.5	9:54.9	12:19.1	10:19.9	-					-	-	-	-	-	5	-
+34	778	Micaela Cooley	Grit City Health	Cat 4 Female	37	Female	-1 lap	5:40.4	10:37.5	10:33.7	11:02.5	10:53.2	-					-	-	-	-	-	5	-
+35	761	Rachel Skubel	Washington Alpine Club	Cat 4 Female	36	Female	-1 lap	5:39.3	10:36.0	12:25.7	10:38.2	10:35.7	-					-	-	-	-	-	5	-
+36	1999	Hannah Olson-Williams	Breakfast Racing Team	Cat 4 Female	32	Female	-1 lap	5:38.5	11:11.5	11:11.0	12:55.1	9:29.7	-					-	-	-	-	-	5	-
+37	777	Charlotte Westover	NWCX Project	Cat 4 Female	16	Female	-1 lap	5:36.4	11:17.6	11:40.1	11:53.5	11:50.3	-					-	-	-	-	-	5	-
+38	1921	Jaize Miller	Breakfast Racing Team	Cat 4 Female	24	Female	-1 lap	5:38.7	11:09.1	12:11.5	12:41.8	12:52.9	-					-	-	-	-	-	5	-
+-	758	Haley Smith		Cat 4 Female	35	Female	DNS											-	-	-	-	-	0	-
+																								
+		Cat 4 Male																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	673	Forrest Golic		Cat 4 Male	29	Male	38:28.2	0:42.6	7:26.8	7:33.0	7:36.6	7:33.1	7:36.1					-	-	100%	11.87%	12.47%	6	-
+2	704	Jon Cummings		Cat 4 Male	36	Male	38:48.0	0:39.8	7:28.6	7:37.9	7:38.0	7:43.7	7:40.0					+0:19.8	+0.86%	99.15%	11.11%	11.71%	6	-
+3	590	Robert Crist		Cat 4 Male	27	Male	39:34.4	0:40.8	7:36.8	7:39.6	7:51.5	7:45.7	8:00.0					+1:06.2	+2.87%	97.21%	9.34%	9.95%	6	-
+4	534	Noah Brown		Cat 4 Male	28	Male	39:39.1	0:48.4	8:13.6	7:41.0	7:16.7	7:39.4	8:00.0					+1:10.9	+3.07%	97.02%	9.16%	9.78%	6	-
+5	476	Carl Dawson		Cat 4 Male	34	Male	40:09.4	0:40.3	7:43.0	7:46.0	8:12.9	7:47.0	8:00.2					+1:41.2	+4.38%	95.80%	8.00%	8.63%	6	-
+6	703	Nicolas Darringer	Recycled Cycles Racing	Cat 4 Male	22	Male	40:23.8	0:42.2	7:40.4	8:00.5	8:09.4	8:00.0	7:51.3					+1:55.6	+5.01%	95.23%	7.46%	8.08%	6	25
+7	669	Reid Olsen	Apex Racing	Cat 4 Male	39	Male	40:38.8	0:49.3	8:01.2	7:47.2	8:05.6	7:55.5	8:00.0					+2:10.6	+5.66%	94.64%	6.88%	7.51%	6	23
+8	718	Tyler Piersol		Cat 4 Male	35	Male	40:41.0	8:32.4	5:20.8	2:34.3	8:16.9	7:56.6	8:00.0					+2:12.8	+5.75%	94.56%	6.80%	7.43%	6	-
+9	551	Forrest Sawyer	Road Holes Racing	Cat 4 Male	32	Male	40:41.7	8:44.1	5:03.7	2:53.1	8:03.1	7:57.7	8:00.0					+2:13.5	+5.78%	94.53%	6.77%	7.40%	6	19
+10	688	Sebastian Beieler		Cat 4 Male	21	Male	40:42.4	0:41.1	7:49.2	8:02.3	8:09.5	8:00.3	8:00.0					+2:14.2	+5.81%	94.51%	6.74%	7.38%	6	-
+11	537	Ben McAlonie		Cat 4 Male	26	Male	40:42.8	0:58.0	4:41.5	11:14.0	7:53.5	7:55.8	8:00.0					+2:14.6	+5.83%	94.49%	6.73%	7.36%	6	-
+12	719	Cameron Lowell		Cat 4 Male	38	Male	41:00.6	0:40.3	7:29.1	7:52.9	8:53.9	8:04.4	8:00.0					+2:32.4	+6.60%	93.81%	6.05%	6.69%	6	-
+13	101	Clay Larson		Cat 4 Male	30	Male	41:01.6	0:46.3	8:17.7	8:00.3	8:09.6	7:47.7	8:00.0					+2:33.4	+6.65%	93.77%	6.01%	6.65%	6	-
+14	684	Thomas Gilhodes	Taco Time Northwest Cycling Team	Cat 4 Male	29	Male	41:03.2	0:47.2	8:28.5	7:48.8	8:10.5	7:48.2	8:00.0					+2:35.0	+6.72%	93.71%	5.95%	6.59%	6	12
+15	710	Christoph Frauzem		Cat 4 Male	32	Male	41:08.3	0:44.0	7:53.1	8:11.3	8:21.7	8:08.0	7:50.2					+2:40.1	+6.94%	93.51%	5.76%	6.39%	6	-
+16	672	Kyle Christopherson		Cat 4 Male	32	Male	41:16.1	0:41.6	7:59.4	8:04.7	8:28.3	8:02.1	8:00.0					+2:47.9	+7.27%	93.22%	5.46%	6.10%	6	-
+17	490	Dylan Glazer	Booger	Cat 4 Male	13	Male	41:20.5	0:57.0	8:23.5	8:00.0	8:00.0	8:00.0	8:00.0					+2:52.3	+7.46%	93.05%	5.29%	5.93%	6	-
+18	698	Dane Ballou		Cat 4 Male	33	Male	41:32.0	0:42.6	8:00.5	8:01.7	8:30.8	8:00.0	8:16.4					+3:03.8	+7.96%	92.62%	4.85%	5.50%	6	-
+19	530	Matthew Theis	Liquid Velo	Cat 4 Male	30	Male	41:45.0	0:44.1	8:05.7	8:07.9	8:25.5	8:00.0	8:21.8					+3:16.8	+8.53%	92.14%	4.35%	5.00%	6	-
+20	712	Robert Manson	Rain City Racing	Cat 4 Male	38	Male	42:06.8	0:41.7	8:11.0	8:02.4	8:34.7	8:37.0	8:00.0					+3:38.6	+9.47%	91.35%	3.52%	4.18%	6	6
+21	1297	Andrew Zapata	Good Weather Racing	Cat 4 Male	18	Male	42:17.4	0:40.5	7:49.2	8:25.1	8:53.1	8:19.4	8:10.1					+3:49.2	+9.93%	90.97%	3.12%	3.77%	6	-
+22	586	Christopher Oliveira	Apex Racing	Cat 4 Male	29	Male	42:20.9	0:48.9	8:33.7	8:07.0	8:51.3	8:00.0	8:00.0					+3:52.7	+10.08%	90.84%	2.98%	3.64%	6	-
+23	572	Daniel Wear		Cat 4 Male	31	Male	42:33.2	0:43.3	8:17.1	8:29.8	8:52.1	8:10.9	8:00.0					+4:05.0	+10.61%	90.40%	2.51%	3.17%	6	-
+24	664	Tyler Kennedy		Cat 4 Male	38	Male	42:33.6	0:47.9	8:20.7	8:10.3	8:54.6	8:20.1	8:00.0					+4:05.4	+10.63%	90.39%	2.50%	3.16%	6	-
+25	573	Jackson Skelly	Husky Cycling	Cat 4 Male	21	Male	42:42.9	0:46.4	8:23.5	8:18.4	8:03.5	8:58.4	8:12.7					+4:14.7	+11.03%	90.06%	2.14%	2.81%	6	-
+26	667	Abram Brown		Cat 4 Male	25	Male	42:44.5	0:45.0	8:21.1	8:27.6	8:49.7	8:21.1	8:00.0					+4:16.3	+11.10%	90.01%	2.08%	2.75%	6	-
+27	674	Oscar Walchenbach	Husky Cycling	Cat 4 Male	24	Male	42:53.7	0:49.0	9:16.1	8:20.9	8:12.4	8:12.6	8:02.7					+4:25.5	+11.50%	89.68%	1.73%	2.40%	6	-
+28	723	James Willis		Cat 4 Male	31	Male	42:59.2	0:42.6	8:20.4	8:25.7	8:40.4	8:50.1	8:00.0					+4:31.0	+11.74%	89.49%	1.52%	2.19%	6	-
+29	544	Robert Armentano	Organic Gnar Harvest	Cat 4 Male	30	Male	43:03.5	0:47.8	8:43.6	8:16.0	8:37.3	8:16.0	8:22.8					+4:35.3	+11.93%	89.34%	1.36%	2.03%	6	-
+30	495	Ethan Milne	PDJ Racing	Cat 4 Male	27	Male	43:03.8	0:50.8	8:47.8	8:04.5	8:56.8	8:23.9	8:00.0					+4:35.6	+11.94%	89.33%	1.35%	2.01%	6	-
+31	529	Jesse Frank		Cat 4 Male	34	Male	43:08.3	0:47.3	8:50.2	8:16.6	8:44.2	8:30.0	8:00.0					+4:40.1	+12.13%	89.18%	1.17%	1.84%	6	-
+32	535	Kevin Doherty-Regalia		Cat 4 Male	32	Male	43:25.2	0:48.6	8:58.9	8:22.6	8:23.7	8:21.8	8:29.6					+4:57.0	+12.87%	88.60%	0.53%	1.20%	6	-
+33	1554	Philip Darringer	Recycled Cycles Racing	Cat 4 Male	53	Male	43:25.4	0:42.4	8:16.7	8:33.2	8:22.6	8:30.5	9:00.0					+4:57.2	+12.88%	88.59%	0.52%	1.19%	6	-
+34	663	James Tinker	Recycled Cycles Racing	Cat 4 Male	43	Male	43:56.0	1:31.0	8:28.1	8:20.5	8:33.6	8:31.5	8:31.3					+5:27.8	+14.20%	87.56%	-0.65%	0.03%	6	-
+35	693	Robbie Sepler	Organic Gnar Harvest	Cat 4 Male	37	Male	43:57.8	0:43.2	8:09.5	8:45.2	8:48.9	8:54.1	8:36.9					+5:29.6	+14.28%	87.50%	-0.72%	-0.03%	6	-
+36	531	Viktor Farkas		Cat 4 Male	33	Male	43:59.0	0:46.6	8:45.0	8:36.3	8:29.0	8:50.8	8:31.3					+5:30.8	+14.33%	87.46%	-0.76%	-0.08%	6	-
+37	571	Chris Archer	Sunset Tavern Racing	Cat 4 Male	32	Male	44:04.0	0:46.3	8:29.9	8:16.5	8:31.3	9:00.0	9:00.0					+5:35.8	+14.55%	87.30%	-0.95%	-0.27%	6	-
+38	692	Andrew Brooks		Cat 4 Male	38	Male	44:05.9	0:44.5	9:03.6	8:37.3	8:39.7	8:44.6	8:16.2					+5:37.7	+14.63%	87.24%	-1.03%	-0.34%	6	-
+39	2726	Matthew Richman	Taco Time Northwest Cycling Team	Cat 4 Male	37	Male	44:06.6	0:51.9	8:52.5	8:32.8	8:34.4	8:43.7	8:31.3					+5:38.4	+14.66%	87.21%	-1.05%	-0.37%	6	-
+40	538	Aidan Drake		Cat 4 Male	28	Male	44:11.3	0:42.1	8:22.1	8:35.0	8:52.0	8:49.7	8:50.4					+5:43.1	+14.86%	87.06%	-1.23%	-0.55%	6	-
+41	2580	Nate Clark	Apex Racing	Cat 4 Male	39	Male	44:23.1	0:44.4	8:53.3	8:35.0	8:43.8	8:43.3	8:43.3					+5:54.9	+15.38%	86.67%	-1.68%	-0.99%	6	-
+42	696	Avery Struthers		Cat 4 Male	41	Male	44:34.8	0:54.1	9:00.4	8:42.3	8:43.2	8:40.6	8:34.2					+6:06.6	+15.88%	86.29%	-2.13%	-1.44%	6	-
+43	678	Andy Campbell		Cat 4 Male	39	Male	44:46.0	0:40.8	8:14.4	8:59.8	9:00.3	9:04.9	8:45.8					+6:17.8	+16.37%	85.93%	-2.56%	-1.86%	6	-
+44	532	Branden Gunn		Cat 4 Male	36	Female	44:49.1	0:53.4	8:59.2	8:44.6	8:47.6	8:49.8	8:34.5					+6:20.9	+16.50%	85.84%	-2.67%	-1.98%	6	-
+45	525	Kyle Skelton		Cat 4 Male	30	Male	44:49.8	0:54.3	9:12.1	8:33.5	8:55.4	8:37.4	8:37.1					+6:21.6	+16.53%	85.81%	-2.70%	-2.01%	6	-
+46	541	Zack Preuss		Cat 4 Male	30	Male	44:52.2	0:49.2	9:00.2	8:33.8	8:47.7	8:59.2	8:42.1					+6:24.0	+16.64%	85.74%	-2.79%	-2.10%	6	-
+47	539	Grant Gumina		Cat 4 Male	34	Male	44:56.9	0:50.9	9:04.8	8:33.2	8:41.4	8:53.2	8:53.4					+6:28.7	+16.84%	85.59%	-2.97%	-2.28%	6	-
+48	540	David Aplyn		Cat 4 Male	30	Male	45:05.6	0:53.6	8:52.0	8:29.2	8:49.2	9:17.2	8:44.4					+6:37.4	+17.22%	85.31%	-3.30%	-2.61%	6	-
+49	136	Mark Fiorentino		Cat 4 Male	44	Male	45:13.1	0:52.1	8:45.0	9:00.7	8:56.3	8:52.0	8:47.0					+6:44.9	+17.54%	85.08%	-3.59%	-2.89%	6	-
+50	2597	Kevin Bukowski	Apex Racing	Cat 4 Male	35	Male	45:22.0	0:46.1	8:42.8	8:42.6	8:59.3	9:01.3	9:09.9					+6:53.8	+17.93%	84.80%	-3.93%	-3.23%	6	-
+51	666	Kris Frey		Cat 4 Male	34	Male	45:23.0	0:47.7	9:13.0	8:53.0	8:52.0	8:37.3	9:00.0					+6:54.8	+17.97%	84.77%	-3.97%	-3.27%	6	-
+52	675	Mitch Nelson	As The Crow Flies	Cat 4 Male	38	Male	45:25.8	0:50.7	9:15.5	8:40.7	8:48.3	8:49.8	9:00.8					+6:57.6	+18.09%	84.68%	-4.08%	-3.37%	6	-
+53	533	Sean Thomas		Cat 4 Male	36	Male	45:35.4	0:45.8	8:48.7	8:53.6	9:10.5	8:56.6	9:00.2					+7:07.2	+18.51%	84.38%	-4.44%	-3.74%	6	-
+54	528	Benjamin Hagenau		Cat 4 Male	30	Male	45:53.3	0:46.5	10:14.1	8:50.6	8:49.8	8:44.3	8:28.0					+7:25.1	+19.28%	83.83%	-5.13%	-4.41%	6	-
+55	568	Jeff B. Evans	Country Green Turf Farms	Cat 4 Male	52	Male	46:04.4	0:40.4	8:01.0	8:29.3	10:34.8	8:18.9	10:00.0					+7:36.2	+19.76%	83.50%	-5.55%	-4.84%	6	-
+56	671	Alex Vazquez		Cat 4 Male	27	Male	46:05.1	0:46.8	8:40.4	8:31.6	8:35.7	10:55.5	8:35.1					+7:36.9	+19.79%	83.48%	-5.58%	-4.86%	6	-
+57	554	Joseph Farino	CINCH CYCLING	Cat 4 Male	34	Male	46:28.7	0:47.3	9:11.8	9:23.6	9:12.7	8:57.3	8:56.0					+8:00.5	+20.82%	82.77%	-6.48%	-5.76%	6	-
+58	484	Ryan Lynch	Hagens Berman	Cat 4 Male	36	Male	46:37.1	0:47.2	8:20.6	9:11.5	9:15.7	9:31.8	9:30.3					+8:08.9	+21.18%	82.52%	-6.80%	-6.08%	6	-
+59	100	Christopher Larsen		Cat 4 Male	44	Male	46:41.6	0:53.7	9:29.1	9:09.6	8:56.0	9:21.4	8:51.8					+8:13.4	+21.38%	82.39%	-6.97%	-6.25%	6	-
+60	493	Cole Bonipart		Cat 4 Male	26	Male	46:52.6	0:43.4	8:55.9	9:50.3	9:12.8	9:10.2	9:00.0					+8:24.4	+21.85%	82.07%	-7.39%	-6.66%	6	-
+61	691	Matthew Beaver		Cat 4 Male	38	Male	47:02.2	0:45.6	9:32.9	9:03.6	9:10.9	9:23.6	9:05.6					+8:34.0	+22.27%	81.79%	-7.76%	-7.03%	6	-
+62	527	David Rosenberg		Cat 4 Male	32	Male	47:10.0	0:46.0	9:13.1	9:09.7	9:18.3	9:26.8	9:16.1					+8:41.8	+22.61%	81.56%	-8.05%	-7.32%	6	-
+63	563	Daniel Skinner		Cat 4 Male	38	Male	47:10.7	0:44.6	8:53.0	9:21.8	9:20.4	9:37.5	9:13.4					+8:42.5	+22.64%	81.54%	-8.08%	-7.35%	6	-
+64	526	Zane Lee		Cat 4 Male	24	Male	47:10.8	10:32.1	2:05.6	7:13.1	9:08.0	9:03.9	9:08.1					+8:42.6	+22.64%	81.54%	-8.08%	-7.35%	6	-
+65	491	Kristian Mickelson		Cat 4 Male	47	Male	47:27.1	0:44.6	9:28.8	9:10.6	9:11.2	9:13.8	9:38.1					+8:58.9	+23.35%	81.07%	-8.71%	-7.97%	6	-
+66	494	Jacob Richey		Cat 4 Male	27	Male	47:32.4	0:49.0	9:04.8	9:01.2	9:15.5	9:38.0	9:43.9					+9:04.2	+23.58%	80.92%	-8.91%	-8.17%	6	-
+67	717	Stuart Tanasse	Alki Velo Club	Cat 4 Male	37	Male	47:41.6	0:45.7	9:04.0	9:09.2	9:31.1	9:31.7	9:39.9					+9:13.4	+23.98%	80.66%	-9.26%	-8.52%	6	-
+68	683	Bryce Fryer		Cat 4 Male	27	Male	48:45.3	0:43.1	8:25.0	8:31.2	8:59.4	10:27.9	11:38.7					+10:17.1	+26.74%	78.90%	-11.69%	-10.94%	6	-
+69	661	Drew Brownlee		Cat 4 Male	30	Male	-1 lap	9:32.5	3:57.0	5:08.0	8:28.3	8:20.4	-					-	-	-	-	-	5	-
+70	575	Justin Pasin	Road Holes Racing	Cat 4 Male	26	Male	-1 lap	9:41.4	3:42.6	4:39.6	8:56.2	9:04.8	-					-	-	-	-	-	5	-
+71	547	Tim Bond	Taco Time Northwest Cycling Team	Cat 4 Male	38	Male	-1 lap	0:44.4	9:14.8	9:35.4	9:33.4	9:22.7	-					-	-	-	-	-	5	-
+72	2146	Asa Mensher	Keller Rohrbach	Cat 4 Male	15	Male	-1 lap	10:06.8	3:05.4	6:14.5	9:33.7	9:33.7	-					-	-	-	-	-	5	-
+73	680	Scottie Lambert		Cat 4 Male	30	Male	-1 lap	0:45.6	9:00.9	9:04.6	9:56.6	9:56.0	-					-	-	-	-	-	5	-
+74	557	Dan Orsborn		Cat 4 Male	26	Male	-1 lap	0:54.7	9:43.7	9:28.2	9:30.0	9:10.8	-					-	-	-	-	-	5	-
+75	574	Kevin Cullen	Sunset Tavern Racing	Cat 4 Male	36	Male	-1 lap	0:49.5	9:16.7	9:27.5	9:32.3	9:45.5	-					-	-	-	-	-	5	-
+76	492	Lane Covington		Cat 4 Male	31	Male	-1 lap	0:53.5	9:35.1	9:22.3	9:26.5	9:37.3	-					-	-	-	-	-	5	-
+77	588	Ryan Young		Cat 4 Male	33	Male	-1 lap	0:52.9	9:21.7	9:21.4	9:44.7	9:48.5	-					-	-	-	-	-	5	-
+78	582	Shogo Minakata		Cat 4 Male	34	Male	-1 lap	0:41.6	9:05.3	9:41.5	10:33.0	9:35.9	-					-	-	-	-	-	5	-
+79	670	Ryan Gipson		Cat 4 Male	33	Male	-1 lap	0:44.9	9:54.7	9:25.1	9:48.1	9:44.6	-					-	-	-	-	-	5	-
+80	138	Sean Gallaway		Cat 4 Male	53	Male	-1 lap	0:54.2	10:33.7	9:43.0	9:08.9	10:00.0	-					-	-	-	-	-	5	-
+81	536	Rafael Ronquillo	A Cycling Team	Cat 4 Male	35	Male	-1 lap	1:14.3	9:21.7	9:35.3	9:53.0	10:19.7	-					-	-	-	-	-	5	-
+82	2543	Mark Johnson		Cat 4 Male	32	Male	-1 lap	0:42.8	9:10.0	12:03.7	9:33.7	9:01.3	-					-	-	-	-	-	5	-
+83	139	Troy Burke		Cat 4 Male	53	Male	-1 lap	0:53.9	10:22.3	9:43.1	9:52.6	9:49.0	-					-	-	-	-	-	5	-
+84	676	Connor Wells	Sunset Tavern Racing	Cat 4 Male	34	Male	-1 lap	0:52.8	9:55.6	9:52.7	9:58.2	10:06.2	-					-	-	-	-	-	5	-
+85	104	Charlie Olsen	The Little Unit	Cat 4 Male	44	Male	-1 lap	0:55.3	10:06.8	11:13.6	12:13.5	11:04.1	-					-	-	-	-	-	5	-
+86	665	Charlie Brummitt	Organic Gnar Harvest	Cat 4 Male	39	Male	-2 laps	0:47.2	8:20.5	8:04.2	8:37.1	-	-					-	-	-	-	-	4	-
+87	543	Ben Golden		Cat 4 Male	32	Male	-2 laps	10:19.2	2:42.4	7:17.9	10:41.0	-	-					-	-	-	-	-	4	-
+88	542	Charlie Tolleson		Cat 4 Male	29	Male	-2 laps	17:39.7	8:56.2	8:49.9	8:36.5	-	-					-	-	-	-	-	4	-
+89	668	Cirque Gammelin		Cat 4 Male	29	Male	-5 laps	0:52.5	-	-	-	-	-					-	-	-	-	-	1	-
+-	117	Tim Waterhouse		Cat 4 Male	40	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	477	Nick Rousseau		Cat 4 Male	34	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	570	Noah Turoski	Hagens Berman	Cat 4 Male	25	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	681	Ross Uthoff		Cat 4 Male	40	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	706	Matthew Cortright		Cat 4 Male	37	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	707	Kyle Long		Cat 4 Male	28	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	720	David McLeod	Liquid Velo	Cat 4 Male	31	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	-	Alexander Netzley2		Cat 4 Male	25	Male	DNS											-	-	-	-	-	0	-
+-	-	Andrej Vogel2		Cat 4 Male	31	Male	DNS											-	-	-	-	-	0	-
+-	-	Derek Mazur		Cat 4 Male	37	Male	DNS											-	-	-	-	-	0	-
+-	-	Erik Yang	Alki Velo Club	Cat 4 Male	47	Male	DNS											-	-	-	-	-	0	-
+																								
+		Cat 4 Male 40+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	103	Quin Benzel	Alki Velo Club	Cat 4 Male 40+	41	Male	42:17.9	1:31.9	8:23.4	8:06.1	8:16.5	8:00.0	8:00.0					-	-	100%	5.48%	5.39%	6	40
+2	110	Jeff McBride		Cat 4 Male 40+	44	Male	42:29.1	1:31.0	8:23.9	8:04.3	8:27.0	8:02.9	8:00.0					+0:11.2	+0.44%	99.56%	5.06%	4.98%	6	-
+3	2981	Patrick Adrian	Grit City Health	Cat 4 Male 40+	40	Male	42:30.1	1:31.9	8:32.7	8:15.8	8:15.2	7:58.5	7:56.0					+0:12.2	+0.48%	99.52%	5.03%	4.94%	6	33
+4	2984	Adam Jata		Cat 4 Male 40+	42	Male	42:36.1	1:32.6	8:25.8	8:08.7	8:25.2	8:03.8	8:00.0					+0:18.2	+0.72%	99.29%	4.80%	4.72%	6	-
+5	140	Matthew Dann	A Cycling Team	Cat 4 Male 40+	48	Male	42:36.5	1:31.8	8:35.3	8:14.6	8:12.6	8:05.7	7:56.5					+0:18.6	+0.73%	99.27%	4.79%	4.70%	6	27
+6	153	Grant Roman	Metier Racing and Coffee	Cat 4 Male 40+	44	Male	42:58.9	1:30.6	8:21.0	8:24.4	8:36.4	8:06.5	8:00.0					+0:41.0	+1.62%	98.41%	3.95%	3.87%	6	25
+7	175	Brian Palen		Cat 4 Male 40+	55	Male	43:17.6	1:30.0	8:25.3	8:28.6	8:20.8	8:15.4	8:17.5					+0:59.7	+2.35%	97.70%	3.26%	3.17%	6	-
+8	167	Kevin Durdle		Cat 4 Male 40+	45	Male	43:17.7	1:29.9	8:14.9	8:26.3	8:24.3	8:25.0	8:17.3					+0:59.8	+2.36%	97.70%	3.25%	3.16%	6	-
+9	113	Jeremy Eckert	A Cycling Team	Cat 4 Male 40+	47	Male	44:13.0	1:32.0	8:45.4	8:31.5	8:37.0	8:35.0	8:12.1					+1:55.1	+4.54%	95.66%	1.19%	1.10%	6	19
+10	77	Kyle Waltz	As The Crow Flies	Cat 4 Male 40+	47	Male	44:20.2	1:30.5	8:34.4	8:26.5	8:35.0	8:43.3	8:30.5					+2:02.3	+4.82%	95.40%	0.93%	0.84%	6	17
+11	98	Matt Moore		Cat 4 Male 40+	42	Male	44:31.1	1:30.7	8:48.5	8:29.7	8:36.6	8:44.2	8:21.4					+2:13.2	+5.25%	95.01%	0.52%	0.43%	6	-
+12	97	John Whitaker		Cat 4 Male 40+	43	Male	44:36.3	1:30.5	8:19.1	8:20.5	8:26.2	9:00.0	9:00.0					+2:18.4	+5.45%	94.83%	0.33%	0.23%	6	-
+13	119	Scott Heinz		Cat 4 Male 40+	44	Male	44:38.2	1:33.6	8:36.2	8:29.6	8:43.3	8:56.1	8:19.4					+2:20.3	+5.53%	94.76%	0.26%	0.16%	6	-
+14	91	Ryan Nieto		Cat 4 Male 40+	45	Male	44:47.0	1:34.4	8:47.6	8:33.4	8:38.1	8:38.8	8:34.7					+2:29.1	+5.87%	94.45%	-0.07%	-0.16%	6	-
+15	174	John Harris		Cat 4 Male 40+	41	Male	44:57.3	1:32.1	8:42.3	8:37.1	8:50.2	8:46.3	8:29.3					+2:39.4	+6.28%	94.09%	-0.46%	-0.55%	6	-
+16	102	Pedro Deguzman	Alki Velo Club	Cat 4 Male 40+	56	Male	45:28.6	10:24.3	2:29.7	6:23.6	8:49.3	8:39.5	8:42.2					+3:10.7	+7.51%	93.01%	-1.62%	-1.71%	6	10
+17	99	Simon Weiss	RAD Racing	Cat 4 Male 40+	45	Male	45:38.6	1:34.7	8:51.9	9:02.0	8:53.5	8:33.0	8:43.5					+3:20.7	+7.91%	92.67%	-1.99%	-2.09%	6	-
+18	2620	Brendon George		Cat 4 Male 40+	45	Male	45:42.0	1:32.6	8:58.2	8:50.5	8:52.0	8:43.9	8:44.8					+3:24.1	+8.04%	92.56%	-2.12%	-2.21%	6	-
+19	159	Curtis Anson		Cat 4 Male 40+	43	Male	45:42.8	1:30.6	8:50.4	8:56.2	8:57.6	8:52.0	8:36.0					+3:24.9	+8.07%	92.53%	-2.15%	-2.24%	6	-
+20	170	Jonathan Wagher	Movement Mortgage / Gerk's	Cat 4 Male 40+	48	Male	46:03.2	1:32.9	9:08.4	9:01.8	8:52.3	8:56.9	8:30.9					+3:45.3	+8.88%	91.85%	-2.91%	-3.00%	6	6
+21	137	Stewart Bowerman	Recycled Cycles Racing	Cat 4 Male 40+	41	Male	46:05.7	1:33.4	8:38.1	9:05.5	8:57.5	9:03.7	8:47.5					+3:47.8	+8.98%	91.76%	-3.00%	-3.10%	6	-
+22	120	Win Van Pelt	Apex Racing	Cat 4 Male 40+	69	Male	46:32.1	11:03.8	0:50.7	8:10.7	8:52.5	8:54.0	8:40.4					+4:14.2	+10.02%	90.90%	-3.99%	-4.08%	6	-
+23	80	Jared King		Cat 4 Male 40+	44	Male	46:57.2	1:34.2	9:12.1	8:53.8	8:58.9	9:14.3	9:03.9					+4:39.3	+11.01%	90.09%	-4.92%	-5.02%	6	-
+24	106	Jon Rehkopf	Alki Velo Club	Cat 4 Male 40+	51	Male	47:01.4	1:34.9	9:11.0	9:06.2	9:07.8	8:59.1	9:02.4					+4:43.5	+11.17%	89.95%	-5.08%	-5.17%	6	-
+25	172	Stephen Smith		Cat 4 Male 40+	43	Male	47:04.0	1:32.6	8:50.6	9:22.6	9:08.8	9:00.0	9:09.4					+4:46.1	+11.27%	89.87%	-5.17%	-5.27%	6	-
+26	95	Alex Horner-Devine		Cat 4 Male 40+	54	Male	47:08.9	1:35.3	9:11.0	8:58.5	9:13.4	9:00.9	9:09.8					+4:51.0	+11.47%	89.71%	-5.36%	-5.45%	6	-
+27	151	Rory Cameron		Cat 4 Male 40+	49	Male	-1 lap	1:34.6	9:01.0	9:20.0	9:33.2	9:00.0	-					-	-	-	-	-	5	-
+28	112	Ryan Stucky		Cat 4 Male 40+	43	Male	-1 lap	1:31.8	9:16.7	9:12.8	9:27.7	9:13.0	-					-	-	-	-	-	5	-
+29	85	Hai Nguyen	Northstar CC	Cat 4 Male 40+	43	Male	-1 lap	1:30.9	9:03.8	9:18.8	9:38.6	9:11.5	-					-	-	-	-	-	5	-
+30	144	Thomas Pastor		Cat 4 Male 40+	46	Male	-1 lap	1:34.1	9:11.9	9:20.2	9:25.5	9:12.4	-					-	-	-	-	-	5	-
+31	1282	Brian Howard	Soft Like Kitten	Cat 4 Male 40+	44	Male	-1 lap	1:34.7	9:24.6	9:22.9	9:18.1	9:08.6	-					-	-	-	-	-	5	-
+32	169	Dave Dapelo	Grit City Health	Cat 4 Male 40+	44	Male	-1 lap	1:35.1	9:16.1	9:13.7	9:27.2	9:27.5	-					-	-	-	-	-	5	-
+33	2982	Daniel Salo		Cat 4 Male 40+	44	Male	-1 lap	1:35.4	9:19.8	9:15.1	9:34.5	9:18.5	-					-	-	-	-	-	5	-
+34	148	Michael Westover	Taco Time Northwest Cycling Team	Cat 4 Male 40+	49	Male	-1 lap	1:33.5	9:30.1	9:10.5	9:29.2	9:27.1	-					-	-	-	-	-	5	-
+35	135	Daniel Horner		Cat 4 Male 40+	49	Male	-1 lap	1:35.3	9:00.4	8:50.8	10:55.0	9:06.7	-					-	-	-	-	-	5	-
+36	96	Benjamin Atkinson		Cat 4 Male 40+	47	Male	-1 lap	1:34.3	9:17.1	9:24.1	9:42.1	9:52.8	-					-	-	-	-	-	5	-
+37	108	Jeremy Hare	Crumb & Crunch	Cat 4 Male 40+	42	Male	-1 lap	1:34.5	9:53.5	10:26.7	10:10.9	9:50.8	-					-	-	-	-	-	5	-
+38	1147	Frank Chemotti		Cat 4 Male 40+	43	Male	-2 laps	1:33.6	8:51.2	8:53.6	9:11.8	-	-					-	-	-	-	-	4	-
+-	109	Colin McKenna	Hagens Berman	Cat 4 Male 40+	44	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	155	Zach Varnell	Grit City Health	Cat 4 Male 40+	45	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	2993	Oleg Lypkan		Cat 4 Male 40+	44	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+																								
+		Cat 4 Male 50+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1409	Ray Brown	Metier Racing and Coffee	Cat 4 Male 50+	53	Male	40:36.5	0:44.0	8:00.3	7:53.1	8:03.4	8:06.2	7:49.5					-	-	100%	10.06%	8.97%	6	40
+2	1407	Toby Sinton	Rain City Racing	Cat 4 Male 50+	52	Male	40:37.4	8:46.3	7:42.5	0:22.2	7:44.1	8:12.2	7:50.1					+0:00.9	+0.04%	99.96%	10.03%	8.93%	6	36
+3	2184	Ben Minicucci	Alaska Airlines	Cat 4 Male 50+	60	Male	41:57.6	0:40.4	8:06.2	8:04.6	8:23.9	8:30.8	8:11.7					+1:21.1	+3.33%	96.78%	7.07%	5.94%	6	33
+4	1560	Dean Sabol	Mcleod Construction	Cat 4 Male 50+	56	Male	42:01.5	0:40.2	8:05.9	8:04.2	8:24.8	8:32.0	8:14.4					+1:25.0	+3.49%	96.63%	6.92%	5.79%	6	-
+5	1472	Sean Howie	Epic Ride Weather	Cat 4 Male 50+	52	Male	42:10.7	0:40.4	8:00.6	8:14.5	8:23.6	8:27.6	8:24.0					+1:34.2	+3.87%	96.28%	6.58%	5.45%	6	-
+6	1562	David Pringle		Cat 4 Male 50+	57	Male	42:53.4	0:40.1	8:09.6	8:13.0	8:25.8	8:38.9	8:46.0					+2:16.9	+5.62%	94.68%	5.01%	3.85%	6	-
+7	1547	D'arcy Owen	Grouptrail Cycling	Cat 4 Male 50+	54	Male	42:55.5	0:43.2	8:10.2	8:08.5	8:57.1	8:37.4	8:19.1					+2:19.0	+5.70%	94.60%	4.93%	3.77%	6	23
+8	1551	Ethan Hagan	None	Cat 4 Male 50+	54	Male	42:57.8	0:41.9	8:04.9	7:59.9	8:42.6	8:49.6	8:38.9					+2:21.3	+5.80%	94.52%	4.84%	3.69%	6	21
+9	1376	Dave Pearson		Cat 4 Male 50+	57	Male	43:06.7	0:40.4	8:08.6	8:17.1	8:23.5	8:54.8	8:42.3					+2:30.2	+6.16%	94.19%	4.51%	3.36%	6	-
+10	160	Josh Warborg	Alki Velo Club	Cat 4 Male 50+	55	Male	43:11.9	0:40.6	8:00.4	8:22.5	8:36.4	8:53.9	8:38.1					+2:35.4	+6.38%	94.00%	4.32%	3.16%	6	17
+11	1455	Tim Etchells	Going Backwards	Cat 4 Male 50+	54	Male	43:18.7	0:44.9	8:34.8	8:21.4	8:23.6	8:37.1	8:36.9					+2:42.2	+6.66%	93.76%	4.07%	2.91%	6	-
+12	1454	Danny Hollingsworth		Cat 4 Male 50+	55	Male	43:25.4	0:44.8	8:34.9	8:32.8	8:19.0	8:39.5	8:34.4					+2:48.9	+6.93%	93.52%	3.82%	2.66%	6	-
+13	1480	Nick Cofod	Shots And Sprockets	Cat 4 Male 50+	53	Male	43:30.5	0:43.5	8:37.1	8:11.2	8:31.4	8:50.5	8:36.8					+2:54.0	+7.14%	93.33%	3.64%	2.47%	6	-
+14	1565	Jon Cullom		Cat 4 Male 50+	53	Male	43:31.1	0:41.7	8:18.4	8:25.0	8:34.5	8:52.2	8:39.3					+2:54.6	+7.17%	93.31%	3.61%	2.44%	6	-
+15	91554	Philip Darringer2		Cat 4 Male 50+	53	Male	43:43.4	0:43.9	8:21.5	8:28.5	8:42.3	8:46.5	8:40.7					+3:06.9	+7.67%	92.88%	3.16%	1.98%	6	-
+16	1557	Craig Schell		Cat 4 Male 50+	50	Male	44:05.9	0:41.6	8:15.5	8:42.6	8:46.7	8:52.8	8:46.7					+3:29.4	+8.59%	92.09%	2.33%	1.14%	6	-
+17	1479	Brent Binge		Cat 4 Male 50+	56	Male	44:07.5	0:47.6	8:54.3	8:24.5	8:24.9	8:46.3	8:49.9					+3:31.0	+8.66%	92.03%	2.27%	1.08%	6	-
+18	1549	Scott Johnson	Del Boca Vista	Cat 4 Male 50+	50	Male	44:29.9	0:44.1	8:32.4	8:56.6	8:32.4	8:59.5	8:44.9					+3:53.4	+9.58%	91.26%	1.44%	0.25%	6	8
+19	2218	Jeff Nelson	Recycled Cycles Racing	Cat 4 Male 50+	54	Male	44:32.6	0:43.2	8:26.4	8:32.4	8:49.9	8:59.7	9:01.0					+3:56.1	+9.69%	91.17%	1.34%	0.15%	6	-
+20	1556	Mark Schliekelman		Cat 4 Male 50+	51	Male	44:33.4	0:45.9	8:35.0	8:41.5	8:38.3	8:53.0	8:59.7					+3:56.9	+9.72%	91.14%	1.31%	0.12%	6	-
+21	1458	Richard Lintermans		Cat 4 Male 50+	55	Male	44:35.5	0:45.0	8:34.8	8:48.4	8:42.7	8:53.1	8:51.5					+3:59.0	+9.81%	91.07%	1.24%	0.04%	6	-
+22	1378	Chris Hermoso	Summit Bicycles	Cat 4 Male 50+	59	Male	44:36.5	0:41.2	8:33.8	8:38.9	8:46.7	8:51.3	9:04.6					+4:00.0	+9.85%	91.03%	1.20%	0.00%	6	-
+23	2183	Stewart Delaire		Cat 4 Male 50+	63	Male	44:43.0	0:40.8	8:29.8	8:42.1	8:48.7	9:03.7	8:57.9					+4:06.5	+10.12%	90.81%	0.96%	-0.24%	6	-
+24	1448	Thomas Jacobson		Cat 4 Male 50+	55	Male	45:21.1	0:44.1	8:33.6	8:39.7	8:48.4	9:20.5	9:14.8					+4:44.6	+11.68%	89.54%	-0.45%	-1.67%	6	-
+25	1463	Eric Kolve		Cat 4 Male 50+	51	Male	45:32.3	0:42.9	8:32.2	8:50.8	8:57.1	9:17.8	9:11.5					+4:55.8	+12.14%	89.17%	-0.86%	-2.08%	6	-
+26	1563	Hyun Lee		Cat 4 Male 50+	55	Male	46:02.8	0:42.5	8:23.1	9:04.7	9:16.1	9:21.1	9:15.3					+5:26.3	+13.39%	88.19%	-1.99%	-3.22%	6	-
+27	1546	Chester Artman	Grouptrail Cycling	Cat 4 Male 50+	55	Male	46:07.6	0:44.7	9:13.2	8:52.4	8:59.0	9:18.3	9:00.0					+5:31.1	+13.59%	88.04%	-2.16%	-3.40%	6	-
+28	1566	David Sullivan		Cat 4 Male 50+	57	Male	46:08.5	0:43.6	8:34.8	9:10.0	8:58.0	9:26.7	9:15.4					+5:32.0	+13.63%	88.01%	-2.20%	-3.44%	6	-
+29	1452	Zachary Eaton	Good Weather Racing	Cat 4 Male 50+	51	Male	46:11.9	0:45.4	8:52.9	9:08.9	9:01.3	9:24.3	8:59.1					+5:35.4	+13.77%	87.90%	-2.32%	-3.56%	6	-
+30	1447	Steve Tolzman	Alki Velo Club	Cat 4 Male 50+	56	Male	46:12.3	0:44.7	9:28.0	8:53.4	8:57.1	9:09.5	8:59.6					+5:35.8	+13.78%	87.89%	-2.34%	-3.58%	6	-
+31	1473	Larry Steinberg		Cat 4 Male 50+	58	Male	46:22.4	0:41.8	8:36.3	9:05.6	9:07.3	9:31.1	9:20.3					+5:45.9	+14.20%	87.57%	-2.71%	-3.96%	6	-
+32	1134	Harrison Magun	Apex Racing	Cat 4 Male 50+	57	Male	46:28.4	0:42.3	8:38.9	9:04.9	9:17.3	9:23.3	9:21.7					+5:51.9	+14.44%	87.38%	-2.93%	-4.18%	6	-
+33	1450	Brent Perez	Tacotime Northwest Cycling Team	Cat 4 Male 50+	59	Male	46:32.3	0:41.2	8:33.5	8:58.2	9:19.9	8:59.5	10:00.0					+5:55.8	+14.60%	87.26%	-3.07%	-4.33%	6	-
+34	1569	Chris Kunin		Cat 4 Male 50+	56	Male	47:10.8	0:43.9	8:44.4	9:15.7	9:25.6	9:35.8	9:25.4					+6:34.3	+16.18%	86.07%	-4.50%	-5.76%	6	-
+35	1469	Mike Ermak	Taco Time Northwest Cycling Team	Cat 4 Male 50+	54	Male	47:20.7	0:46.1	9:17.0	8:54.0	9:18.8	9:31.6	9:33.2					+6:44.2	+16.59%	85.77%	-4.86%	-6.13%	6	-
+36	1408	Matthew Waldheim	OMC	Cat 4 Male 50+	56	Male	47:22.0	1:00.0	8:00.0	9:45.0	9:33.0	9:38.0	9:26.0					+6:45.5	+16.64%	85.73%	-4.91%	-6.18%	6	-
+37	1558	Mike Wierusz		Cat 4 Male 50+	50	Male	47:59.1	0:46.3	9:08.8	8:59.6	9:59.5	9:34.0	9:30.9					+7:22.6	+18.17%	84.63%	-6.28%	-7.57%	6	-
+38	1411	Andy Rigel		Cat 4 Male 50+	51	Male	48:16.0	0:42.9	9:09.1	9:13.0	9:48.4	10:22.6	9:00.0					+7:39.5	+18.86%	84.13%	-6.90%	-8.20%	6	-
+39	1406	Mark Cannon	INDEPENDENT	Cat 4 Male 50+	52	Male	48:25.3	0:43.2	10:33.9	9:08.0	9:28.7	9:24.1	9:07.4					+7:48.8	+19.24%	83.86%	-7.25%	-8.55%	6	-
+40	1382	Doug Chapman	Alki Velo Club	Cat 4 Male 50+	52	Male	48:30.6	0:42.3	9:14.6	9:20.9	9:33.2	9:51.1	9:48.5					+7:54.1	+19.46%	83.71%	-7.44%	-8.75%	6	-
+41	2394	Shawn Peerson	Taco Time Northwest Cycling Team	Cat 4 Male 50+	56	Male	49:36.6	0:44.2	9:05.4	9:40.3	9:57.0	10:09.0	10:00.7					+9:00.1	+22.17%	81.86%	-9.88%	-11.21%	6	-
+42	1410	Chris Webb		Cat 4 Male 50+	59	Male	49:39.6	0:46.9	9:18.7	9:33.5	9:51.0	9:53.8	10:15.7					+9:03.1	+22.29%	81.77%	-9.99%	-11.32%	6	-
+43	1462	Randall Taylor		Cat 4 Male 50+	50	Male	50:24.4	0:45.6	9:29.3	10:04.5	10:02.6	10:04.6	9:57.8					+9:47.9	+24.13%	80.56%	-11.64%	-13.00%	6	-
+44	1412	Christian Bantzer	Recycled Cycles Racing	Cat 4 Male 50+	59	Male	-1 lap	0:43.2	9:37.6	9:53.1	10:02.5	10:36.2	-					-	-	-	-	-	5	-
+45	1405	Paul Fairbairn	Booger	Cat 4 Male 50+	54	Male	-1 lap	2:29.8	10:43.6	9:28.4	9:39.4	10:25.5	-					-	-	-	-	-	5	-
+46	1548	Greg Hodges	QUICKPRO	Cat 4 Male 50+	51	Male	-1 lap	0:46.1	9:21.6	10:03.6	10:21.3	12:18.0	-					-	-	-	-	-	5	-
+47	1573	Brad Loetel		Cat 4 Male 50+	56	Male	-1 lap	0:42.8	9:24.9	10:39.6	11:42.5	10:45.4	-					-	-	-	-	-	5	-
+48	1474	Rodney Pittack	Taco Time Northwest Cycling Team	Cat 4 Male 50+	55	Male	-1 lap	0:46.5	10:15.0	10:34.8	10:46.3	11:02.4	-					-	-	-	-	-	5	-
+49	1542	Charles Shaw		Cat 4 Male 50+	50	Male	-1 lap	0:47.8	9:59.5	11:32.3	10:51.3	10:54.0	-					-	-	-	-	-	5	-
+50	1564	Victor Araya		Cat 4 Male 50+	55	Male	-1 lap	0:44.0	9:18.7	15:45.0	9:26.8	9:17.1	-					-	-	-	-	-	5	-
+51	1545	John Baird		Cat 4 Male 50+	59	Male	-1 lap	0:48.1	10:56.2	10:54.6	11:19.3	11:10.2	-					-	-	-	-	-	5	-
+52	1572	Chip Greaves	Recycled Cycles Racing	Cat 4 Male 50+	57	Male	-1 lap	0:44.3	10:42.1	11:48.8	11:36.1	11:51.2	-					-	-	-	-	-	5	-
+53	2629	Robb Young		Cat 4 Male 50+	52	Male	-1 lap	2:40.7	12:27.8	12:49.9	11:52.4	12:00.0	-					-	-	-	-	-	5	-
+54	1449	Tim Goggin		Cat 4 Male 50+	53	Male	-4 laps	0:46.1	10:09.1	-	-	-	-					-	-	-	-	-	2	-
+55	1544	Andre Tiffany		Cat 4 Male 50+	59	Male	-4 laps	0:46.6	11:28.3	-	-	-	-					-	-	-	-	-	2	-
+56	1543	Rex Miller		Cat 4 Male 50+	54	Male	-4 laps	1:00.0	14:46.0	-	-	-	-					-	-	-	-	-	2	-
+-	1383	Brian Dugan		Cat 4 Male 50+	52	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	1552	Albert Passadore	Rolling Thunder P/B The Missing Link	Cat 4 Male 50+	54	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	1575	Allen Chao	Taco Time	Cat 4 Male 50+	52	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	2611	Greg Stonebraker		Cat 4 Male 50+	50	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+																								
+		Cat 4 Male 60+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2075	Thomas Sunday	Hagens Berman	Cat 4 Male 60+	63	Male	43:41.5	1:26.5	8:07.8	8:20.8	8:28.0	8:36.3	8:42.1					-	-	100%	7.98%	8.52%	6	40
+2	2027	Ken Stedman	Grouptrail Cycling	Cat 4 Male 60+	61	Male	44:14.0	1:29.5	8:28.1	8:24.1	8:38.6	8:46.0	8:27.7					+0:32.5	+1.24%	98.78%	6.84%	7.38%	6	36
+3	2731	David Giblin		Cat 4 Male 60+	63	Male	44:47.4	1:28.2	8:27.5	8:29.3	8:38.3	8:53.4	8:50.7					+1:05.9	+2.51%	97.55%	5.66%	6.22%	6	-
+4	2040	Jeffrey Goon		Cat 4 Male 60+	62	Male	44:55.5	1:25.9	8:28.6	8:29.4	8:51.1	8:53.5	8:47.0					+1:14.0	+2.82%	97.25%	5.38%	5.94%	6	-
+5	2062	Thomas Petersen		Cat 4 Male 60+	65	Male	45:16.2	1:26.7	8:42.2	8:42.1	8:46.2	8:56.2	8:42.8					+1:34.7	+3.61%	96.51%	4.65%	5.21%	6	-
+6	2001	Kevin Johnson		Cat 4 Male 60+	72	Male	45:37.9	1:26.5	8:27.2	8:29.6	9:03.5	9:07.6	9:03.5					+1:56.4	+4.44%	95.75%	3.89%	4.46%	6	-
+7	2069	Stephen Rogers		Cat 4 Male 60+	60	Male	46:03.5	1:28.7	8:44.0	8:57.8	8:58.2	9:02.4	8:52.4					+2:22.0	+5.42%	94.86%	2.99%	3.56%	6	-
+8	2071	Robert Duffy		Cat 4 Male 60+	66	Male	47:02.8	1:30.9	8:59.3	8:52.5	9:11.6	9:24.0	9:04.5					+3:21.3	+7.68%	92.87%	0.91%	1.49%	6	-
+9	2045	David Reed	Metier Racing and Coffee	Cat 4 Male 60+	66	Male	47:12.0	1:27.9	8:52.5	9:02.5	9:10.5	9:25.6	9:13.0					+3:30.5	+8.03%	92.57%	0.59%	1.17%	6	19
+10	2041	Tom Kirkendall	Two Wheeler Dealear	Cat 4 Male 60+	70	Male	47:26.6	1:28.0	9:01.0	9:00.4	9:15.1	9:18.8	9:23.3					+3:45.1	+8.59%	92.09%	0.08%	0.66%	6	-
+11	2072	Andrew Bennett	CBD	Cat 4 Male 60+	62	Male	47:45.6	1:27.2	8:44.8	9:12.3	9:11.8	9:38.2	9:31.3					+4:04.1	+9.31%	91.48%	-0.59%	0.00%	6	-
+12	2059	Ralph Hitz		Cat 4 Male 60+	62	Male	47:48.7	1:02.9	9:04.6	9:03.2	9:26.2	9:11.8	10:00.0					+4:07.2	+9.43%	91.38%	-0.70%	-0.11%	6	-
+13	2074	Glen Conley	Del Boca Vista	Cat 4 Male 60+	70	Male	48:14.2	1:27.7	8:57.5	9:15.5	9:28.6	9:35.3	9:29.6					+4:32.7	+10.40%	90.58%	-1.60%	-1.00%	6	13
+14	2030	Mat Cramer	Team Super Janky	Cat 4 Male 60+	62	Male	48:22.2	1:29.9	9:12.6	9:20.3	9:22.9	9:30.8	9:25.7					+4:40.7	+10.71%	90.33%	-1.88%	-1.28%	6	-
+15	2025	Thomas Capell		Cat 4 Male 60+	61	Male	49:00.0	1:00.0	9:00.0	10:22.0	9:38.0	9:28.0	9:32.0					+5:18.5	+12.15%	89.17%	-3.20%	-2.60%	6	-
+16	2032	Kevin Raymond	Movement Mortgage / Gerk's	Cat 4 Male 60+	69	Male	49:09.1	1:29.3	9:14.6	9:24.3	9:33.1	9:44.3	9:43.5					+5:27.6	+12.50%	88.89%	-3.52%	-2.91%	6	10
+17	2061	John Degel		Cat 4 Male 60+	69	Male	49:26.1	1:30.4	9:33.2	9:30.4	9:33.3	9:37.8	9:41.0					+5:44.6	+13.15%	88.38%	-4.12%	-3.51%	6	-
+18	2035	Scott Vinson	Dyna Racing	Cat 4 Male 60+	60	Male	49:42.8	1:25.3	8:57.4	9:28.2	9:45.5	10:07.2	9:59.2					+6:01.3	+13.78%	87.89%	-4.71%	-4.09%	6	8
+19	2026	Bill Koonce	B.O.O.K. Club Racing	Cat 4 Male 60+	63	Male	49:53.0	1:29.8	9:06.0	9:31.8	9:33.4	9:52.4	10:19.6					+6:11.5	+14.17%	87.59%	-5.06%	-4.45%	6	-
+20	166	Dave Stanton	Taco Time NW Cycling Team	Cat 4 Male 60+	68	Male	50:42.0	1:32.2	9:16.2	9:25.6	9:55.2	10:17.1	10:15.7					+7:00.5	+16.04%	86.18%	-6.78%	-6.16%	6	6
+21	2068	Dan Von Seggern		Cat 4 Male 60+	64	Male	50:42.8	1:30.5	9:32.4	9:41.7	9:52.5	9:55.1	10:10.6					+7:01.3	+16.07%	86.15%	-6.81%	-6.18%	6	-
+22	2023	Mark Clausen	Taco Time Northwest Cycling Team	Cat 4 Male 60+	68	Male	-1 lap	1:30.4	10:05.8	9:41.8	9:46.3	9:49.1	-					-	-	-	-	-	5	-
+23	2058	Gregory Stamolis	Not So Cranky Greeks	Cat 4 Male 60+	63	Male	-1 lap	1:32.3	9:42.9	9:36.3	9:51.5	10:21.0	-					-	-	-	-	-	5	-
+24	2033	Chuck Ayers	Recycled Cycles Racing	Cat 4 Male 60+	69	Male	-1 lap	1:29.0	10:12.4	10:34.4	10:24.3	10:34.3	-					-	-	-	-	-	5	-
+25	1267	Scott Rudy	The Optimists	Cat 4 Male 60+	64	Male	-1 lap	1:29.2	9:59.3	10:25.8	10:36.6	10:44.2	-					-	-	-	-	-	5	-
+26	2060	Peter Krumins	Proliance Surgeons	Cat 4 Male 60+	67	Male	-1 lap	1:28.6	9:26.1	10:29.4	12:11.1	9:56.2	-					-	-	-	-	-	5	-
+27	2002	James D Thompson		Cat 4 Male 60+	68	Male	-1 lap	1:31.1	10:13.8	10:37.1	10:50.3	10:49.4	-					-	-	-	-	-	5	-
+28	2034	Daniel Towler	Recycled Cycles Racing	Cat 4 Male 60+	60	Male	-1 lap	1:33.0	10:38.3	10:58.0	11:17.9	11:16.6	-					-	-	-	-	-	5	-
+29	2038	Steve Skinner		Cat 4 Male 60+	69	Male	-1 lap	1:35.3	11:00.4	10:51.5	11:28.6	11:08.0	-					-	-	-	-	-	5	-
+30	2029	William Pappas		Cat 4 Male 60+	67	Male	-1 lap	1:31.1	11:30.7	11:13.7	12:01.0	11:33.5	-					-	-	-	-	-	5	-
+31	2043	Blair Cooper		Cat 4 Male 60+	63	Male	-1 lap	1:32.3	11:25.3	11:56.9	12:23.4	12:03.1	-					-	-	-	-	-	5	-
+32	2024	Patrick Hogan		Cat 4 Male 60+	65	Male	-1 lap	1:34.7	11:24.7	11:51.8	12:29.9	13:32.7	-					-	-	-	-	-	5	-
+33	2042	Bryan Willman		Cat 4 Male 60+	67	Male	-1 lap	1:30.4	12:17.5	12:34.8	13:08.8	13:16.7	-					-	-	-	-	-	5	-
+-	-	Tim Knudson	Old Town Bicycle Dirt	Cat 4 Male 60+	61	Male	DNS											-	-	-	-	-	0	-
+																								
+		Clydesdale Male 200+																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2408	Miguel Lopez-Hall	Fast Fun Nice Racing P/B Steeplejack	Clydesdale Male 200+	37	Male	44:09.1	2:10.5	8:11.4	8:31.6	8:31.0	8:24.8	8:19.8					-	-	100%	3.03%	3.90%	6	40
+2	2400	Evil Jim	Suck It	Clydesdale Male 200+	55	Male	44:16.3	2:11.7	8:23.6	8:33.7	8:19.5	8:17.0	8:30.8					+0:07.2	+0.27%	99.73%	2.77%	3.64%	6	36
+3	2395	Andrew Tuller		Clydesdale Male 200+	41	Male	45:19.3	2:10.6	8:33.8	8:39.2	8:38.9	8:39.2	8:37.6					+1:10.2	+2.65%	97.42%	0.46%	1.36%	6	-
+4	2390	Nick Mundell		Clydesdale Male 200+	39	Male	45:56.7	2:11.1	8:39.5	8:54.0	8:47.2	8:44.5	8:40.4					+1:47.6	+4.06%	96.10%	-0.91%	0.00%	6	-
+5	2351	Eric Minelga		Clydesdale Male 200+	43	Male	46:10.6	2:13.2	8:42.6	8:51.8	8:49.8	8:59.2	8:34.0					+2:01.5	+4.59%	95.61%	-1.42%	-0.50%	6	-
+6	2414	Joe Angell3	Grit City Health	Clydesdale Male 200+	46	Male	46:14.4	2:11.7	8:40.2	8:55.2	8:49.8	8:37.5	9:00.0					+2:05.3	+4.73%	95.48%	-1.56%	-0.64%	6	25
+7	2385	Ehrin Bulfin	Party Time	Clydesdale Male 200+	40	Male	46:36.9	2:10.3	8:42.5	8:54.6	8:57.9	9:00.8	8:50.8					+2:27.8	+5.58%	94.72%	-2.38%	-1.46%	6	23
+8	2417	Jack Arata	Case Of The Mondays	Clydesdale Male 200+	32	Male	-1 lap	2:12.6	8:54.9	9:12.3	9:09.6	9:00.4	-					-	-	-	-	-	5	-
+9	2412	Paulius Juodisius	Taco Time Northwest Cycling Team	Clydesdale Male 200+	40	Male	-1 lap	2:14.4	8:46.3	8:57.4	9:19.9	9:28.3	-					-	-	-	-	-	5	19
+10	2391	Jesse Thompson	Cranky Bikings	Clydesdale Male 200+	52	Male	-1 lap	2:10.3	8:56.2	9:11.4	9:19.2	9:11.5	-					-	-	-	-	-	5	17
+11	2409	Charlie Palanza	Alaska Airlines	Clydesdale Male 200+	39	Male	-1 lap	0:53.4	9:28.1	9:22.4	9:41.5	9:30.8	-					-	-	-	-	-	5	15
+12	2418	Matt Stenovec		Clydesdale Male 200+	41	Male	-1 lap	2:10.5	8:51.9	9:16.4	9:33.8	9:29.9	-					-	-	-	-	-	5	-
+13	2396	Jeff Evans	Throttle Grotto	Clydesdale Male 200+	54	Male	-1 lap	2:09.6	8:50.8	9:31.1	9:42.2	9:53.2	-					-	-	-	-	-	5	-
+14	2401	Russ Sovde	Hagens Berman	Clydesdale Male 200+	58	Male	-1 lap	2:13.1	9:49.1	9:36.8	9:48.5	9:33.1	-					-	-	-	-	-	5	-
+15	2398	Kyle Ruane	2nd Cycle Racing	Clydesdale Male 200+	34	Male	-1 lap	2:11.1	9:26.9	9:49.0	9:51.0	9:56.3	-					-	-	-	-	-	5	11
+16	2405	George Armenante		Clydesdale Male 200+	46	Male	-1 lap	2:12.5	8:44.7	9:42.9	10:26.2	10:29.5	-					-	-	-	-	-	5	-
+17	2415	Stephen Carter	Planet PDX	Clydesdale Male 200+	47	Male	-1 lap	11:46.9	0:01.9	9:37.1	10:37.9	10:29.2	-					-	-	-	-	-	5	9
+18	2379	Robert Beare		Clydesdale Male 200+	55	Male	-1 lap	2:12.9	9:42.5	9:55.4	10:16.1	10:43.5	-					-	-	-	-	-	5	-
+19	2406	Mark Watson		Clydesdale Male 200+	58	Male	-1 lap	2:15.2	9:19.0	11:18.5	10:29.5	9:51.8	-					-	-	-	-	-	5	-
+20	2399	Bobby Arispe		Clydesdale Male 200+	45	Male	-1 lap	2:12.8	10:31.9	12:18.7	12:32.3	12:00.5	-					-	-	-	-	-	5	-
+21	2407	Charlie Krause		Clydesdale Male 200+	32	Male	-1 lap	2:16.1	11:07.5	12:31.7	11:51.9	12:00.0	-					-	-	-	-	-	5	-
+22	2404	Reeve Geary	Privateer	Clydesdale Male 200+	60	Male	-2 laps	2:14.1	11:00.2	12:17.2	13:00.0	-	-					-	-	-	-	-	4	-
+23	2384	Gabe Hammond		Clydesdale Male 200+	41	Male	-2 laps	2:15.5	11:50.5	12:41.0	14:16.1	-	-					-	-	-	-	-	4	-
+24	2380	Mark Russeff		Clydesdale Male 200+	45	Male	-2 laps	2:14.1	11:11.0	13:46.4	14:45.9	-	-					-	-	-	-	-	4	-
+-	2387	David Mcintosh		Clydesdale Male 200+	61	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	2419	Andy Foltz	Hagens Berman	Clydesdale Male 200+	42	Male	DNF	-	-	-	-	-	-					-	-	-	-	-	0	-
+-	-	Vincent Mougon2		Clydesdale Male 200+	29	Male	DNS											-	-	-	-	-	0	-
+																								
+		Female Single Speed																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7				Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2347	Taylor Snider		Female Single Speed	37	Female	49:47.5	2:24.4	7:50.5	7:52.5	7:52.9	7:51.5	7:57.8	7:57.9				-	-	100%	4.63%	4.21%	7	-
+2	91796	Becca Book		Female Single Speed	37	Female	50:20.1	2:24.6	7:55.4	7:56.9	8:02.7	8:10.5	7:51.7	7:58.3				+0:32.6	+1.09%	98.92%	3.59%	3.16%	7	-
+3	2329	Jade Koide	Yacht Rock Brewing	Female Single Speed	43	Female	51:03.9	2:25.3	8:00.5	8:01.0	8:12.0	7:57.3	8:12.5	8:15.3				+1:16.4	+2.56%	97.51%	2.20%	1.76%	7	33
+4	91787	Rachel Geiter2	Team S&M CX	Female Single Speed	36	Female	52:53.5	2:27.3	8:07.5	8:25.9	8:27.6	8:31.3	8:35.4	8:18.5				+3:06.0	+6.23%	94.14%	-1.30%	-1.76%	7	30
+5	2301	Delia Massey	Sparkle Motion	Female Single Speed	39	Female	53:39.7	2:24.1	8:25.2	8:23.4	8:28.1	8:44.6	8:45.0	8:29.3				+3:52.2	+7.77%	92.79%	-2.78%	-3.24%	7	-
+6	82351	Ella Dorband2	Liquid Velo	Female Single Speed	41	Female	55:31.4	2:25.5	8:30.1	8:50.6	8:44.4	9:06.1	9:01.3	8:53.4				+5:43.9	+11.51%	89.68%	-6.34%	-6.82%	7	25
+7	2343	Joanne Anderson	HODALA!!!	Female Single Speed	47	Female	-1 lap	2:25.9	9:30.9	9:21.9	9:23.9	9:43.3	9:48.4	-				-	-	-	-	-	6	23
+8	91342	Stephanie Spiak2		Female Single Speed	54	Female	-1 lap	2:28.6	10:09.2	10:10.9	9:39.6	9:31.4	9:25.1	-				-	-	-	-	-	6	-
+9	2346	Victoria Park	Waterline	Female Single Speed	26	Female	-1 lap	2:29.4	10:31.4	10:05.3	9:59.8	9:26.0	9:00.9	-				-	-	-	-	-	6	-
+10	2316	Danielle Giroux2		Female Single Speed	50	Female	-1 lap	2:28.8	10:21.0	9:59.8	9:46.6	9:58.8	9:51.0	-				-	-	-	-	-	6	-
+11	92349	Amanda Mcnabb2	PNW Colavita Factor	Female Single Speed	51	Female	-1 lap	2:26.1	10:15.4	10:05.0	10:27.5	10:25.3	10:28.9	-				-	-	-	-	-	6	15
+12	2310	Emelie Van Vleet	Fool Speed Collective	Female Single Speed	37	Female	-1 lap	2:28.5	10:33.8	10:21.9	10:22.1	11:08.2	10:16.2	-				-	-	-	-	-	6	14
+13	2345	Lydia Ingram		Female Single Speed	42	Female	-1 lap	2:29.3	10:33.5	10:22.2	10:21.8	11:08.7	10:15.4	-				-	-	-	-	-	6	-
+14	92318	Jennifer Stevenson2	Grit City Health	Female Single Speed	36	Female	-1 lap	2:27.7	10:38.3	11:11.3	10:54.6	10:39.5	10:46.8	-				-	-	-	-	-	6	12
+15	92322	Kassidy McNees2	Fort Lewis College	Female Single Speed	18	Female	-1 lap	2:00.0	11:00.0	10:51.0	10:50.0	10:19.0	12:12.0	-				-	-	-	-	-	6	-
+16	2305	Summer Hanson		Female Single Speed	32	Female	-1 lap	2:29.9	10:33.8	11:02.9	11:22.4	11:22.7	10:51.1	-				-	-	-	-	-	6	-
+17	2331	Laura Martin2	Recycled Cycles Racing	Female Single Speed	55	Female	-2 laps	2:30.2	11:14.2	11:09.7	11:39.0	12:15.9	-	-				-	-	-	-	-	5	-
+18	2309	Jules Power	Yacht Rock Brewing	Female Single Speed	37	Nonbinary	-3 laps	2:30.7	16:06.9	14:24.3	19:17.3	-	-	-				-	-	-	-	-	4	8
+19	2344	Staver Kathryn		Female Single Speed	41	Female	-5 laps	2:26.8	8:29.3	-	-	-	-	-				-	-	-	-	-	2	-
+20	2315	Niki Weiss	PNW Colavita Factor	Female Single Speed	57	Female	-5 laps	2:31.9	12:01.0	-	-	-	-	-				-	-	-	-	-	2	6
+-	2308	Cherry C		Female Single Speed	23	Female	DNS											-	-	-	-	-	0	-
+																								
+		High School Female																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4							Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1610	Wren Vermander	Escape Velocity / Devo Club	High School Female	13	Female	25:14.2	0:17.2	8:01.2	8:46.2	8:09.6							-	-	100%	0.00%	0.00%	4	-
+-	2536	Nevaeh Woods		High School Female	16	Female	DNF	-	-	-	-							-	-	-	-	-	0	-
+																								
+		High School Male																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7				Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	880	Shane Tyson	Escape Velocity Devo	High School Male	15	Male	47:18.5	5:06.9	6:51.2	7:05.4	7:03.3	6:56.3	7:09.3	7:06.1				-	-	100%	4.03%	4.03%	7	-
+2	891	Lucas Cullingworth	Escape Velocity	High School Male	14	Male	51:16.8	5:57.4	7:04.2	7:38.5	7:36.7	7:00.0	8:00.0	8:00.0				+3:58.3	+8.40%	92.25%	-4.03%	-4.03%	7	-
+3	884	Sidney Magun	Booger	High School Male	15	Male	-1 lap	5:08.1	7:57.9	7:56.4	8:01.3	7:54.2	7:54.2	-				-	-	-	-	-	6	-
+4	887	Ethan Durdle	Booger	High School Male	16	Male	-1 lap	5:07.0	7:50.1	8:10.0	7:53.2	7:57.9	8:00.0	-				-	-	-	-	-	6	-
+5	879	Axel Weaver		High School Male	15	Male	-1 lap	5:07.2	7:56.0	8:20.0	8:42.8	8:48.0	8:16.6	-				-	-	-	-	-	6	-
+6	894	Ruben Stambaugh	Booger	High School Male	15	Male	-1 lap	5:07.4	7:57.9	8:24.7	8:35.0	8:49.1	8:32.4	-				-	-	-	-	-	6	-
+7	900	Jasper Lin	Booger	High School Male	15	Male	-1 lap	5:07.1	8:03.4	8:37.0	8:46.2	8:50.0	8:33.6	-				-	-	-	-	-	6	-
+8	898	Noah Edens	Booger	High School Male	17	Male	-1 lap	5:08.6	8:04.5	8:35.6	8:47.7	9:03.0	8:22.6	-				-	-	-	-	-	6	-
+9	892	Oliver Minelga		High School Male	14	Male	-1 lap	5:07.8	8:20.9	8:53.7	8:58.9	9:22.8	9:33.4	-				-	-	-	-	-	6	-
+10	897	Wyatt Baker-Schwab	Booger	High School Male	18	Male	-1 lap	5:09.1	8:48.7	9:31.4	9:37.1	9:41.4	9:10.1	-				-	-	-	-	-	6	-
+-	92149	Tim Peterson2	Booger	High School Male	12	Male	DNS											-	-	-	-	-	0	-
+																								
+		Male Single Speed																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7	Lap 8			Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1168	Ian Fay	FoolSpeed Collective	Male Single Speed	27	Male	48:40.1	1:24.4	13:10.6	0:05.8	6:49.1	6:45.9	6:51.2	6:52.3	6:40.8			-	-	100%	9.31%	10.95%	8	40
+2	738	Felipe Nystrom2	Hagens Berman	Male Single Speed	43	Male	49:31.7	1:26.3	13:30.5	0:07.5	6:44.8	6:49.0	6:55.7	6:57.0	7:00.9			+0:51.6	+1.77%	98.26%	7.71%	9.38%	8	36
+3	91259	Robin Cummings3	Team S&M	Male Single Speed	32	Nonbinary	49:56.4	1:27.2	13:29.0	6:52.5	1:10.4	5:39.4	7:01.9	7:06.6	7:09.4			+1:16.3	+2.61%	97.45%	6.94%	8.63%	8	33
+4	1108	Calvin Collander	FoolSpeed Collective	Male Single Speed	33	Male	51:08.0	1:33.0	7:24.1	7:02.0	6:58.2	7:06.5	7:01.3	7:02.9	7:00.0			+2:27.9	+5.06%	95.18%	4.72%	6.44%	8	30
+5	1268	Aaron Anderson	Biciclista US	Male Single Speed	37	Male	51:11.9	1:29.0	6:51.1	7:06.5	7:05.7	7:26.6	7:06.3	7:06.7	7:00.0			+2:31.8	+5.20%	95.06%	4.60%	6.32%	8	27
+6	1260	Paul Lacava	Team S&M	Male Single Speed	48	Male	51:19.1	1:30.0	6:53.9	6:59.7	7:16.5	6:59.7	7:15.5	7:17.1	7:06.7			+2:39.0	+5.45%	94.84%	4.37%	6.10%	8	25
+7	1164	Tristan Smith		Male Single Speed	23	Nonbinary	51:30.7	1:26.2	6:55.4	7:15.6	7:08.7	7:16.4	7:16.7	7:11.7	7:00.0			+2:50.6	+5.84%	94.48%	4.01%	5.75%	8	-
+8	1255	Evan Walker	Fool Speed Collective	Male Single Speed	37	Male	52:07.2	1:25.5	10:58.3	7:13.2	7:20.1	7:18.2	7:22.4	7:29.5	3:00.0			+3:27.1	+7.09%	93.38%	2.88%	4.64%	8	21
+9	1100	Andrew Morrison	Liquid Velo	Male Single Speed	46	Male	52:08.1	1:25.5	7:10.9	7:19.5	7:14.6	7:19.6	7:22.8	7:15.2	7:00.0			+3:28.0	+7.12%	93.35%	2.85%	4.61%	8	19
+10	1124	Sterling Quinn	Pizza Pals	Male Single Speed	33	Male	52:12.0	1:25.9	6:59.2	7:15.3	7:14.0	7:27.6	7:29.8	7:16.2	7:04.0			+3:31.9	+7.26%	93.23%	2.73%	4.49%	8	17
+11	378	Keegan Fairbanks	EPYC	Male Single Speed	16	Male	52:31.3	1:28.4	7:08.3	7:19.5	7:19.0	7:33.7	7:28.4	7:14.0	7:00.0			+3:51.2	+7.92%	92.66%	2.13%	3.90%	8	-
+12	1153	Tyler Boucher	Liquid Velo	Male Single Speed	38	Male	52:31.5	1:25.6	7:11.1	7:19.5	7:14.3	7:23.1	7:36.2	7:21.7	7:00.0			+3:51.4	+7.92%	92.66%	2.12%	3.90%	8	-
+13	1104	Aaron Bradford	Rock Lobster	Male Single Speed	42	Male	53:43.7	1:27.3	7:35.7	7:35.7	7:37.5	7:34.7	7:23.8	7:29.0	7:00.0			+5:03.6	+10.40%	90.58%	-0.12%	1.70%	8	-
+14	1096	Mark Schroeder	FoolSpeed Collective	Male Single Speed	34	Male	53:47.9	1:32.3	7:43.8	7:45.1	7:30.9	7:26.2	7:30.7	7:18.9	7:00.0			+5:07.8	+10.54%	90.46%	-0.25%	1.57%	8	12
+15	867	Jon Okenfuss2	Hagens Berman	Male Single Speed	33	Male	54:35.4	1:34.5	7:45.4	7:50.1	7:31.1	7:36.0	7:37.5	7:40.8	7:00.0			+5:55.3	+12.17%	89.15%	-1.72%	0.12%	8	-
+16	1169	Emil Hillding		Male Single Speed	49	Male	54:39.3	1:25.9	7:05.9	7:34.8	7:54.7	7:45.6	7:30.8	7:37.4	7:44.2			+5:59.2	+12.30%	89.05%	-1.84%	0.00%	8	-
+17	1146	Zack Phillips	PCP Racing	Male Single Speed	53	Male	54:55.3	1:26.7	7:07.5	7:49.1	7:37.5	7:31.1	7:42.4	7:41.0	8:00.0			+6:15.2	+12.85%	88.61%	-2.34%	-0.49%	8	9
+18	1053	Andy Leveto		Male Single Speed	37	Male	54:57.5	1:28.0	8:08.7	7:41.4	7:38.9	7:35.5	7:42.4	7:42.6	7:00.0			+6:17.4	+12.92%	88.55%	-2.41%	-0.55%	8	-
+19	1253	Jason Britton	A New Cycling Team	Male Single Speed	47	Male	54:59.2	1:28.9	7:57.1	7:39.2	7:41.6	7:36.4	7:45.1	7:50.9	7:00.0			+6:19.1	+12.98%	88.51%	-2.46%	-0.61%	8	-
+20	1095	Alex Sheehan		Male Single Speed	47	Male	54:59.3	1:28.4	7:23.6	7:47.8	7:40.1	7:39.7	7:32.1	7:38.9	7:48.7			+6:19.2	+12.99%	88.51%	-2.47%	-0.61%	8	-
+21	91137	Scott Grinsell2	Dyna Racing	Male Single Speed	43	Male	55:04.6	1:26.7	7:55.0	7:43.4	7:41.1	7:44.3	7:46.7	7:47.4	7:00.0			+6:24.5	+13.17%	88.36%	-2.63%	-0.77%	8	-
+22	1154	Justin Resnick	Spaaaaaaaaace Cadet Racing	Male Single Speed	43	Male	55:07.3	1:30.1	7:59.6	7:47.3	8:03.3	7:43.1	7:31.8	7:32.1	7:00.0			+6:27.2	+13.26%	88.29%	-2.71%	-0.85%	8	-
+23	9337	Andrew Austin2	Hagens Berman	Male Single Speed	38	Male	55:10.1	1:38.5	7:28.8	7:38.7	7:36.2	7:35.3	7:31.0	7:41.6	8:00.0			+6:30.0	+13.36%	88.22%	-2.80%	-0.94%	8	-
+24	1258	Bradford Smith	A&B	Male Single Speed	43	Male	55:14.8	1:29.5	7:18.3	7:30.6	7:30.6	7:34.8	7:42.3	9:08.7	7:00.0			+6:34.7	+13.52%	88.09%	-2.95%	-1.08%	8	-
+25	91283	Keith Robinson2	Hagens Berman	Male Single Speed	41	Male	55:26.5	1:26.7	7:57.1	7:45.7	7:47.9	7:47.5	8:00.9	7:40.7	7:00.0			+6:46.4	+13.92%	87.78%	-3.31%	-1.44%	8	-
+26	1135	John Reynders	A Cycling Team	Male Single Speed	37	Male	55:29.9	1:27.0	7:55.4	7:47.5	7:56.4	7:51.6	7:53.1	7:38.9	7:00.0			+6:49.8	+14.03%	87.69%	-3.42%	-1.54%	8	-
+27	54	Noah Arling	Coalition Cycling	Male Single Speed	32	Male	55:52.0	1:25.8	7:56.8	7:55.4	7:40.6	7:33.7	7:38.3	8:41.4	7:00.0			+7:11.9	+14.79%	87.12%	-4.10%	-2.22%	8	-
+28	1234	Kacey Campbell	Discount Condoms	Male Single Speed	36	Male	55:53.4	1:43.9	7:59.6	7:44.3	7:35.0	7:35.3	7:26.7	7:46.8	8:01.8			+7:13.3	+14.84%	87.08%	-4.15%	-2.26%	8	-
+29	1263	Andy Baker	Liquid Velo	Male Single Speed	42	Male	56:03.1	1:28.7	7:15.5	7:48.3	8:08.9	7:51.2	7:45.8	7:44.7	8:00.0			+7:23.0	+15.17%	86.83%	-4.45%	-2.56%	8	-
+30	2988	David Aristizabal	Liquid Velo	Male Single Speed	41	Male	56:24.8	1:30.8	7:10.6	7:49.2	7:55.4	8:00.1	7:55.2	8:03.5	8:00.0			+7:44.7	+15.91%	86.27%	-5.12%	-3.22%	8	-
+31	1290	Alex Walker2		Male Single Speed	45	Male	56:25.2	1:25.7	7:11.2	7:48.7	7:58.1	8:06.1	7:57.3	7:58.1	8:00.0			+7:45.1	+15.93%	86.26%	-5.13%	-3.23%	8	-
+32	1107	Nicholas Boroughs	Soft Like Kitten	Male Single Speed	39	Male	-1 lap	1:35.6	7:35.2	7:34.4	7:57.1	7:48.8	8:08.0	8:00.0	-			-	-	-	-	-	7	-
+33	1057	David Volkert		Male Single Speed	41	Male	-1 lap	1:34.4	7:29.0	7:51.5	8:09.3	7:50.8	7:48.2	8:00.0	-			-	-	-	-	-	7	-
+34	1117	Chris Ellis		Male Single Speed	41	Male	-1 lap	1:42.7	8:07.1	7:42.8	7:57.7	7:45.2	7:46.3	8:01.4	-			-	-	-	-	-	7	-
+35	420	Blaine Felton		Male Single Speed	43	Male	-1 lap	1:25.8	7:11.4	8:02.3	7:54.5	8:19.5	8:20.4	8:00.0	-			-	-	-	-	-	7	-
+36	1143	Kellen Rack	Live, Laugh, Lobotomy	Male Single Speed	45	Male	-1 lap	1:29.0	7:17.5	8:02.9	8:13.5	8:01.1	8:10.1	8:00.0	-			-	-	-	-	-	7	-
+37	1262	Mark Oldenburg		Male Single Speed	58	Male	-1 lap	1:34.0	8:05.2	7:45.9	8:06.7	7:58.5	8:03.7	7:47.0	-			-	-	-	-	-	7	-
+38	1114	Uri Camens		Male Single Speed	47	Male	-1 lap	1:31.7	7:48.7	8:08.9	8:01.0	8:02.6	7:48.2	8:00.0	-			-	-	-	-	-	7	-
+39	1248	Nolan Adams		Male Single Speed	40	Male	-1 lap	1:36.0	8:07.9	7:41.6	7:39.7	8:20.7	7:48.9	8:10.4	-			-	-	-	-	-	7	-
+40	1122	Jim Wood	Hifi Sound Cycling Components	Male Single Speed	44	Male	-1 lap	1:42.1	8:07.6	7:39.4	7:57.6	8:02.9	8:03.4	8:04.2	-			-	-	-	-	-	7	-
+41	1257	Bryan Smith	Pizza Pals	Male Single Speed	43	Male	-1 lap	1:31.0	7:56.6	8:06.4	8:03.4	8:10.4	8:05.3	8:00.0	-			-	-	-	-	-	7	-
+42	1289	Dieter Laskowski		Male Single Speed	40	Male	-1 lap	1:25.8	7:46.7	8:16.5	8:11.1	8:10.7	8:08.3	8:00.0	-			-	-	-	-	-	7	-
+43	70	Thomas Siffer	Liquid Velo	Male Single Speed	36	Male	-1 lap	1:28.3	7:05.4	7:49.4	8:04.8	7:44.6	9:51.7	8:00.0	-			-	-	-	-	-	7	-
+44	9437	Riley Regalado2	Soundbreak Cc	Male Single Speed	26	Male	-1 lap	1:38.2	8:03.4	8:01.3	8:02.0	8:17.5	7:59.8	8:02.7	-			-	-	-	-	-	7	-
+45	1052	Jim Labayen	Liquid Velo	Male Single Speed	32	Male	-1 lap	1:32.0	7:53.2	8:12.8	8:12.1	8:01.0	8:17.2	8:00.0	-			-	-	-	-	-	7	-
+46	1224	Andrew Levitt		Male Single Speed	28	Male	-1 lap	1:39.1	8:11.0	7:55.8	8:22.4	8:23.0	8:14.8	8:16.7	-			-	-	-	-	-	7	-
+47	91285	Davis Stevenson2	Grit City Health	Male Single Speed	36	Male	-1 lap	1:32.9	8:10.9	8:02.4	8:13.2	8:26.0	8:30.3	8:22.8	-			-	-	-	-	-	7	-
+48	1056	Danny Weikel2	Team S&M	Male Single Speed	54	Male	-1 lap	1:44.0	8:51.5	7:55.0	8:15.8	8:16.5	8:34.2	7:53.3	-			-	-	-	-	-	7	-
+49	92214	Raymond Tse2	PCP Racing	Male Single Speed	52	Male	-1 lap	1:29.6	7:59.8	8:13.7	8:24.7	8:41.0	8:46.1	8:00.0	-			-	-	-	-	-	7	-
+50	9458	Gavin Gamble2	Grit City Health	Male Single Speed	27	Male	-1 lap	1:36.1	8:06.7	8:43.7	8:14.0	8:08.9	8:36.4	8:14.0	-			-	-	-	-	-	7	-
+51	9347	Noah Turoski3	Hagens Berman	Male Single Speed	25	Male	-1 lap	1:38.1	8:37.4	8:13.6	8:13.6	8:38.8	8:17.3	8:03.0	-			-	-	-	-	-	7	-
+52	1225	Noah Brown2		Male Single Speed	28	Male	-1 lap	1:33.9	8:44.3	8:07.5	8:20.3	8:09.2	8:36.1	8:29.7	-			-	-	-	-	-	7	-
+53	1294	Adam Vanarsdall	Biciclista US	Male Single Speed	54	Male	-1 lap	1:30.2	8:31.6	8:34.2	8:19.8	8:34.1	8:35.5	8:00.0	-			-	-	-	-	-	7	-
+54	9366	Miles Boucher2	Forgot to reg	Male Single Speed	29	Male	-1 lap	1:31.9	8:00.0	7:55.8	8:32.8	9:04.8	8:54.8	8:31.7	-			-	-	-	-	-	7	-
+55	930	Trevor Schauer2	Hagens Berman	Male Single Speed	31	Male	-1 lap	1:37.4	8:16.9	7:58.4	8:43.9	8:44.8	8:16.2	8:58.4	-			-	-	-	-	-	7	-
+56	569	Anthony Castiglia	Five Ply Design | Ridgecrest Racing	Male Single Speed	37	Male	-1 lap	1:27.8	8:09.4	8:20.4	8:34.9	8:44.7	8:56.8	8:40.2	-			-	-	-	-	-	7	-
+57	1296	Jim Bowes	Suck It	Male Single Speed	55	Male	-1 lap	1:29.2	8:03.4	8:10.5	8:14.7	8:34.6	10:22.5	8:00.0	-			-	-	-	-	-	7	-
+58	1112	Alex Petkus		Male Single Speed	39	Male	-1 lap	1:31.5	8:15.5	8:40.8	8:32.9	8:48.5	8:53.9	8:39.6	-			-	-	-	-	-	7	-
+59	92414	Joe Angell2	Grit City Health	Male Single Speed	46	Male	-1 lap	1:36.3	8:46.1	8:38.3	8:29.5	8:42.6	8:41.1	8:29.5	-			-	-	-	-	-	7	-
+60	9134	Shaun Stiles2	Team 10 Barrel	Male Single Speed	48	Male	-1 lap	1:30.9	8:27.8	9:14.3	8:34.7	8:35.8	8:53.5	8:24.0	-			-	-	-	-	-	7	-
+61	1106	Nick Stroud		Male Single Speed	35	Male	-1 lap	1:29.7	8:16.8	8:37.2	8:39.7	8:56.5	8:50.4	8:53.8	-			-	-	-	-	-	7	-
+62	1098	Kevin Shinn		Male Single Speed	35	Male	-1 lap	1:34.9	8:42.3	8:47.1	8:45.6	9:04.8	8:33.1	8:18.2	-			-	-	-	-	-	7	-
+63	1250	Christopher Morrow	Spaaaaaaaaace Cadet Racing	Male Single Speed	42	Male	-1 lap	1:29.5	8:22.8	8:39.5	8:42.9	9:05.2	9:01.2	8:28.6	-			-	-	-	-	-	7	-
+64	1264	David Kosanke	Cascadia Rising	Male Single Speed	50	Male	-1 lap	1:30.0	8:46.1	8:28.8	8:44.3	8:52.6	8:59.2	8:35.1	-			-	-	-	-	-	7	-
+65	91261	Kraig Erickson2	Team 10Barrel	Male Single Speed	55	Male	-1 lap	1:37.6	8:58.6	8:35.4	8:35.6	8:39.2	8:59.4	8:49.7	-			-	-	-	-	-	7	-
+66	1254	Brian Myers	HODALA!!!	Male Single Speed	48	Male	-1 lap	1:27.3	7:28.6	7:23.1	12:50.2	8:28.2	9:47.6	7:00.0	-			-	-	-	-	-	7	-
+67	91287	Wayne Wakeman2	Taco Time Northwest Cycling Team	Male Single Speed	54	Male	-1 lap	1:41.3	8:46.2	8:41.7	8:39.1	8:50.5	8:51.0	8:56.2	-			-	-	-	-	-	7	-
+68	1103	Riley Lewis		Male Single Speed	29	Nonbinary	-1 lap	1:42.3	8:54.7	8:40.6	8:45.3	9:05.5	8:59.3	8:49.3	-			-	-	-	-	-	7	-
+69	1105	Brent Hartwig	FoolSpeed Collective	Male Single Speed	39	Male	-1 lap	1:36.5	8:04.4	9:03.8	9:14.4	8:56.5	10:16.8	8:00.0	-			-	-	-	-	-	7	-
+70	91147	Frank Chemotti2		Male Single Speed	43	Male	-1 lap	1:38.1	8:40.2	8:32.6	9:07.2	9:10.1	8:58.0	9:07.9	-			-	-	-	-	-	7	-
+71	1110	Thad Boss		Male Single Speed	56	Male	-1 lap	1:33.3	8:39.9	8:48.0	8:56.6	9:22.8	9:06.5	9:06.7	-			-	-	-	-	-	7	-
+72	1118	Dillon Maloney	Cascadia Rising	Male Single Speed	36	Male	-1 lap	1:32.9	8:47.4	8:36.8	8:44.8	8:55.1	9:25.5	9:37.5	-			-	-	-	-	-	7	-
+73	1145	Evan Power	Yacht Rock Brewing	Male Single Speed	42	Male	-1 lap	1:31.0	8:40.1	8:34.5	9:15.1	9:30.6	9:22.1	8:48.3	-			-	-	-	-	-	7	-
+74	1094	Elliott Skopin		Male Single Speed	38	Male	-1 lap	1:34.3	8:40.1	8:31.8	8:49.5	9:04.7	9:53.0	9:14.6	-			-	-	-	-	-	7	-
+75	1055	Glen Slough	Yacht Rock Brewing	Male Single Speed	37	Male	-1 lap	1:30.8	8:33.2	8:40.0	9:20.0	9:37.7	9:19.5	9:02.3	-			-	-	-	-	-	7	-
+76	91159	George Jackson2		Male Single Speed	62	Male	-1 lap	1:41.7	9:11.9	8:54.3	8:55.2	9:04.7	9:15.3	9:14.0	-			-	-	-	-	-	7	-
+77	1109	Austin Pellerbruch2	Breakfast Racing Team	Male Single Speed	31	Nonbinary	-1 lap	1:27.9	8:28.7	9:01.5	9:12.6	9:24.2	9:27.1	9:18.9	-			-	-	-	-	-	7	-
+78	92218	Jeff Nelson2	Recycled Cycles Racing	Male Single Speed	54	Male	-1 lap	1:36.0	8:59.6	8:52.0	9:07.9	9:25.7	9:12.8	9:09.6	-			-	-	-	-	-	7	-
+79	91546	Chester Artman2	Grouptrail Cycling	Male Single Speed	55	Male	-1 lap	1:37.7	9:17.4	8:59.6	9:08.2	9:13.3	9:24.1	9:00.1	-			-	-	-	-	-	7	-
+80	1125	Pip Potter		Male Single Speed	53	Male	-1 lap	1:32.0	8:45.5	9:10.6	9:36.6	9:44.9	9:11.0	9:00.0	-			-	-	-	-	-	7	-
+81	1240	Dan McCabe	Glue Factory Racing	Male Single Speed	32	Male	-1 lap	1:27.6	7:09.9	8:04.8	8:00.3	10:09.0	14:23.2	8:00.0	-			-	-	-	-	-	7	-
+82	1231	Kevin Ulrich	Gene Johnson Cycling Team	Male Single Speed	31	Male	-1 lap	1:39.0	9:00.4	8:58.2	9:35.1	9:16.8	10:05.6	8:47.6	-			-	-	-	-	-	7	-
+83	9879	Axel Weaver2	Booger	Male Single Speed	15	Male	-2 laps	1:28.4	9:12.9	9:07.5	9:17.6	9:54.0	10:11.7	-	-			-	-	-	-	-	6	-
+84	1113	Allston Leland		Male Single Speed	43	Male	-2 laps	1:31.5	9:47.5	9:19.0	9:29.1	9:20.5	9:53.5	-	-			-	-	-	-	-	6	-
+85	9544	Robert Armentano2	Organic Gnar Harvest	Male Single Speed	30	Male	-2 laps	1:40.8	9:18.6	9:39.3	9:19.4	9:44.1	9:57.2	-	-			-	-	-	-	-	6	-
+86	1226	Kyle Ruane2	2nd Cycle Racing	Male Single Speed	34	Male	-2 laps	1:38.4	9:37.5	9:26.9	9:43.1	9:39.4	9:34.6	-	-			-	-	-	-	-	6	-
+87	1279	Michael Copenhaver		Male Single Speed	35	Male	-2 laps	1:34.7	8:55.4	9:27.7	9:29.5	10:15.0	10:00.0	-	-			-	-	-	-	-	6	-
+88	1256	Jonathan McCurdy	Organic Gnar Harvest	Male Single Speed	35	Male	-2 laps	1:41.3	9:19.3	10:01.1	9:35.5	10:20.6	9:53.2	-	-			-	-	-	-	-	6	-
+89	91092	Peter Eby2		Male Single Speed	56	Male	-2 laps	1:35.5	8:56.8	9:47.0	10:06.4	10:27.6	10:02.1	-	-			-	-	-	-	-	6	-
+90	1102	Ehrin Bulfin2	Party Time	Male Single Speed	40	Male	-2 laps	1:34.1	9:36.6	9:43.7	9:48.2	10:03.3	10:22.6	-	-			-	-	-	-	-	6	-
+91	1272	Ilan Rubin		Male Single Speed	36	Male	-2 laps	1:41.7	8:56.2	13:49.1	9:04.1	8:54.8	8:59.6	-	-			-	-	-	-	-	6	-
+92	9717	Stuart Tanasse2	Alki Velo Club	Male Single Speed	37	Male	-2 laps	1:40.3	9:44.5	10:05.3	10:22.7	10:49.2	10:18.0	-	-			-	-	-	-	-	6	-
+93	1161	David Shaw		Male Single Speed	41	Male	-2 laps	1:45.6	9:39.4	9:57.3	10:38.0	10:58.8	10:23.9	-	-			-	-	-	-	-	6	-
+94	92406	Mark Watson2		Male Single Speed	58	Male	-2 laps	1:44.6	9:38.3	9:43.2	10:31.1	10:29.6	11:17.2	-	-			-	-	-	-	-	6	-
+95	1237	Jordan Lucke		Male Single Speed	38	Male	-2 laps	1:41.8	9:43.9	10:11.8	10:23.0	11:11.6	10:34.0	-	-			-	-	-	-	-	6	-
+96	1227	Ryan Richert		Male Single Speed	31	Male	-2 laps	1:46.5	11:43.6	10:48.2	10:15.4	10:58.6	10:11.1	-	-			-	-	-	-	-	6	-
+97	1228	Ed Harrington		Male Single Speed	58	Male	-2 laps	1:42.2	11:08.9	10:52.5	11:05.2	11:20.2	11:01.7	-	-			-	-	-	-	-	6	-
+98	1121	Joe Huber	Alki Velo Club	Male Single Speed	61	Male	-2 laps	1:45.4	11:05.2	11:20.3	11:22.6	11:43.3	12:16.1	-	-			-	-	-	-	-	6	-
+99	91267	Scott Rudy2	The Optimists	Male Single Speed	64	Male	-2 laps	1:41.8	11:23.0	11:31.4	11:31.1	12:13.5	11:30.5	-	-			-	-	-	-	-	6	-
+100	1265	Greg Heath	HODALA!!!	Male Single Speed	53	Male	-3 laps	1:27.6	8:48.9	8:05.9	8:13.2	7:00.0	-	-	-			-	-	-	-	-	5	-
+101	1132	Andrew Demeter	HODALA!!!	Male Single Speed	54	Male	-3 laps	1:33.2	9:01.0	9:01.1	9:48.2	11:05.1	-	-	-			-	-	-	-	-	5	-
+102	92924	Cody Young2		Male Single Speed	36	Male	-3 laps	1:43.5	13:53.7	14:38.4	15:44.4	15:50.1	-	-	-			-	-	-	-	-	5	-
+103	1249	Eric Olsen2		Male Single Speed	27	Male	-4 laps	1:27.1	8:32.1	9:59.4	8:00.0	-	-	-	-			-	-	-	-	-	4	-
+104	92976	Nigel Stuke2	Organic Gnar Harvest	Male Single Speed	43	Male	-4 laps	1:38.2	8:52.8	9:01.1	9:10.1	-	-	-	-			-	-	-	-	-	4	-
+105	91266	Andrew Rudy2		Male Single Speed	28	Male	-5 laps	1:32.2	11:32.8	13:26.2	-	-	-	-	-			-	-	-	-	-	3	-
+106	1243	Kyle Waltz2		Male Single Speed	47	Male	-6 laps	1:32.4	8:14.2	-	-	-	-	-	-			-	-	-	-	-	2	-
+107	9693	Robbie Sepler2	Organic Gnar Harvest	Male Single Speed	37	Male	-6 laps	1:32.8	8:51.6	-	-	-	-	-	-			-	-	-	-	-	2	-
+108	91450	Brent Perez2	Taco Time Northwest Cycling Team	Male Single Speed	59	Male	-6 laps	1:32.3	10:47.2	-	-	-	-	-	-			-	-	-	-	-	2	-
+109	92394	Shawn Peerson2	Taco Time Northwest Cycling Team	Male Single Speed	56	Male	-6 laps	1:31.5	11:17.1	-	-	-	-	-	-			-	-	-	-	-	2	-
+110	1241	Shea Mielke		Male Single Speed	27	Male	-6 laps	1:34.4	14:38.4	-	-	-	-	-	-			-	-	-	-	-	2	-
+111	92918	Walker Duval2	Grit City Health	Male Single Speed	40	Male	-7 laps	1:27.5	-	-	-	-	-	-	-			-	-	-	-	-	1	-
+112	1273	Tyler Dahl		Male Single Speed	39	Male	-7 laps	1:30.5	-	-	-	-	-	-	-			-	-	-	-	-	1	-
+113	1128	Mahlon Houk	Pizza Pals	Male Single Speed	33	Male	-7 laps	31:01.5	-	-	-	-	-	-	-			-	-	-	-	-	1	-
+-	1123	Randy Salamon2	HODALA!!!	Male Single Speed	53	Male	DNF	-	-	-	-	-	-	-	-			-	-	-	-	-	0	-
+-	1129	Gunnar Larsson		Male Single Speed	23	Male	DNF	-	-	-	-	-	-	-	-			-	-	-	-	-	0	-
+-	91474	Rodney Pittack2	Taco Time Northwest Cycling Team	Male Single Speed	55	Male	DNF	-	-	-	-	-	-	-	-			-	-	-	-	-	0	-
+-	92706	Cooper Hart2		Male Single Speed	36	Male	DNF	-	-	-	-	-	-	-	-			-	-	-	-	-	0	-
+-	-	Christopher Carter		Male Single Speed	41	Male	DNS											-	-	-	-	-	0	-
+-	-	Noah Chapman2	2020 Fuel	Male Single Speed	27	Male	DNS											-	-	-	-	-	0	-
+-	-	Erik Yang2	Alki Velo Club	Male Single Speed	47	Male	DNS											-	-	-	-	-	0	-
+-	-	Alex Bigazzi	Yacht Rock Brewing	Male Single Speed	47	Male	DNS											-	-	-	-	-	0	-
+-	1229	Timothy Amish		Male Single Speed	29	Male	DNS											-	-	-	-	-	0	-
+-	1230	Aaron Chambers		Male Single Speed	44	Male	DNS											-	-	-	-	-	0	-
+																								
+		Middle School Female																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4							Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2327	Cali Baesman	Bainbridge Island Gear Grinders	Middle School Female	14	Female	29:14.8	1:19.0	9:07.5	9:25.6	9:22.7							-	-	100%	2.61%	3.07%	4	40
+2	829	Oakley McMahan	Black Sheep Velo	Middle School Female	12	Female	30:10.3	1:18.5	9:19.5	9:35.7	9:56.6							+0:55.5	+3.16%	96.93%	-0.47%	0.00%	4	36
+3	2136	Ava Rigel	Black Sheep Velo	Middle School Female	12	Female	30:40.6	1:19.9	9:42.2	9:50.2	9:48.3							+1:25.8	+4.89%	95.34%	-2.15%	-1.67%	4	33
+4	2150	Gabriella Brummett Serrano	NWCX Project	Middle School Female	11	Female	-1 lap	1:22.7	12:20.8	12:34.6	-							-	-	-	-	-	3	30
+5	2114	Madeline Godbout	Jerry Baker	Middle School Female	11	Female	-1 lap	1:24.1	12:29.6	13:00.7	-							-	-	-	-	-	3	27
+																								
+		Middle School Male																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4							Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	9490	Dylan Glazer2	Booger	Middle School Male	13	Male	24:48.9	0:47.7	7:45.6	8:15.4	8:00.2							-	-	100%	13.03%	11.22%	4	40
+2	2106	Owen Butchart	Booger	Middle School Male	13	Male	25:09.2	8:33.7	0:21.2	16:01.1	0:13.2							+0:20.3	+1.36%	98.65%	11.84%	10.01%	4	-
+3	2110	Cormac Jaten-Thompson	Cranky Bikings	Middle School Male	13	Male	25:13.1	0:46.8	8:01.8	8:16.1	8:08.4							+0:24.2	+1.63%	98.40%	11.61%	9.77%	4	33
+4	2132	Gage Jarrett	Booger	Middle School Male	13	Male	25:56.1	0:46.5	7:57.0	8:29.5	8:43.1							+1:07.2	+4.51%	95.68%	9.10%	7.21%	4	-
+5	2108	Jasper Brueggeman	Booger	Middle School Male	13	Male	26:10.2	0:46.3	8:01.8	8:48.9	8:33.2							+1:21.3	+5.46%	94.82%	8.28%	6.37%	4	-
+6	2094	Oliver Materi	Booger	Middle School Male	14	Male	26:21.5	0:46.4	8:10.8	8:39.1	8:45.2							+1:32.6	+6.22%	94.14%	7.62%	5.69%	4	-
+7	2076	Flynn Lipsky	Jutta Lipsky	Middle School Male	14	Male	27:57.0	0:47.1	8:40.2	9:30.6	8:59.1							+3:08.1	+12.63%	88.78%	2.04%	0.00%	4	-
+8	2149	Tim Peterson	Booger	Middle School Male	12	Male	28:09.3	0:48.7	8:56.9	9:17.8	9:05.9							+3:20.4	+13.46%	88.14%	1.32%	-0.73%	4	-
+9	2077	Thomas Godbout	Jerry Baker	Middle School Male	13	Male	29:01.6	0:49.7	9:27.8	9:19.2	9:24.9							+4:12.7	+16.97%	85.49%	-1.73%	-3.85%	4	19
+10	2141	Ewan Partridge	Booger	Middle School Male	12	Male	29:47.0	0:50.8	9:35.0	9:33.0	9:48.2							+4:58.1	+20.02%	83.32%	-4.39%	-6.56%	4	-
+11	2093	Rory Geitz	Monroe Es	Middle School Male	13	Male	30:40.6	0:49.5	9:32.1	10:26.3	9:52.7							+5:51.7	+23.62%	80.89%	-7.52%	-9.76%	4	-
+12	2138	Jackson McCall	Gary Mccall	Middle School Male	12	Male	35:48.5	0:49.2	10:33.3	11:37.9	12:48.1							+10:59.6	+44.30%	69.30%	-25.50%	-28.12%	4	-
+13	2127	Arlo Olsen	The Little Unit	Middle School Male	12	Male	35:51.7	0:51.1	10:39.1	11:39.4	12:42.1							+11:02.8	+44.52%	69.20%	-25.69%	-28.31%	4	13
+14	2078	Giorgio Barnes-Salvi		Middle School Male	12	Male	-1 lap	0:51.2	12:37.2	13:41.8	-							-	-	-	-	-	3	-
+15	2126	Cody Chen		Middle School Male	11	Male	-1 lap	0:52.7	13:12.2	14:50.6	-							-	-	-	-	-	3	-
+16	2125	Austin Belmont		Middle School Male	11	Male	-3 laps	0:52.4	-	-	-							-	-	-	-	-	1	-
+-	2107	Wyatt Heugel	Booger	Middle School Male	11	Male	DNF	-	-	-	-							-	-	-	-	-	0	-
+-	-	Micah Sheppard		Middle School Male	13	Male	DNS											-	-	-	-	-	0	-
+																								
+		Nonbinary Adult																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6					Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1259	Robin Cummings	Team S&M	Nonbinary Adult	32	Nonbinary	43:11.8	3:28.6	7:21.3	8:01.0	8:13.7	8:04.9	8:02.3					-	-	100%	9.44%	8.61%	6	40
+2	207	Austin Pellerbruch	Breakfast Racing Team	Nonbinary Adult	31	Nonbinary	47:04.1	3:29.4	8:15.3	8:33.8	8:56.6	9:04.7	8:44.3					+3:52.3	+8.96%	91.77%	1.33%	0.41%	6	36
+3	1839	Jordan Wiegman		Nonbinary Adult	30	Female	47:27.6	3:30.2	8:18.3	8:32.4	8:47.8	9:15.2	9:03.7					+4:15.8	+9.87%	91.02%	0.51%	-0.41%	6	-
+4	176	Kira Lahti		Nonbinary Adult	36	Nonbinary	53:04.9	3:31.1	8:58.1	9:27.3	9:33.5	10:42.0	10:52.9					+9:53.1	+22.88%	81.38%	-11.28%	-12.31%	6	-
+5	201	Lane Dyer	Breakfast Racing Team	Nonbinary Adult	38	Nonbinary	-1 lap	3:33.4	9:57.4	9:52.8	9:57.3	9:55.2	-					-	-	-	-	-	5	27
+6	1993	Lili Pigott	Breakfast Racing Team	Nonbinary Adult	30	Nonbinary	-1 lap	3:32.1	10:39.1	11:01.3	11:15.2	10:52.8	-					-	-	-	-	-	5	25
+7	204	Cailin Jordan	Breakfast Racing Team	Nonbinary Adult	27	Nonbinary	-1 lap	3:31.3	11:25.9	11:40.9	12:17.6	11:41.1	-					-	-	-	-	-	5	23
+																								
+		Nonbinary U18 Junior																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time											Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+-	-	Ahmad Ahmadzai		Nonbinary U18 Junior	15	Male	DNS											-	-	-	-	-	0	-
+-	-	Giancarlo Ramos	Major Taylor Project	Nonbinary U18 Junior	16	Male	DNS											-	-	-	-	-	0	-
+																								
+		Tandem																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5	Lap 6	Lap 7				Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	2307	Olivia Kerwin		Tandem	33	Female	55:20.6	3:13.8	8:14.9	8:19.7	8:35.7	8:51.0	8:47.3	9:18.2				-	-	100%	1.12%	1.00%	7	-
+2	1136	Todd Tucker	PCP Racing	Tandem	55	Male	55:54.2	3:14.3	9:08.0	8:25.9	8:30.1	8:44.9	8:57.1	8:53.9				+0:33.6	+1.01%	99.00%	0.12%	0.00%	7	36
+3	1235	Owen Donnelly		Tandem	29	Male	56:39.6	3:14.4	8:24.4	8:59.4	9:00.8	9:00.0	8:58.0	9:02.6				+1:19.0	+2.38%	97.68%	-1.23%	-1.35%	7	-
+4	91252	Casey Griesemer2	FoolSpeed Collective	Tandem	31	Male	-1 lap	3:17.3	9:28.3	9:19.2	9:28.6	9:40.6	9:20.1	-				-	-	-	-	-	6	30
+5	2306	Tandemonium Shuka		Tandem	25	Female	-1 lap	3:14.9	9:06.7	8:39.1	10:59.3	9:52.5	9:33.0	-				-	-	-	-	-	6	-
+6	1236	William Hayward	Handy Tandy	Tandem	27	Male	-1 lap	3:28.2	10:24.7	9:54.4	9:37.1	9:33.1	8:48.5	-				-	-	-	-	-	6	-
+7	9833	Divorce Horse .	Coalition Cycling	Tandem	31	Female	-1 lap	3:20.6	10:01.5	9:42.0	9:53.8	9:45.1	9:38.2	-				-	-	-	-	-	6	23
+8	2330	Greta Leuschke2	Black Sheep Velo	Tandem	13	Female	-1 lap	3:16.6	9:58.1	9:35.2	10:43.1	9:47.2	9:50.0	-				-	-	-	-	-	6	-
+9	91130	Calder Hartigan2		Tandem	26	Male	-1 lap	3:18.6	9:44.3	9:13.9	10:02.4	9:24.9	12:04.0	-				-	-	-	-	-	6	-
+10	91297	Andrew Zapata2	Good Weather Racing	Tandem	18	Male	-1 lap	3:14.0	9:59.6	10:52.2	10:08.2	10:10.4	10:20.2	-				-	-	-	-	-	6	17
+11	91429	Madison Maddox2		Tandem	29	Female	-1 lap	3:22.8	10:17.2	10:33.5	10:16.8	10:44.1	10:30.5	-				-	-	-	-	-	6	-
+12	9334	Dominik Haja2	WATTO’S PP BOYS	Tandem	34	Male	-1 lap	3:20.1	12:13.2	10:46.7	10:39.0	10:23.6	12:07.8	-				-	-	-	-	-	6	-
+13	9528	Benjamin Hagenau2		Tandem	30	Male	-1 lap	3:18.4	10:38.8	10:47.4	12:20.0	11:06.0	13:02.9	-				-	-	-	-	-	6	-
+14	1242	Creamy White Center Creamy White Center		Tandem	28	Nonbinary	-2 laps	3:28.7	11:27.2	11:20.2	11:11.6	12:07.9	-	-				-	-	-	-	-	5	-
+15	42068	Lasagna Party	A Cycling Team	Tandem	47	Male	-2 laps	3:16.9	11:59.4	11:44.5	11:20.5	11:37.2	-	-				-	-	-	-	-	5	11
+16	92327	Cali Baesman2	Bainbridge Island Gear Grinders	Tandem	14	Female	-2 laps	3:24.5	11:34.4	11:54.1	11:41.7	11:56.5	-	-				-	-	-	-	-	5	10
+17	92302	BZ Mcbee2	Sunset Tavern Racing	Tandem	35	Female	-2 laps	3:28.0	11:36.0	12:05.6	11:59.5	11:42.6	-	-				-	-	-	-	-	5	9
+18	1093	Autumn's Degenerates		Tandem	33	Male	-2 laps	3:17.8	12:02.4	11:35.2	12:11.3	12:16.0	-	-				-	-	-	-	-	5	-
+19	92176	Kevin Rusch2	Recycled Cycles Racing	Tandem	51	Male	-2 laps	3:25.7	10:56.4	13:24.8	11:32.1	12:08.6	-	-				-	-	-	-	-	5	-
+20	91896	Morgan McGonagle2		Tandem	30	Nonbinary	-2 laps	3:26.5	11:37.0	11:46.6	13:03.1	12:21.5	-	-				-	-	-	-	-	5	-
+21	1246	Matthew Waldheim2	TH	Tandem	56	Male	-2 laps	3:31.5	12:16.3	12:39.2	12:40.9	12:29.3	-	-				-	-	-	-	-	5	-
+22	9345	Max Kauffman		Tandem	27	Male	-2 laps	3:26.5	11:59.0	12:22.4	12:51.6	14:07.8	-	-				-	-	-	-	-	5	-
+23	91868	Julia Davis2	Coalition Cycling	Tandem	29	Female	-2 laps	3:25.9	13:18.2	12:21.8	13:52.9	12:11.9	-	-				-	-	-	-	-	5	-
+24	91054	Elias Harkins2	A Cycling Team	Tandem	30	Male	-3 laps	3:19.0	11:31.3	10:55.6	15:58.9	-	-	-				-	-	-	-	-	4	-
+25	9766	Alexa Jennings2	Breakfast Racing Team	Tandem	29	Female	-3 laps	3:28.6	16:01.9	15:22.1	14:53.8	-	-	-				-	-	-	-	-	4	-
+26	2304	Bridget Fayden2	Save A Horse Ride A Tandem	Tandem	32	Female	-3 laps	3:34.6	17:23.1	16:49.5	17:16.6	-	-	-				-	-	-	-	-	4	-
+27	2303	Lita Howard	Tandemonium	Tandem	22	Female	-3 laps	3:27.6	20:58.1	21:24.8	14:43.7	-	-	-				-	-	-	-	-	4	-
+28	1239	Jon Cahill	Strange Donuts	Tandem	32	Male	-4 laps	3:17.1	10:19.1	10:04.1	-	-	-	-				-	-	-	-	-	3	-
+29	1099	Mike Udelhofen	Spaaaaaaaaace Cadet Racing	Tandem	36	Male	-4 laps	3:15.8	23:37.7	22:04.1	-	-	-	-				-	-	-	-	-	3	-
+30	9826	Charlotte Blanc2	Pizza Pals	Tandem	31	Female	-5 laps	3:25.8	32:24.0	-	-	-	-	-				-	-	-	-	-	2	-
+-	91552	Albert Passadore2	Rolling Thunder P/B The Missing Link	Tandem	54	Male	DNF	-	-	-	-	-	-	-				-	-	-	-	-	0	-
+-	92328	Marika Yumang2	Trusty Switchblade	Tandem	41	Female	DNF	-	-	-	-	-	-	-				-	-	-	-	-	0	-
+-	-	Christopher Compton		Tandem	28	Male	DNS											-	-	-	-	-	0	-
+-	-	Fiona Fitzpatrick		Tandem	29	Female	DNS											-	-	-	-	-	0	-
+-	-	Zachary Simon	Coalition Cycling	Tandem	34	Male	DNS											-	-	-	-	-	0	-
+-	1245	Brandon Grainy	WATTO’S PP BOYS	Tandem	35	Male	DNS											-	-	-	-	-	0	-
+																								
+		Unicycle																						
+Place	Bib	Name	Team name	Category	Age	Gender	Time	Lap 1	Lap 2	Lap 3	Lap 4	Lap 5						Difference	% Back	% Winning	% Average	% Median	Laps	Team_Points
+1	1151	Joseph Boquiren		Unicycle	60	Male	58:14.9	4:19.8	13:16.6	13:19.7	13:28.2	13:50.6						-	-	100%	0.00%	0.00%	5	-
+2	1251	David McKinnon2	Coalition Cycling	Unicycle	33	Male	-1 lap	4:19.6	15:00.3	15:03.4	14:36.4	-						-	-	-	-	-	4	36
+3	1238	Finn Bucher		Unicycle	18	Male	-1 lap	4:19.6	15:18.7	15:04.2	15:33.9	-						-	-	-	-	-	4	-
+4	1233	Patrick Dunn		Unicycle	37	Male	-1 lap	4:14.9	14:55.5	15:19.7	15:54.3	-						-	-	-	-	-	4	-
+5	1140	Elias Baldwin		Unicycle	28	Male	-1 lap	4:27.2	15:43.8	17:10.2	16:33.5	-						-	-	-	-	-	4	-
+6	91120	Heather Fourie2	Spokeswomen Racing	Unicycle	45	Female	-2 laps	4:27.1	23:50.9	25:29.8	-	-						-	-	-	-	-	3	25
+7	1247	Jeff Nichols2	Coalition Cycling	Unicycle	33	Male	-2 laps	4:28.2	23:52.1	27:13.5	-	-						-	-	-	-	-	3	23
+8	1101	Eli Boudouris		Unicycle	29	Male	-2 laps	4:27.8	37:29.9	20:34.5	-	-						-	-	-	-	-	3	-
+																								
